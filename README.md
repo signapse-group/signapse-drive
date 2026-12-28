@@ -3,6 +3,7 @@
 **Bản đo nội bộ M1 · Chưa đủ điều kiện thay Kiki.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký phát hành sẽ được chọn sau khi kiểm thử.
 
 - [Kết quả M0–M1 trên BS12, cách build và chạy lại](LAB.md)
+- [M1 tiếp theo · Giọng Việt thật và tối ưu Zipformer VI](M1-VI.md)
 
 **Mục tiêu** — Trên BS12, người lái chạm micro nổi, bấm phím vô lăng hoặc đọc câu đánh thức để ra lệnh bằng tiếng Việt. Nhận giọng nói và xác định lệnh ngay trên box. Khi nghỉ, mic đứng yên, không quảng cáo, không gửi thống kê. Mỗi lần gọi chỉ thực thi tối đa một hành động, kể cả khi hai nguồn kích hoạt đến cùng lúc.
 

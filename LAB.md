@@ -1,5 +1,7 @@
 # Signapse Drive Lab · Biên bản M0–M1
 
+Đây là biên bản vòng đầu. Xem thêm [phép đo FLEURS và so sánh cấu hình Zipformer VI](M1-VI.md).
+
 **Quyết định ngày 29/12/2026 (giờ Việt Nam)** — Tiếp tục thử Zipformer VI với giọng người thật có đồng ý. Chưa chốt ASR, chưa đủ điều kiện chuyển sang M2 theo [roadmap](ROADMAP.md). Phím xe và khả năng khôi phục sau boot còn mở. Không chuyển mặc định.
 
 ## M0 · Kiểm tra trên bàn
