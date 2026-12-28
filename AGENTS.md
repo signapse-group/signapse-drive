@@ -3,9 +3,33 @@
 ## Bắt đầu từ đây
 
 1. Đọc [README](README.md) để biết phạm vi, [DESIGN](DESIGN.md) để hiểu kiến trúc và [DELIVERY-AND-TEST](DELIVERY-AND-TEST.md) để chọn đúng mốc M0–M5. Kiểm tra git status và thay đổi hiện có trước khi làm việc.
-2. Khi viết hướng dẫn này, repo mới có spec chờ review. Chỉ triển khai, cài thử hoặc đổi thiết lập thiết bị khi yêu cầu của người dùng bao gồm bước đó. Nếu làm tài liệu hoặc phân tích, ưu tiên kiểm tra chỉ đọc.
+2. Repo có bản Lab M1. Đọc [biên bản M0–M1](LAB.md) khi cần đối chiếu kết quả. Chỉ triển khai, cài thử hoặc đổi thiết lập thiết bị khi yêu cầu của người dùng bao gồm bước đó. Nếu làm tài liệu hoặc phân tích, ưu tiên kiểm tra chỉ đọc.
 3. Đây là ứng dụng Kotlin độc lập dùng Sherpa-ONNX trên Android ARM64. Nhận diện và hiểu lệnh tiếng Việt ngay trên box. Dùng package và khóa ký riêng, không lấy mã, model, khóa hoặc dữ liệu của Kiki. Kiểm tra giấy phép từng model trước khi đóng gói.
 4. Giữ micro nổi tĩnh, wake word, phím vô lăng, bản đồ và nhạc. Không thêm quảng cáo, telemetry hoặc hoạt ảnh chạy liên tục. Không giả định Maps hay Spotify hoạt động offline chỉ vì trợ lý nhận được lệnh offline.
+
+## Khi cần test mà không có BS12
+
+Nếu thiếu box hoặc không xác minh được transport BS12, dùng Docker-Android cho các bài test phù hợp. Không cần ghép đôi lại box để chạy giả lập. Xem [hướng dẫn Docker-Android](emulator/README.md) để chuẩn bị máy mới, KVM, SDK và bộ mẫu. Chạy bằng PowerShell 7 tại thư mục gốc repo.
+
+~~~powershell
+./tools/emulator-start.ps1
+./tools/emulator-install.ps1
+./tools/emulator-test.ps1
+~~~
+
+Start dùng lại container đang chạy. Install build và cài APK x86_64, chạy lại sau khi sửa code. Test không tham số chỉ kiểm tra tiến trình và LabActivity ở phía trước. Khi kiểm tra giao diện, mở [noVNC](http://localhost:6080/?autoconnect=true&resize=scale). Script dùng ADB bên trong container. Để dành `tools/bench.ps1` và `-t $bsTransport` cho box thật.
+
+Khi kiểm tra nhận diện tiếng Việt và wake word, chạy thêm các lệnh sau với bộ mẫu trên máy Windows này. Trên máy mới, đặt `$lab` theo thư mục đã chuẩn bị và chỉ chạy dòng Piper khi có bộ mẫu tương ứng.
+
+~~~powershell
+$lab = Join-Path $env:LOCALAPPDATA 'BS12-Tools\drive-lab'
+./tools/emulator-test.ps1 -Lab $lab
+./tools/emulator-test.ps1 -Lab $lab -Clips "$lab/neural/clips"
+~~~
+
+Ghi rõ kết quả trên giả lập Android 13 API 33 x86_64, bộ mẫu, số câu đúng trên 7 và 10 kết quả so khoảng cách wake word mỗi lượt. Script chạy xong không có nghĩa nhận diện đúng tất cả. Để lại các bài phụ thuộc firmware S10A_123, hiệu năng ARM64, micro thật và tích hợp xe cho box hoặc xe đỗ.
+
+Chỉ chạy `./tools/emulator-stop.ps1` khi muốn xóa container cùng APK và dữ liệu Android tạm. Giữ phiên đang dùng nếu người dùng cần xem lại.
 
 ## Môi trường BS12 đã xác minh
 
