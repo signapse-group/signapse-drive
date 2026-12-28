@@ -25,6 +25,20 @@ for name in filter(None, files):
         if anchor and anchor not in [re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings]:
             sys.exit(f"Broken link in {p}: {link}#{anchor}")
 
+def check_apk(variant, abi):
+    with zipfile.ZipFile(f"app/build/outputs/apk/{variant}/app-{variant}.apk") as apk:
+        libs = [f for f in apk.namelist() if f.endswith(".so")]
+        if {f.split("/")[1] for f in libs} != {abi}:
+            sys.exit(f"Unexpected ABI in {variant}")
+        for lib in ("libsherpa-onnx-jni.so", "libonnxruntime.so"):
+            if f"lib/{abi}/{lib}" not in libs:
+                sys.exit(f"Missing native library in {variant}")
+        if any(f.endswith((".onnx", ".wav", ".pcm")) for f in apk.namelist()):
+            sys.exit("Unexpected model or audio in APK")
+
+
+if "--emulator" in sys.argv:
+    check_apk("emulator", "x86_64")
 if "--build" in sys.argv:
     build = Path("app/build")
     suites = [ET.parse(f).getroot() for f in (build/"test-results/testDebugUnitTest").glob("TEST-*.xml")]
@@ -38,13 +52,5 @@ if "--build" in sys.argv:
                    for node in manifest.getroot() if node.tag.startswith("uses-permission")}
     if permissions != {"android.permission.RECORD_AUDIO"}:
         sys.exit("Unexpected permissions")
-    with zipfile.ZipFile(build/"outputs/apk/debug/app-debug.apk") as apk:
-        libs = [f for f in apk.namelist() if f.endswith(".so")]
-        if {f.split("/")[1] for f in libs} != {"arm64-v8a"}:
-            sys.exit("Unexpected ABI")
-        for lib in ("libsherpa-onnx-jni.so", "libonnxruntime.so"):
-            if "lib/arm64-v8a/"+lib not in libs:
-                sys.exit("Missing native library")
-        if any(f.endswith((".onnx", ".wav", ".pcm")) for f in apk.namelist()):
-            sys.exit("Unexpected model or audio in APK")
+    check_apk("debug", "arm64-v8a")
 print("Checks passed")

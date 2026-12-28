@@ -12,7 +12,14 @@ android {
         targetSdk = 33
         versionCode = 1
         versionName = "0.1-lab"
-        ndk { abiFilters += "arm64-v8a" }
+    }
+    buildTypes {
+        create("emulator") {
+            initWith(getByName("debug"))
+            ndk { abiFilters += "x86_64" }
+        }
+        getByName("debug") { ndk { abiFilters += "arm64-v8a" } }
+        getByName("release") { ndk { abiFilters += "arm64-v8a" } }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

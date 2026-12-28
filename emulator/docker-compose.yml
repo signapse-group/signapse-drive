@@ -1,0 +1,20 @@
+name: signapse-drive
+services:
+  android:
+    image: budtmo/docker-android:emulator_playstore_13.0@sha256:9ff294eb203cbf55dc90b65c8dc6a803c7f9b907de8c1a4bbf8ee620bc0336f2
+    devices:
+      - /dev/kvm:/dev/kvm
+    ports:
+      - "127.0.0.1:6080:6080"
+    environment:
+      USER_BEHAVIOR_ANALYTICS: "false"
+      WEB_VNC: "true"
+      EMULATOR_DEVICE: "Samsung Galaxy S10"
+      EMULATOR_NO_SKIN: "true"
+      EMULATOR_CONFIG_PATH: /tmp/drive.ini
+      EMULATOR_ADDITIONAL_ARGS: "-no-snapshot -memory 2048 -cores 2 -no-metrics -show-kernel"
+      SCREEN_WIDTH: "1500"
+      SCREEN_HEIGHT: "900"
+    volumes:
+      - ./drive.ini:/tmp/drive.ini:ro
+    shm_size: 1gb

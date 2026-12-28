@@ -29,7 +29,7 @@ class LabActivity : Activity() {
             setPadding(40, 32, 40, 32)
         }
         panel.addView(TextView(this).apply {
-            text = "Signapse Drive  /  M1     •     BS12     /     ARM64"
+            setText(R.string.lab_title)
             textSize = 26f
         })
         probe = Button(this).apply {
