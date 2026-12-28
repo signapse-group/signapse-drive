@@ -5,6 +5,7 @@
 **Mục tiêu** — Trên BS12, người lái chạm micro nổi, bấm phím vô lăng hoặc đọc câu đánh thức để ra lệnh bằng tiếng Việt. Nhận giọng nói và xác định lệnh ngay trên box. Khi nghỉ, mic đứng yên, không quảng cáo, không gửi thống kê. Mỗi lần gọi chỉ thực thi tối đa một hành động, kể cả khi hai nguồn kích hoạt đến cùng lúc.
 
 - [Kiến trúc, lựa chọn model và luồng sử dụng](DESIGN.md)
+- [Roadmap M0–M5, thứ tự ưu tiên và đề xuất CI](ROADMAP.md)
 - [Các giai đoạn, phụ thuộc và tiêu chí nghiệm thu](DELIVERY-AND-TEST.md)
 
 ## Phạm vi thay thế

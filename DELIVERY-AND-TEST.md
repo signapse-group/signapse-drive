@@ -1,6 +1,6 @@
 # Signapse Drive · Lộ trình triển khai và nghiệm thu
 
-[Phạm vi](README.md) · [Kiến trúc](DESIGN.md)
+[Phạm vi](README.md) · [Kiến trúc](DESIGN.md) · [Roadmap và CI](ROADMAP.md)
 
 Tất cả hoạt động bên dưới là đề xuất sau khi duyệt. Chưa cài APK, thu giọng nói, đo ứng dụng mới hay đổi lựa chọn trợ lý trên BS12.
 

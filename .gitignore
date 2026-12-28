@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.aar
+*.apk
+*.aab
+*.onnx
+*.wav
+*.pcm
+*.jks
+*.keystore
+*.log
+__pycache__/

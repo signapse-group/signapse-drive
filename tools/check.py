@@ -1,0 +1,47 @@
+"""CI checks for tracked files, documentation and the actual debug build."""
+from pathlib import Path
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+import zipfile
+
+files = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+for name in filter(None, files):
+    p = Path(name)
+    if p.suffix.lower() in {".apk", ".aar", ".aab", ".wav", ".pcm", ".onnx",
+                            ".keystore", ".jks", ".pem", ".log", ".mp3", ".m4a"}:
+        sys.exit(f"Unexpected binary or private data file: {p}")
+    if p.suffix != ".md":
+        continue
+    text = p.read_text(encoding="utf8")
+    if any(line.rstrip() != line for line in text.splitlines()):
+        sys.exit(f"Trailing whitespace in {p}")
+    for link, anchor in re.findall(r"\]\(([^)#]+\.md)(?:#([^)]+))?\)", text):
+        if "://" in link:
+            continue
+        doc = (p.parent / link).read_text(encoding="utf8")
+        headings = re.findall(r"^#+ (.*)$", doc, re.M)
+        if anchor and anchor not in [re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings]:
+            sys.exit(f"Broken link in {p}: {link}#{anchor}")
+
+if "--build" in sys.argv:
+    build = Path("app/build")
+    suites = [ET.parse(f).getroot() for f in (build/"test-results/testDebugUnitTest").glob("TEST-*.xml")]
+    if sum(int(s.get("tests"))-int(s.get("skipped")) for s in suites) < 3:
+        sys.exit("Missing unit tests")
+    manifest = ET.parse(build/"intermediates/merged_manifests/debug/processDebugManifest/AndroidManifest.xml")
+    permissions = {node.get("{http://schemas.android.com/apk/res/android}name")
+                   for node in manifest.getroot() if node.tag.startswith("uses-permission")}
+    if permissions != {"android.permission.RECORD_AUDIO"}:
+        sys.exit("Unexpected permissions")
+    with zipfile.ZipFile(build/"outputs/apk/debug/app-debug.apk") as apk:
+        libs = [f for f in apk.namelist() if f.endswith(".so")]
+        if {f.split("/")[1] for f in libs} != {"arm64-v8a"}:
+            sys.exit("Unexpected ABI")
+        for lib in ("libsherpa-onnx-jni.so", "libonnxruntime.so"):
+            if "lib/arm64-v8a/"+lib not in libs:
+                sys.exit("Missing native library")
+        if any(f.endswith((".onnx", ".wav", ".pcm")) for f in apk.namelist()):
+            sys.exit("Unexpected model or audio in APK")
+print("Checks passed")
