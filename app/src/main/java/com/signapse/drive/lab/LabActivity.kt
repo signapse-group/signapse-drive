@@ -53,7 +53,9 @@ class LabActivity : Activity() {
         val request = File(filesDir, "batch")
         if (request.isFile) {
             val args = request.readText().trim().split(" ")
-            if (request.delete()) measure { Benchmark(this).run(args[0], args[1].toInt()) }
+            if (request.delete()) measure {
+                Benchmark(this).run(args[0], args[1].toInt(), args.getOrNull(2)?.let(Profile::valueOf))
+            }
         }
     }
 

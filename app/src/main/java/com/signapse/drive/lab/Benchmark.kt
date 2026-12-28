@@ -33,7 +33,7 @@ class Benchmark(private val context: Context) {
         }
     }
 
-    fun run(model: String, threads: Int): String = buildString {
+    fun run(model: String, threads: Int, profile: Profile? = null): String = buildString {
         require(model in listOf("tiny", "base", "vi") && threads in 1..2)
         verify(model)
         val start = elapsedRealtime()
@@ -48,9 +48,15 @@ class Benchmark(private val context: Context) {
                     encoder = path("$model-encoder.int8.onnx"),
                     decoder = path("$model-decoder.int8.onnx"), language = "vi"),
                 tokens = path("$model-tokens.txt"), numThreads = threads)
-        val recognizer = OfflineRecognizer(config = OfflineRecognizerConfig(modelConfig = config))
+        val recognizer = OfflineRecognizer(config = OfflineRecognizerConfig(modelConfig = config,
+            decodingMethod = if (profile?.beam == true) "modified_beam_search" else "greedy_search"))
         try {
             appendLine("model=$model threads=$threads loadMs=${elapsedRealtime()-start} pssKiB=${Debug.getPss()}")
+            if (profile != null) {
+                appendLine("profile=$profile")
+                append(evaluate(recognizer, File(dir, "eval.zip"), profile))
+                return@buildString
+            }
             val vad = Vad(config = VadModelConfig(sileroVadModelConfig =
                 SileroVadModelConfig(model = path("silero.onnx"), minSilenceDuration = 0.65f)))
             try {

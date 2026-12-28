@@ -10,7 +10,8 @@ files = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
 for name in filter(None, files):
     p = Path(name)
     if p.suffix.lower() in {".apk", ".aar", ".aab", ".wav", ".pcm", ".onnx",
-                            ".keystore", ".jks", ".pem", ".log", ".mp3", ".m4a"}:
+                            ".keystore", ".jks", ".pem", ".log", ".mp3", ".m4a",
+                            ".ref", ".tsv", ".zip", ".gz", ".flac", ".parquet"}:
         sys.exit(f"Unexpected binary or private data file: {p}")
     if p.suffix != ".md":
         continue
@@ -42,7 +43,7 @@ if "--emulator" in sys.argv:
 if "--build" in sys.argv:
     build = Path("app/build")
     suites = [ET.parse(f).getroot() for f in (build/"test-results/testDebugUnitTest").glob("TEST-*.xml")]
-    for name, minimum in {"ScoreTest": 3, "WakeTest": 2}.items():
+    for name, minimum in {"ScoreTest": 3, "WakeTest": 2, "EvaluationTest": 4}.items():
         count = sum(int(s.get("tests"))-int(s.get("skipped")) for s in suites
                     if s.get("name") == "com.signapse.drive.lab."+name)
         if count < minimum:

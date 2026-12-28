@@ -9,6 +9,10 @@ local.properties
 *.onnx
 *.wav
 *.pcm
+*.ref
+*.tsv
+*.zip
+*.tar.gz
 *.jks
 *.keystore
 *.log
