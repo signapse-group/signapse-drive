@@ -3,7 +3,7 @@ import ctypes as c
 import os
 from pathlib import Path
 import sys
-import wave
+from clips import prompts, save
 
 import espeakng_loader as loader
 import numpy as np
@@ -29,10 +29,6 @@ def receive(data, count, events):
 engine.espeak_SetSynthCallback(receive)
 engine.espeak_Synth.argtypes = [c.c_char_p, c.c_size_t, c.c_uint, c.c_int,
                                c.c_uint, c.c_uint, c.c_void_p, c.c_void_p]
-# Synthetic prompts only. Indices correspond to the lab scorecard.
-prompts = ["mở bản đồ", "dừng nhạc", "bài tiếp theo", "mở nhạc",
-           "chỉ đường đến Hà Nội", "đừng mở nhạc", "hôm nay trời đẹp",
-           "trợ lý ơi", "trợ lý ơi", "trợ lý ơi mở bản đồ", "trợ lý mới"]
 for i, phrase in enumerate(prompts):
     frames.clear()
     engine.espeak_SetParameter(1, 165 if i == 7 else 145, 0)
@@ -40,8 +36,4 @@ for i, phrase in enumerate(prompts):
     if engine.espeak_Synth(raw, len(raw)+1, 0, 1, 0, 1, None, None) != 0 or not frames:
         raise RuntimeError(i)
     x = np.frombuffer(b"".join(frames), dtype="<i2")
-    y = np.interp(np.arange(0, len(x), rate/16000), np.arange(len(x)), x)
-    with wave.open(str(out / f"{i}.wav"), "wb") as wav:
-        wav.setparams((1, 2, 16000, 0, "NONE", ""))
-        wav.writeframes(y.astype("<i2").tobytes())
-    print(i, len(y))
+    save(out, i, x, rate)

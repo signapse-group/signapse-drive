@@ -2,7 +2,8 @@ param(
     [Parameter(Mandatory)][string]$Lab,
     [string]$Adb = "$env:LOCALAPPDATA\BS12-Tools\tools\platform-tools\adb.exe",
     [switch]$Stage,
-    [ValidateSet('tiny','base')][string[]]$Models = @('tiny','base'),
+    [switch]$ClipsOnly,
+    [ValidateSet('tiny','base','vi')][string[]]$Models = @('tiny','base','vi'),
     [ValidateRange(1,2)][int[]]$Threads = @(1,2)
 )
 $ErrorActionPreference = 'Stop'
@@ -22,24 +23,32 @@ function Invoke-BoxCommand {
     $output
 }
 $pkg = 'com.signapse.drive.lab'
+if ($Stage -and $ClipsOnly) { throw 'Use -Stage or -ClipsOnly' }
+$files = @()
 if ($Stage) {
     $apk = "$PSScriptRoot/../app/build/outputs/apk/debug/app-debug.apk"
     Invoke-BoxCommand install -r $apk
     Invoke-BoxCommand shell "run-as $pkg mkdir -p files"
     $files = foreach ($pin in (Get-Content "$PSScriptRoot/../app/src/main/assets/models.sha256")) {
         $hash, $name = $pin -split '  '
-        $path = if ($name -eq 'silero.onnx') { "$Lab/$name" } else {
-            "$Lab/sherpa-onnx-whisper-$($name.Split('-')[0])/$name"
+        $path = if ($name -eq 'silero.onnx') { "$Lab/$name" } elseif ($name -match '^(tiny|base)-') {
+            if ($Matches[1] -notin $Models) { continue }
+            "$Lab/sherpa-onnx-whisper-$($Matches[1])/$name"
+        } else {
+            if ('vi' -notin $Models) { continue }
+            "$Lab/sherpa-onnx-zipformer-vi-int8-2025-04-20/$name"
         }
         if ((Get-FileHash -LiteralPath $path).Hash -ne $hash) { throw "Bad hash $name" }
         Get-Item -LiteralPath $path
     }
+}
+if ($Stage -or $ClipsOnly) {
     $files += 0..10 | ForEach-Object { Get-Item -LiteralPath "$Lab/clips/$_.wav" }
     $tmp = "/data/local/tmp/drive-$([guid]::NewGuid().ToString('N'))"
     try {
         foreach ($file in $files) {
             Invoke-BoxCommand push $file.FullName $tmp | Out-Null
-            Invoke-BoxCommand shell "run-as $pkg sh -c 'cat > files/$($file.Name)' < $tmp"
+            Invoke-BoxCommand shell "run-as $pkg sh -c 'umask 077; cat > files/$($file.Name)' < $tmp"
         }
     } finally {
         Invoke-BoxCommand shell "rm -f $tmp"

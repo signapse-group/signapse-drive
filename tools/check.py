@@ -28,8 +28,11 @@ for name in filter(None, files):
 if "--build" in sys.argv:
     build = Path("app/build")
     suites = [ET.parse(f).getroot() for f in (build/"test-results/testDebugUnitTest").glob("TEST-*.xml")]
-    if sum(int(s.get("tests"))-int(s.get("skipped")) for s in suites) < 3:
-        sys.exit("Missing unit tests")
+    for name, minimum in {"ScoreTest": 3, "WakeTest": 2}.items():
+        count = sum(int(s.get("tests"))-int(s.get("skipped")) for s in suites
+                    if s.get("name") == "com.signapse.drive.lab."+name)
+        if count < minimum:
+            sys.exit(f"Missing unit tests in {name}")
     manifest = ET.parse(build/"intermediates/merged_manifests/debug/processDebugManifest/AndroidManifest.xml")
     permissions = {node.get("{http://schemas.android.com/apk/res/android}name")
                    for node in manifest.getroot() if node.tag.startswith("uses-permission")}
