@@ -1,0 +1,78 @@
+# Signapse Drive · Thiết kế Kotlin và Sherpa-ONNX
+
+[Phạm vi](README.md) · [Lộ trình và kiểm thử](DELIVERY-AND-TEST.md)
+
+## 1. Ranh giới kiến trúc
+
+Thiết bị đích là DSB-0230, S10A_123, Android 13 API 33, 1280×720 ở 30 Hz. Bộ cài Kiki có split arm64. Xác nhận ABI, CPU, RAM khả dụng và thiết bị thu thực tế trước khi chốt cấu hình. Chọn một tiến trình, một mô-đun ứng dụng Kotlin, phân tách theo trách nhiệm. Dùng API Android chuẩn, AndroidX, coroutine và bản Android của Sherpa-ONNX. Chốt phiên bản tương thích và checksum khi bắt đầu triển khai. Không nhúng lại mã, model, khóa, tài khoản hay tài nguyên của Kiki.
+
+| Thành phần dự kiến | Đầu vào → đầu ra | Trách nhiệm và giới hạn |
+|---|---|---|
+| Giao diện và thiết lập | Lựa chọn người dùng → cấu hình cục bộ | Chọn app, bật wake word, cấp quyền theo nhu cầu, xem trạng thái và tắt ngay. Không WebView hoặc banner. |
+| Nguồn kích hoạt | Chạm, phím, phiên trợ lý hệ thống, wake word → yêu cầu bắt đầu/hủy | Gắn nguồn và thời điểm monotonic. Loại key repeat, hợp nhất tín hiệu kép, không lưu nội dung hội thoại. |
+| Điều phối phiên | Yêu cầu → một phiên có ID, timeout và kết quả | Chỉ một phiên sở hữu mic. Bỏ kết quả đến muộn của phiên đã hủy, bảo đảm chỉ gửi một lệnh. |
+| Âm thanh | AudioRecord → khung PCM, VAD, KWS | Sở hữu recorder, bộ đệm vòng, phát hiện bị tắt tiếng, thay đổi route và mất quyền. KWS phát hiện câu đánh thức, VAD phát hiện đoạn có tiếng nói. |
+| Nhận dạng | Đoạn nói → văn bản tiếng Việt | Tách model và bộ giải mã khỏi session. Trả thời gian, trạng thái lỗi và độ tin cậy nếu model hỗ trợ. |
+| Hiểu lệnh | Văn bản → hành động, tham số, yêu cầu làm rõ | Luật cục bộ, không gửi transcript ra dịch vụ AI. Chỉ chấp nhận danh sách hành động cho phép. |
+| Tích hợp | Lệnh → Maps, trình phát hoặc app được chọn | Kiểm tra app đích, khả năng xử lý, phân biệt mở, tìm kiếm và đã phát. |
+| Phản hồi và đo | Trạng thái → icon tĩnh, âm báo hoặc TTS offline, số đo tổng hợp | Chỉ lưu chỉ số cục bộ khi bật chẩn đoán, tắt mặc định. Không ghi PCM, transcript, địa chỉ hay nội dung thông báo vào log. |
+
+## 2. Phiên nghe và ưu tiên độ trễ
+
+**Nghỉ → kích hoạt → thu câu → giải mã → hiểu lệnh → thực thi → phản hồi → nghỉ.** Có thể chuyển sang hủy hoặc tạm ngưng từ bất kỳ bước nào. Khi lỗi phải trả audio focus, dọn stream của phiên, bỏ bộ đệm và khôi phục đúng trạng thái trước đó.
+
+- **Nghỉ, wake word tắt.** Đóng AudioRecord, không chạy ASR, không polling, không giữ khóa CPU dài hạn. Nếu còn mic nổi thì chỉ duy trì cửa sổ và thành phần cần thiết theo vòng đời hợp lệ. Không mở mic để giữ tiến trình sống.
+- **Nghỉ, wake word bật.** Một recorder, một bộ dò từ khóa nhỏ. Không chạy ASR liên tục. Thử PCM mono 16 kHz, 16 bit, khung 20 ms và đệm vòng 300–500 ms trong RAM. Nếu route chỉ hỗ trợ tần số khác, thu native và resample một lần. Đo chi phí. Không lọc mất âm đầu bằng VAD quá mạnh.
+- **Kích hoạt.** Phím và chạm bỏ qua KWS. Khi KWS nhận từ khóa, tiếp tục cùng luồng audio để giữ phần lệnh nói liền sau từ khóa. Loại phần đánh thức dựa theo ranh giới phát hiện. Bỏ key-down lặp, thử cửa sổ chống trùng 300 ms theo nguồn. Chạm lần hai sau cửa sổ này hủy phiên. Khi đang đợi xử lý, không xếp hàng lệnh cũ.
+- **Thu câu.** Thử ngưỡng chờ nói 4 s, im cuối câu 450/650/850 ms và giới hạn câu 12 s. Chọn ngưỡng qua ca địa danh dài và câu ngắt quãng. Khi không đủ tiếng nói, thông báo ngắn rồi dừng. Không đoán lệnh từ tiếng ồn.
+- **Thực thi.** Tách tác vụ đọc mic, suy luận và cập nhật UI. Luồng thu chỉ ghi buffer giới hạn, không cấp phát mỗi khung hoặc chờ I/O. Một hàng đợi suy luận có giới hạn, không chạy song song nhiều decoder. Quá tải gây mất mẫu thì hủy có thông báo. Không tự lặp tác vụ đã gửi.
+- **Phản hồi.** Chỉ xin audio focus ngắn khi cần nghe rõ hoặc phát phản hồi. Giảm âm lượng bằng cơ chế focus được hỗ trợ, tránh thay đổi âm lượng hệ thống. Tạm ngưng nhận wake word trong TTS của ứng dụng. Khi kết thúc chỉ tiếp tục bài nhạc do chính phiên vừa tạm dừng nếu người dùng chưa thay đổi trạng thái. Không tự phát lại sau lệnh “dừng nhạc”.
+- **Gián đoạn.** Ưu tiên cuộc gọi, chỉ đường, camera lùi và ứng dụng đang dùng mic. Khi recorder nhận toàn mẫu 0, kiểm tra trạng thái silenced/route trước khi kết luận không có tiếng. Không tranh mic hoặc khởi động lại vô hạn. Kiểm tra lại khi có sự kiện route/focus/quyền.
+
+## 3. Quyết định model
+
+| Phần | Lựa chọn thử nghiệm | Cách quyết định |
+|---|---|---|
+| Runtime | [Sherpa-ONNX Android](https://k2-fsa.github.io/sherpa/onnx/android/index.html), [mã nguồn Apache-2.0](https://github.com/k2-fsa/sherpa-onnx) | ARM64 CPU, bắt đầu 1 luồng, so với 2. Không bật GPU/NNAPI mặc định vì Maps và đường truyền hình cũng cần tài nguyên đồ họa. Kiểm tra xung đột thư viện native và khả năng chạy khi cắt mạng ngay lần đầu. |
+| ASR A | [Zipformer vi 30M INT8 offline](https://k2-fsa.github.io/sherpa/onnx/pretrained_models/offline-transducer/index.html), [model gốc hynt](https://huggingface.co/hynt/Zipformer-30M-RNNT-6000h) | Mốc thử nhẹ, giải mã sau khi kết thúc đoạn. Đo thời gian từ cuối câu đến hành động. Model gốc ghi CC BY-NC-ND 4.0. Xác minh quyền dùng bản chuyển đổi INT8 và quyền phân phối trước khi chọn. |
+| ASR B | [VietNote Zipformer 78M Streaming](https://huggingface.co/Kaisye/VietNote-Zipformer-78M-Streaming) | Thử khi A chậm cuối câu hoặc sai tên tiếng Anh. Có thể xử lý khi đang nói, chỉ thực thi kết quả cuối. Kiểm tra cả bộ token và hỗ trợ runtime. Model ghi CC BY-NC-SA 4.0. |
+| VAD | Silero VAD tương thích Sherpa-ONNX | Đo cắt mất âm đầu/đuôi, tác động nhạc nền. Với chế độ phím có thể dùng nhấn giữ để chẩn đoán lỗi endpoint. |
+| KWS | [Danh mục Sherpa KWS](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html) hoặc model từ khóa tiếng Việt độc lập tương thích ONNX | Chưa xác nhận model sẵn dùng cho câu tiếng Việt mong muốn. Không giả định có thể đưa từ Việt vào model Anh/Trung. Kiểm tra tokenizer, âm vị và dữ liệu huấn luyện. Nếu thiếu, lập gói huấn luyện riêng từ mẫu có đồng ý và giấy phép phù hợp. |
+| TTS | Thử giọng vi-VN Android đã cài có thể chạy offline. Đối chứng [Piper tiếng Việt](https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN) nếu thiếu | Kiểm tra thực tế khi mất mạng và license từng giọng. Nạp khi cần, dùng âm báo ngắn nếu lỗi. Không để TTS chặn thao tác mở bản đồ. |
+
+**Quy tắc chọn.** Ưu tiên model đạt độ đúng lệnh và tên riêng trên tập chưa từng tinh chỉnh, sau đó so p95 cuối câu, tải CPU và PSS. So hai chiến lược giữ model sau phiên và nhả sau 60–180 s không dùng. Khi hệ thống báo áp lực bộ nhớ, nhả ASR/TTS trước, không dừng KWS đang được bật nếu vẫn đủ tài nguyên. Ghi tên, phiên bản, nguồn, SHA-256, tokenizer, sample rate, license và quyền phân phối cho từng tài sản. Nếu quyền dùng không rõ, không đưa vào bộ phát hành. Không có model phù hợp thì quay lại bước chọn model.
+
+## 4. Tích hợp Android và xe
+
+### Micro nổi, quyền và khởi động
+
+Dùng WindowManager với TYPE_APPLICATION_OVERLAY sau khi người dùng cấp quyền vẽ đè. Chỉ có cửa sổ nhỏ vừa vùng chạm, không lấy focus, không phủ kín màn hình. Chạm gọi, kéo di chuyển, giới hạn theo inset và nhớ vị trí tương đối. Đổi icon duy nhất khi đổi trạng thái sẵn sàng, nghe, xử lý, lỗi. Không animator vô hạn, sóng âm liên tục hoặc callback theo mỗi frame. Nếu quyền bị từ chối, vẫn dùng nút trong ứng dụng và thử phím hệ thống.
+
+Xin RECORD_AUDIO khi bật tính năng giọng nói. Khai báo foreground service loại microphone và quyền tương ứng với target SDK khi cần nghe nền. Cho phép người dùng dừng nghe từ thông báo. Xử lý quyền thông báo Android 13 riêng. Bắt đầu nghe từ giao diện đang hiển thị hoặc đường kích hoạt hợp lệ đã kiểm chứng. Không giả định quyền overlay, boot receiver hoặc tiến trình còn sống đủ quyền mở mic. Test reboot lạnh, mở khóa, sleep/wake và thu hồi quyền. Nếu không tự khôi phục được, hiển thị trạng thái cần người dùng kích hoạt lại và ghi nhận thiếu chức năng tự khởi động.
+
+### Phím vô lăng
+
+1. Trên xe đỗ, ghi thời điểm nhấn ngắn/dài, app trước và sau, sự kiện phím có thể quan sát hợp lệ, đường gọi ASSIST/VOICE_ASSIST, media button hoặc lựa chọn trợ lý của firmware. Không suy từ DHU.
+2. Nếu Android chuyển qua vai trò trợ lý, thử ROLE_ASSISTANT và thành phần VoiceInteractionService/phiên trợ lý phù hợp. Người dùng chọn mặc định qua giao diện hệ thống. Nếu firmware cho gán app, dùng Activity tiếp nhận phím qua tùy chọn chính thức.
+3. Nếu phím phát media key, kiểm tra quyền nhận sự kiện của phiên hiện hữu, không tạo trình phát giả để giành phím. Nếu firmware mở cứng Kiki và không có cài đặt gán lại, đánh dấu chặn thay thế hoàn toàn. Không giả danh package, sửa firmware, dùng root hay Accessibility để chặn phím.
+
+### Lệnh và ứng dụng đích
+
+| Ví dụ | Cách xử lý | Trường hợp chưa đủ dữ liệu |
+|---|---|---|
+| “Chỉ đường đến đường Ba Tháng Hai, quận Mười” | Nhận tiền tố, giữ nguyên địa danh, mã hóa tham số và gọi Google Maps theo intent điều hướng | Hỏi lại khi trống. Nếu chỉ mở được tìm kiếm, báo đang tìm. |
+| “Dẫn đường về nhà” | Dùng địa điểm do người dùng lưu cục bộ | Chưa có địa điểm thì đề nghị thiết lập khi xe đỗ. Không tự suy đoán. |
+| “Mở Spotify”, “mở bản đồ” | Tra bảng bí danh và package đã cho phép, kiểm tra ứng dụng đích | Nếu thiếu ứng dụng, báo ngắn, không tự cài hoặc chuyển sang ứng dụng khác. |
+| “Mở nhạc bolero”, “phát bài … của …” | Ưu tiên lệnh tìm/phát trước luật mở ứng dụng. Dùng chức năng công khai của trình phát. Kiểm tra trạng thái phát nếu được cấp quyền. | Nếu chỉ hỗ trợ tìm kiếm thì phải ghi rõ chưa tự phát. Không coi mở app là hoàn thành lệnh. |
+| “Dừng nhạc”, “bài tiếp”, “bài trước” | Chọn MediaController của ứng dụng đang phát và kiểm tra action được hỗ trợ | Khi nhiều phiên không rõ đích, ưu tiên app người dùng đã chọn hoặc hỏi lại. |
+| “Đừng mở nhạc”, câu ngoài phạm vi | Kiểm tra phủ định và mức khớp trước khi dispatch | Không thực thi với câu mơ hồ hoặc có nhiều lệnh xung đột. |
+
+Giữ văn bản có dấu cho tham số. Dùng bản chuẩn hóa chữ thường, dấu câu và từ đồng nghĩa cho so khớp. Không đổi số nhà, tên đường và tên bài hát bằng một quy tắc chung. Không mở URL hoặc package tùy ý lấy từ lời nói. Định tuyến một lệnh mỗi phiên. Nếu Android chặn mở Activity từ nền, thử đường tương tác trợ lý hợp lệ và cung cấp nút xác nhận. Không báo thành công khi bị chặn.
+
+Quyền truy cập phiên nhạc qua MediaSessionManager có thể cần người dùng bật NotificationListenerService. Giải thích phạm vi truy cập, không đọc/lưu nội dung thông báo, cho phép từ chối. Không yêu cầu danh bạ, vị trí riêng, toàn bộ danh sách app hoặc INTERNET trong bản lõi nếu không có nhu cầu. Khi mở Maps hoặc gửi truy vấn nhạc, ứng dụng đích có thể đưa nội dung ra mạng. Chế độ offline của trợ lý không đảm bảo các app đó offline.
+
+## 5. Tài liệu nền tảng
+
+- [Foreground service microphone](https://developer.android.com/develop/background-work/services/fgs/service-types) và [giới hạn khởi chạy nền theo API](https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start). Tách hành vi Android 13 thực tế khỏi các giới hạn bổ sung từ Android 14.
+- [Chia sẻ đầu vào âm thanh](https://developer.android.com/media/platform/sharing-audio-input), [audio focus](https://developer.android.com/media/optimize/audio-focus), [MediaSessionManager](https://developer.android.com/reference/android/media/session/MediaSessionManager).
+- [RoleManager](https://developer.android.com/reference/android/app/role/RoleManager), [Google Maps Intents](https://developers.google.com/maps/documentation/urls/android-intents).
