@@ -2,7 +2,7 @@
 
 [Phạm vi](README.md) · [Kiến trúc](DESIGN.md) · [Roadmap và CI](ROADMAP.md)
 
-Tất cả hoạt động bên dưới là đề xuất sau khi duyệt. Chưa cài APK, thu giọng nói, đo ứng dụng mới hay đổi lựa chọn trợ lý trên BS12.
+Đã cài APK lab, đo tín hiệu mic và chạy mẫu tổng hợp trên BS12. Xem [biên bản M0–M1](LAB.md). Chưa thu bộ giọng người dùng, đổi trợ lý mặc định hay thử trên xe. Các ngưỡng bên dưới vẫn là mục tiêu đề xuất.
 
 ## 1. Lộ trình theo phụ thuộc
 

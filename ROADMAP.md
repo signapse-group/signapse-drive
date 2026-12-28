@@ -1,6 +1,6 @@
 # Signapse Drive · Roadmap và kiểm thử liên tục
 
-**Đề xuất để duyệt.** Repo hiện có đặc tả, chưa có dự án Gradle, APK hay workflow. Ưu tiên M0–M1 trong **4–7 ngày công** để quyết định có thể thay Kiki trên BS12 hay chỉ tiếp tục bản thử nội bộ. Đặt lịch thử xe đỗ ngay từ M0.
+**Đang ở M0–M1.** Đã có dự án Gradle, APK lab, GitHub Actions và [kết quả thử trên BS12](LAB.md). Chưa chọn engine hoặc xác nhận phím trên xe. Ước tính ban đầu cho M0–M1 là **4–7 ngày công**.
 
 [README](README.md) xác định sáu khả năng bắt buộc. [DESIGN](DESIGN.md) mô tả kiến trúc một mô-đun Kotlin. [DELIVERY-AND-TEST](DELIVERY-AND-TEST.md) là căn cứ cho ngưỡng đo, số mẫu và hoàn tác. Tài liệu này sắp thứ tự làm việc và xác định bằng chứng cần có trước mỗi quyết định.
 

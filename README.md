@@ -1,6 +1,8 @@
 # Signapse Drive
 
-**Bản đề xuất để review · Chưa triển khai.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký sẽ được chọn sau khi kiểm thử.
+**Bản đo nội bộ M1 · Chưa đủ điều kiện thay Kiki.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký phát hành sẽ được chọn sau khi kiểm thử.
+
+- [Kết quả M0–M1 trên BS12, cách build và chạy lại](LAB.md)
 
 **Mục tiêu** — Trên BS12, người lái chạm micro nổi, bấm phím vô lăng hoặc đọc câu đánh thức để ra lệnh bằng tiếng Việt. Nhận giọng nói và xác định lệnh ngay trên box. Khi nghỉ, mic đứng yên, không quảng cáo, không gửi thống kê. Mỗi lần gọi chỉ thực thi tối đa một hành động, kể cả khi hai nguồn kích hoạt đến cùng lúc.
 
@@ -28,6 +30,6 @@
 3. Làm bản bấm để nói, sau đó tích hợp phím và wake word. Đo riêng từng nguồn kích hoạt và thử chung trên xe đỗ.
 4. Cài song song bằng package riêng sau khi được duyệt thử trên thiết bị. Mỗi lượt đo chỉ có một trợ lý nghe nền. Có thể chuyển lại Kiki mà không gỡ bản gốc.
 
-**Đề xuất cho vòng đầu** — Kotlin native, Sherpa-ONNX CPU ARM64, luật lệnh cục bộ, giao diện View tĩnh, thử Google Maps và Spotify trước. Đây là lựa chọn dự kiến dựa trên dữ liệu hiện có. Chưa có kết quả benchmark cho ứng dụng mới.
+**Bản lab hiện tại** dùng Kotlin native, Sherpa-ONNX CPU ARM64 và bộ chấm lệnh cục bộ. Lab chỉ đo, chưa mở ứng dụng đích hay nghe nền.
 
 Số liệu tham chiếu lấy từ các phép đo BS12 ngày 28/12/2026 và phân tích Kiki 26.12.01.03. Xem [điều kiện đo và giới hạn so sánh](DELIVERY-AND-TEST.md#2-mốc-so-sánh-và-cách-đo).
