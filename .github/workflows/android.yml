@@ -28,5 +28,6 @@ jobs:
           mkdir -p app/libs
           curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.13.8/sherpa-onnx-1.13.8.aar -o app/libs/sherpa.aar
           sha256sum --check gradle/sherpa.sha256
-      - run: ./gradlew --no-daemon testDebugUnitTest assembleDebug lintDebug
-      - run: python3 tools/check.py --build
+      - run: docker compose -f emulator/docker-compose.yml config -q
+      - run: ./gradlew --no-daemon testDebugUnitTest assembleDebug assembleEmulator lintDebug
+      - run: python3 tools/check.py --build --emulator

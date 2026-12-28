@@ -14,7 +14,7 @@
 
 Trên 48 câu đọc FLEURS dành cho kiểm thử, greedy đạt tỷ lệ lỗi từ 8,17%, p95 giải mã 1,39 giây. Beam search giảm tỷ lệ lỗi xuống 7,98% nhưng tăng thời gian CPU 26%. Nạp model mất khoảng 5,8–6 giây và PSS quan sát được vượt 300 MiB ở câu dài.
 
-[Cách build và kết quả vòng đầu](LAB.md) · [Phân tích Zipformer VI](M1-VI.md) · [186 lượt đo](BS12-VI.csv) · [CI trên main](https://github.com/signapse-group/signapse-drive/actions/workflows/android.yml?query=branch%3Amain)
+[Cách build và kết quả vòng đầu](LAB.md) · [Chạy Lab trên Docker Android 13 khi không có BS12](emulator/README.md) · [Phân tích Zipformer VI](M1-VI.md) · [186 lượt đo](BS12-VI.csv) · [CI trên main](https://github.com/signapse-group/signapse-drive/actions/workflows/android.yml?query=branch%3Amain)
 
 ## Mục tiêu sản phẩm
 
