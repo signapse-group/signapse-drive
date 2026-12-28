@@ -2,8 +2,21 @@
 
 **Bản đo nội bộ M1 · Chưa đủ điều kiện thay Kiki.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký phát hành sẽ được chọn sau khi kiểm thử.
 
-- [Kết quả M0–M1 trên BS12, cách build và chạy lại](LAB.md)
-- [M1 tiếp theo · Giọng Việt thật và tối ưu Zipformer VI](M1-VI.md)
+## Tiến độ ngày 29/12/2026
+
+| Mốc | Đã kiểm chứng | Còn mở |
+|---|---|---|
+| M0 · Khả thi trên BS12 | Xác nhận ARM64, Android 13, tín hiệu mic 16 kHz và ứng dụng nhận intent Maps, Spotify. | Thử phím vô lăng, mic cabin, quyền sau khởi động lại và hành động thực tế trên xe đỗ. |
+| M1 · Đang thử engine | Đã chạy APK Kotlin/Sherpa-ONNX trên BS12, so sánh 3 model, đo 72 câu đọc thật và thử lệnh tổng hợp. GitHub Actions chạy build, lint và 9 kiểm thử JVM. | Chưa chốt ASR hoặc câu đánh thức. Cần giảm thời gian nạp và bộ nhớ, kiểm tra lệnh ngắn, phủ định và tên riêng bằng giọng thật trong cabin. |
+| M2–M5 · Chưa triển khai | Bản lab chỉ đo, không gửi lệnh, không nghe nền và không thay trợ lý mặc định. | Chờ kết quả M1 trước khi triển khai bản bấm để nói. |
+
+**Cấu hình thử tiếp theo** là Zipformer VI INT8, 2 luồng, giải mã greedy và đệm 200 ms trước câu dài tối đa 2 giây. Với giọng tổng hợp Piper, số lệnh đúng tăng từ 2/5 lên 4/5. Chưa xác minh lợi ích này trên lệnh người thật.
+
+Trên 48 câu đọc FLEURS dành cho kiểm thử, greedy đạt tỷ lệ lỗi từ 8,17%, p95 giải mã 1,39 giây. Beam search giảm tỷ lệ lỗi xuống 7,98% nhưng tăng thời gian CPU 26%. Nạp model mất khoảng 5,8–6 giây và PSS quan sát được vượt 300 MiB ở câu dài.
+
+[Cách build và kết quả vòng đầu](LAB.md) · [Phân tích Zipformer VI](M1-VI.md) · [186 lượt đo](BS12-VI.csv) · [CI trên main](https://github.com/signapse-group/signapse-drive/actions/workflows/android.yml?query=branch%3Amain)
+
+## Mục tiêu sản phẩm
 
 **Mục tiêu** — Trên BS12, người lái chạm micro nổi, bấm phím vô lăng hoặc đọc câu đánh thức để ra lệnh bằng tiếng Việt. Nhận giọng nói và xác định lệnh ngay trên box. Khi nghỉ, mic đứng yên, không quảng cáo, không gửi thống kê. Mỗi lần gọi chỉ thực thi tối đa một hành động, kể cả khi hai nguồn kích hoạt đến cùng lúc.
 
