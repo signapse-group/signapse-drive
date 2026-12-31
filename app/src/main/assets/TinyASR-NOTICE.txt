@@ -1,0 +1,4 @@
+TinyASR by dkaraush and contributors, Apache License 2.0
+https://github.com/dkaraush/tinyasr/tree/c2e03f26442ab2e4b9e14c3919a85eede2f86d84
+The Vietnamese model in the TinyASR trial was modified by Signapse on 2026-12-31.
+Only three quantized output rows were fine-tuned. See TinyASR-LICENSE.txt.

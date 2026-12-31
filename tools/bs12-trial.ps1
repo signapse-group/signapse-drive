@@ -1,10 +1,14 @@
-# PS7. Self-contained R, lab audio staged only for the emulator.
+# PS7. Self-contained TinyASR or isolated R4 control, lab audio staged only for the emulator.
 param([string]$Lab=(Join-Path $env:LOCALAPPDATA 'BS12-Tools/drive-lab'),
-      [switch]$Build,[switch]$DockerTest,[switch]$Integration,[switch]$KeepInstalled)
+      [switch]$R4Control,[switch]$Build,[switch]$DockerTest,[switch]$Integration,[switch]$KeepInstalled)
 . "$PSScriptRoot/emulator-common.ps1"
 Invoke-DriveExclusive -Owner 'BS12 internal trial' -Task {
     if (!$Build -and !$DockerTest) { throw 'Select -Build and/or -DockerTest' }
-    $package='com.signapse.drive.bs12test'
+    $package=if($R4Control){'com.signapse.drive.r4control'}else{'com.signapse.drive.bs12test'}
+    $buildDir=if($R4Control){"$repo/build/r4-control"}else{"$repo/app/build"}
+    $engine=if($R4Control){'R4'}else{'TinyASR'}
+    $count=if($R4Control){12}else{9}
+    if($R4Control -and $Integration){throw 'Integration probes target the main package only'}
     $ns='com.signapse.drive.lab'
     $target=Join-Path $repo 'build/bs12'
     [void][IO.Directory]::CreateDirectory($target)
@@ -17,17 +21,18 @@ Invoke-DriveExclusive -Owner 'BS12 internal trial' -Task {
     if ($Build) {
         Push-Location $repo
         try {
-            ./gradlew.bat --offline --no-daemon --max-workers=1 '-Dorg.gradle.jvmargs=-Xmx1024m -Dfile.encoding=UTF-8' `
-                '-Pkotlin.compiler.execution.strategy=in-process' "-PtrialLab=$Lab" `
+            ./gradlew.bat --project-cache-dir "$repo/.gradle/drive-$engine" --offline --no-daemon --max-workers=1 '-Dorg.gradle.jvmargs=-Xmx1024m -Dfile.encoding=UTF-8' `
+                '-Pkotlin.compiler.execution.strategy=in-process' "-PtrialLab=$Lab" "-Pr4Control=$($R4Control.IsPresent.ToString().ToLowerInvariant())" `
                 :app:assembleTrial :app:assembleTrialEmulator :app:testTrialUnitTest :app:lintTrial
             if ($LASTEXITCODE) { throw 'Trial build failed' }
         } finally { Pop-Location }
     }
     $pinMap=@{}
     foreach($type in 'trial','trialEmulator') {
-        $apk="$repo/app/build/outputs/apk/$type/app-$type.apk"
+        if(!$R4Control -and $type -eq 'trialEmulator'){$package='com.signapse.drive.tinytest'}
+        $apk="$buildDir/outputs/apk/$type/app-$type.apk"
         $abi=if($type -eq 'trial'){'arm64-v8a'}else{'x86_64'}
-        $xml=[xml](Get-Content "$repo/app/build/intermediates/merged_manifests/$type/process${type}Manifest/AndroidManifest.xml" -Raw)
+        $xml=[xml](Get-Content "$buildDir/intermediates/merged_manifests/$type/process${type}Manifest/AndroidManifest.xml" -Raw)
         if($xml.manifest.package -ne $package -or ($xml.SelectNodes('//uses-permission')|Where-Object { $_.GetAttribute('name','http://schemas.android.com/apk/res/android') -eq 'android.permission.INTERNET' })){throw 'Unexpected application or network permission'}
         if($xml.SelectNodes('//instrumentation').Count -ne (3 * [int]($type -eq 'trialEmulator'))){throw 'Wrong instrumentation'}
         & "$sdk/apksigner.bat" verify --print-certs $apk
@@ -43,14 +48,14 @@ Invoke-DriveExclusive -Owner 'BS12 internal trial' -Task {
                 try {$pins[$item.Name]=[Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($data))}
                 finally {$data.Dispose()}
             }
-            if($pins.Count -ne 12){throw 'Missing R models'}
+            if(($entries -contains "lib/$abi/libdrive_tiny.so") -eq $R4Control.IsPresent -or $pins.ContainsKey("vi-tdt.tzf") -eq $R4Control.IsPresent -or $pins.Count -ne $count){throw 'Wrong engine assets'}
             if($type -eq 'trial'){$pinMap=$pins}
-            foreach($key in $pins.Keys){if($pinMap[$key] -ne $pins[$key]){throw "Different R model: $key"}}
+            foreach($key in $pins.Keys){if($pinMap[$key] -ne $pins[$key]){throw "Different trial model: $key"}}
         } finally {$archive.Dispose()}
         $hash=(Get-FileHash $apk).Hash
         Write-Host "$abi $hash"
         if ($type -eq 'trial') {
-            $name="Signapse-Drive-BS12-R-$($hash.Substring(0,10)).apk"
+            $name="Signapse-Drive-BS12-$engine-$($hash.Substring(0,10)).apk"
             Copy-Item -LiteralPath $apk -Destination "$target/$name"
             "$hash  $name"|Set-Content "$target/$name.sha256" -Encoding ascii
         }
@@ -95,7 +100,7 @@ Invoke-DriveExclusive -Owner 'BS12 internal trial' -Task {
             $digest,$asset=$line -split '\s+'
             if($digest -ne $pins[$asset]){throw 'Private models mismatch'}
         }
-        if(@($result).Count -ne 12){throw 'Incomplete private models'}
+        if(@($result).Count -ne $count){throw 'Incomplete private models'}
         $report=@()
         foreach($kind in 'clips','neural/clips'){
             $entries=0..10|ForEach-Object {"$_.wav"}
@@ -106,13 +111,15 @@ Invoke-DriveExclusive -Owner 'BS12 internal trial' -Task {
             Invoke-DriveAdb shell "run-as $package sh -c 'umask 077; mkdir -p files/trial-fixtures && cd files/trial-fixtures && tar -xf -' < $remote"
             $output=Invoke-DriveAdb shell am instrument -w "$package/$ns.TrialProbe"
             $output|Write-Host
-            if($output -notcontains 'INSTRUMENTATION_CODE: -1'){throw 'Trial probe failed'}
+            if(($output -join " ") -notmatch "engine=$engine\b"){throw 'Unexpected trial engine'}
+            if($output -notcontains 'INSTRUMENTATION_CODE: -1' -and !($output -match 'decisions=.*WRONG_')){throw 'Trial probe failed'}
             $decisions=($output|Where-Object {$_ -like '*decisions=*'}) -replace '^.*decisions=',''
             $distances=($output|Where-Object {$_ -like '*distances=*'}) -replace '^.*distances=',''
             if(($decisions -split ',').Count -ne 7 -or ($distances -split ',').Count -ne 10){throw 'Incomplete results'}
             $report+=[pscustomobject]@{suite=$kind;apk=$hash;decisions=$decisions;distances=$distances}
         }
-        $report|Export-Csv "$target/smoke.csv"
+        $report|Export-Csv "$target/smoke-$engine.csv"
+        if ($report.decisions -match "WRONG_") {throw "Wrong acceptance in $engine simulation. See smoke-$engine.csv"}
         if ($Integration) {
             # Both probes read only synthetic Piper fixtures from the last replay.
             $paths=($entries -join " ")

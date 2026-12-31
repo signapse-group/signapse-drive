@@ -80,6 +80,7 @@ class Benchmark(private val context: Context, private val onLoaded: () -> Unit =
             }
             val hex = digest.digest().joinToString("") { "%02x".format(it) }
             when (name) {
+                TinyChain.MODEL -> require(hex == context.getString(R.string.tiny_pin))
                 "extended.onnx" -> require(hex == context.getString(R.string.encoder_pin))
                 "r4-extended.onnx" -> require(hex == context.getString(R.string.cabin_pin))
                 "r4.ort" -> require(hex == context.getString(R.string.ort_pin))

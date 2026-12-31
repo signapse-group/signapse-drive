@@ -8,6 +8,9 @@ local.properties
 *.aab
 *.onnx
 *.ort
+*.tzf
+*.tzf.gz
+libdrive_tiny.so
 music-veto*.f32
 wake-prefix*.f32
 *.wav

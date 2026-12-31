@@ -51,7 +51,7 @@ class TrialActivity : Activity() {
                 TrialModels.install(app)
                 null
             } catch (_: IllegalStateException) {
-                "Bộ nhận giọng nói không khớp bản R. Hãy cài lại APK thử nghiệm BS12."
+                getString(R.string.trial_model_mismatch)
             } catch (_: Exception) {
                 "Không thể chuẩn bị dữ liệu. Kiểm tra dung lượng trống rồi thử lại."
             }

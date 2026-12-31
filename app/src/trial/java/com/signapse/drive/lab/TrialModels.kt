@@ -10,15 +10,24 @@ import java.security.MessageDigest
 
 /** Only called on a worker thread. Serialize recreation and retries within this process. */
 internal object TrialModels {
+    private const val DECODER = "r4-decoder.onnx"
+    private const val EXTENDED = "r4-extended.onnx"
+    private const val VAD = "silero.onnx"
+
     @Synchronized fun install(context: Context) {
         val pins = listOf("models.sha256", "r4.sha256").flatMap { name ->
             context.assets.open(name).bufferedReader().use { it.readLines() }
         }.associate { it.substringAfter("  ") to it.substringBefore("  ") }
-        val expected = listOf(
-            "r4-decoder.onnx", "r4-joiner.onnx", "tokens.txt", "silero.onnx",
+        val engine = if (context.resources.getBoolean(R.bool.use_tiny_asr)) {
+            mapOf(TinyChain.MODEL to context.getString(R.string.tiny_pin))
+        } else {
+            listOf(DECODER, "r4-joiner.onnx", "tokens.txt").associateWith { pins.getValue(it) } +
+                (EXTENDED to context.getString(R.string.cabin_pin))
+        }
+        val expected = engine + listOf(
+            VAD,
             "ft.f32", "ft.json", "svm.f32", "svm.json"
         ).associateWith { pins.getValue(it) } + mapOf(
-            "r4-extended.onnx" to context.getString(R.string.cabin_pin),
             "music-veto.f32" to context.getString(R.string.music_verifier_pin),
             "music-veto-bed.f32" to context.getString(R.string.music_bed_pin),
             "wake-prefix.f32" to context.getString(R.string.wake_prefix_pin)

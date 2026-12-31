@@ -7,7 +7,7 @@ import java.io.File
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 
-/** Emulator only. Replay the packaged R recognizer in simulation, never dispatch. */
+/** Emulator only. Replay the packaged recognizer in simulation, never dispatch. */
 class TrialProbe : Instrumentation() {
     override fun onCreate(arguments: Bundle?) {
         super.onCreate(arguments)
@@ -30,7 +30,9 @@ class TrialProbe : Instrumentation() {
             }
         }
         val code = try {
-            check(app.packageName == "com.signapse.drive.bs12test")
+            val tiny = app.resources.getBoolean(R.bool.use_tiny_asr)
+            check(app.packageName == if (tiny) "com.signapse.drive.tinytest" else "com.signapse.drive.r4control")
+            out.putString("engine", if (tiny) "TinyASR" else "R4")
             check(app.assets.list("r")!!.all { File(app.filesDir,it).isFile })
             check(File(app.filesDir,"wake-prefix.f32").length() == 53300L)
             val results = mutableListOf<String>()
@@ -55,7 +57,11 @@ class TrialProbe : Instrumentation() {
                     4 -> v.label == "NAVIGATE" && v.parameter == "hà nội"
                     else -> v.outcome == Outcome.REJECT
                 }
-                check(v.outcome != Outcome.ACCEPT || (id < 5 && matches)) { "Wrong action $id" }
+                // Complete both simulated suites for diagnosis, but fail on any wrong acceptance.
+                if (v.outcome == Outcome.ACCEPT && (id >= 5 || !matches)) {
+                    results.add("WRONG_${v.label}")
+                    continue
+                }
                 results.add(if (matches && (id >= 5 || v.outcome == Outcome.ACCEPT)) "ok" else v.outcome.name)
             }
             val template = spectrum(pcm(File(folder,"7.wav").readBytes()))
@@ -69,7 +75,7 @@ class TrialProbe : Instrumentation() {
             }
             out.putString("decisions", results.joinToString(","))
             out.putString("distances", distances.joinToString(","))
-            Activity.RESULT_OK
+            if (results.any { it.startsWith("WRONG_") }) Activity.RESULT_CANCELED else Activity.RESULT_OK
         } catch (e: Exception) {
             out.putString("failure", e.javaClass.simpleName + " " + e.stackTrace.firstOrNull()?.lineNumber)
             Activity.RESULT_CANCELED

@@ -1,4 +1,4 @@
-# Requires the R emulator build, synthetic clips and both debug targets.
+# Requires the emulator build, synthetic clips and both debug targets.
 param([switch]$TrialEmulator,[switch]$SkipWav)
 . "$PSScriptRoot/emulator-common.ps1"
 Invoke-DriveExclusive -Owner 'M3 integration' -Task {
@@ -6,7 +6,7 @@ Invoke-DriveExclusive -Owner 'M3 integration' -Task {
     $ns = $pkg
     $entry = "DriveActivity"
     if ($TrialEmulator) {
-        $pkg = "com.signapse.drive.bs12test"
+        $pkg = "com.signapse.drive.tinytest"
         $entry = "TrialActivity"
     }
     Get-DriveBuild -TrialEmulator:$TrialEmulator | Format-List
@@ -37,7 +37,7 @@ echo
         $total = $mapState.count + $song.count
         Write-Host "$case/$mode $result count=$total $($dest.action) $($dest.state) track=$($song.track)"
         if ($MayReject -and $result -match '^(CONFIRM|REJECT|EXPIRED)/null/false/false$' -and $total -eq 0) {
-            Write-Warning "$case not accepted by R"
+            Write-Warning "$case not accepted by the selected engine"
             return
         }
         $sent = [bool]$action

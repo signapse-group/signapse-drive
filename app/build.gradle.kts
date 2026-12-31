@@ -7,6 +7,9 @@ plugins {
 
 // Internal BS12 trials only. Never pick up other Lab weights, recordings or reports.
 val trialLab = providers.gradleProperty("trialLab").orNull
+val r4Control = providers.gradleProperty("r4Control").orNull?.toBooleanStrict() ?: false
+if (r4Control) layout.buildDirectory.set(rootProject.layout.buildDirectory.dir("r4-control"))
+val tinyHash = "dc9aaa3508de6a32bb1b379a6dc09ea99c4494ad6c3d4c13c1e18aab7876bd63"
 val trialAbis = mapOf("trial" to "arm64-v8a", "trialEmulator" to "x86_64")
 val trialPins = mapOf(
     "r4-extended.onnx" to ("cabin_pin" to "349c53e3d803efc8e264fe1fc7f72a8592b5d45b4011d294f783a2e4984d2734"),
@@ -25,7 +28,8 @@ abstract class StageTrialModels : DefaultTask() {
     @TaskAction fun stage() {
         val files = models.files
         val pins = hashes.get()
-        check(files.size == 12 && files.map { it.name }.toSet() == pins.keys)
+        check(files.size == pins.size && pins.isNotEmpty() && files.map { it.name }.toSet() == pins.keys)
+        output.get().asFile.walkTopDown().filter { it.isFile && it.name !in pins }.forEach { check(it.delete()) }
         val dir = output.get().dir("r").asFile
         dir.mkdirs()
         val buffer = ByteArray(65536)
@@ -61,6 +65,8 @@ android {
         targetSdk = 33
         versionCode = 4
         versionName = "0.4-m4"
+        resValue("bool", "use_tiny_asr", "false") // historical Lab variants
+        resValue("string", "tiny_pin", tinyHash)
         resValue("string", "encoder_pin", "disabled")
         resValue("string", "cabin_pin", "disabled")
         resValue("string", "ort_pin", "disabled")
@@ -80,6 +86,8 @@ android {
                 signingConfig = signingConfigs.getByName("debug")
                 ndk { abiFilters.clear(); abiFilters += abi }
                 resValue("bool", "disable_asr_arena", "true")
+                manifestPlaceholders["trialLabel"] = if (r4Control) "Signapse Drive R4" else "Signapse Drive BS12"
+                resValue("bool", "use_tiny_asr", (!r4Control).toString())
                 trialPins.values.forEach { (key, pin) -> resValue("string", key, pin) }
             }
         }
@@ -119,6 +127,9 @@ android {
         it.inputs.files(corpus.resolve("models"), corpus.resolve("cases.csv"))
         it.systemProperty("drive.corpus", corpus.absolutePath)
     }
+    if (!r4Control && trialLab != null) {
+        trialAbis.keys.forEach { sourceSets.getByName(it).jniLibs.srcDir(file(trialLab).resolve("tiny-v8/android/jni")) }
+    }
     sourceSets.getByName("trialEmulator").java.srcDirs("src/trial/java", "src/emulator/java")
     sourceSets.getByName("main").resources.srcDir(rootProject.file("intent/bridge/resources"))
     sourceSets.getByName("test").resources.apply {
@@ -133,22 +144,28 @@ androidComponents {
     }
     onVariants { variant ->
         if (variant.buildType.orEmpty() in trialAbis.keys) {
-            variant.applicationId.set("com.signapse.drive.bs12test")
+            variant.applicationId.set(when {
+                r4Control -> "com.signapse.drive.r4control"
+                variant.buildType == "trialEmulator" -> "com.signapse.drive.tinytest"
+                else -> "com.signapse.drive.bs12test"
+            })
             val lab = file(requireNotNull(trialLab))
-            val inputsR = listOf(
+            val engineFiles = if (r4Control) listOf(
                 "r4-extended.onnx", "cabin-r4/r4-decoder.onnx", "cabin-r4/r4-joiner.onnx",
-                "cabin-r4/tokens.txt", "music-veto.f32", "music-veto-bed.f32",
+                "cabin-r4/tokens.txt"
+            ) else listOf("tiny-v8/android/vi-tdt.tzf")
+            val trialFiles = (engineFiles + listOf("music-veto.f32", "music-veto-bed.f32",
                 "silero.onnx", "prefix/wake-prefix.f32"
-            ).map { lab.resolve(it) } + listOf("ft.f32", "ft.json", "svm.f32", "svm.json").map {
+            )).map { lab.resolve(it) } + listOf("ft.f32", "ft.json", "svm.f32", "svm.json").map {
                 rootProject.file("intent/v3/models/$it")
             }
             val known = listOf("models.sha256", "r4.sha256").flatMap {
                 file("src/main/assets/$it").readLines()
             }.associate { it.substringAfter("  ") to it.substringBefore("  ") } +
-                trialPins.mapValues { it.value.second }
+                trialPins.mapValues { it.value.second } + ("vi-tdt.tzf" to tinyHash)
             val stage = tasks.register<StageTrialModels>("stage${variant.name.replaceFirstChar { it.uppercase() }}Models") {
-                models.from(inputsR)
-                hashes.set(inputsR.associate { it.name to known.getValue(it.name) })
+                models.from(trialFiles)
+                hashes.set(trialFiles.associate { it.name to known.getValue(it.name) })
             }
             variant.sources.assets!!.addGeneratedSourceDirectory(stage, StageTrialModels::output)
         }

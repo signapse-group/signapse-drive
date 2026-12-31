@@ -47,6 +47,8 @@ Trước khi gửi, kiểm tra phiên còn hiệu lực và đánh dấu quyền
 
 ## 3. Quyết định model
 
+**Bản thử BS12 từ 31/12/2026.** [TinyChain](app/src/main/java/com/signapse/drive/lab/TinyChain.kt) dùng TinyASR VI qua JNI. VoiceCache sở hữu một model, mỗi lần giải mã có trạng thái riêng. Dùng lại Replay, Silero, Intent VI, kiểm âm và FinalGate. Tách [bản đối chứng R4](emulator/BS12-trial.md) bằng cấu hình build và package riêng. Cả hai dùng cùng dữ liệu ý định. Lỗi nạp hoặc giải mã không chuyển sang engine khác.
+
 **Các model thực sự dùng trong M1.** Bản VI 2025-04-20 dùng [Zipformer của zzasdf](https://huggingface.co/zzasdf/viet_iter3_pseudo_label). Đối chiếu thêm [Cabin R4](https://huggingface.co/doanhlt/cabin-asr-vi-zipformer-offline-r4) và [Cabin R1 streaming](https://huggingface.co/doanhlt/cabin-asr-vi-zipformer-streaming-r1), khối 320 hoặc 640 ms. Các trang model ghi Apache-2.0. Ghim tệp suy luận và token trong [bản VI](app/src/main/assets/models.sha256), [R4](app/src/main/assets/r4.sha256) và [R1](app/src/main/assets/r1.sha256). Các tệp model ở ngoài APK. Chưa duyệt quyền phân phối. ASR A và B trong bảng là hai đề xuất ban đầu có điều khoản phi thương mại, chưa dùng để đo.
 
 **Giao diện Lab.** Lõi chỉ truyền kết quả cuối trong RAM cùng mã phiên, nguồn và trạng thái. [IntentBridge](intent/bridge/IntentBridge.kt) dùng Hybrid v3 và trả quyết định sau bước lọc. [Evidence](intent/bridge/Evidence.kt) yêu cầu khớp toàn câu và tham số. ASR kiểm tra lại ứng viên trước khi chấp nhận. Lệnh hủy, hết hạn, bị từ chối, kết quả cũ hoặc còn mơ hồ không được nâng thành hành động. Mỗi phiên chấp nhận tối đa một lần. Đáp án trong bộ thử chỉ dùng để chấm sau suy luận. [Bộ chấm cũ](app/src/main/java/com/signapse/drive/lab/Score.kt) được giữ cho thử nghiệm đối chứng.

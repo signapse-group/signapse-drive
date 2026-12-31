@@ -1,12 +1,14 @@
 # Signapse Drive
 
+**Engine chính của bản thử BS12 là TinyASR VI đã tinh chỉnh.** [Cách build và đối chứng R4](emulator/BS12-trial.md). Giữ R4 riêng cho Lab và so sánh. Xem [kết quả PC](emulator/M1-v8-tinyasr-fit.md) và lưu ý về chép nhầm lệnh nhạc trước khi thử.
+
 [Rà soát tầng hiểu ý và kết quả hồi quy](intent/bridge/README.md) ghi lại thay đổi sau V8. APK mới kèm trọng số tách tham số. Số liệu Lab trước đây áp dụng cho bản đã đo.
 
 **Bản thử nội bộ M4 · Chưa đủ điều kiện thay Kiki.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký phát hành sẽ được chọn sau khi kiểm thử.
 
 ## Dùng thử trên BS12 · 31/12/2026
 
-[Bản thử nội bộ và checklist xe đỗ](emulator/BS12-trial.md) dùng gói riêng `com.signapse.drive.bs12test`. APK ARM64 chứa sẵn bộ R, không cần chép model qua ADB. Giữ chạm để nói và để câu đánh thức tắt. Đã kiểm tra bản x86_64 trên Docker, chưa nghiệm thu micro hoặc tác vụ thực trên BS12. [Đối chứng V8 và đánh giá ASR](emulator/M1-joint.md) tiếp tục độc lập với bản thử.
+[Bản thử nội bộ và checklist xe đỗ](emulator/BS12-trial.md) dùng gói riêng `com.signapse.drive.bs12test`. APK ARM64 chính chứa sẵn TinyASR VI, không cần chép model qua ADB. Giữ chạm để nói và để câu đánh thức tắt. Đã kiểm tra bản x86_64 trên Docker, chưa nghiệm thu micro hoặc tác vụ thực trên BS12. [Đối chứng V8 và đánh giá ASR](emulator/M1-joint.md) tiếp tục độc lập với bản thử.
 
 ## Tiến độ ngày 30/12/2026
 

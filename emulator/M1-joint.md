@@ -1,10 +1,10 @@
 # Signapse Drive M1 · Bàn giao nghiên cứu sau R
 
-**Giữ R trong ứng dụng M2–M4, tiếp tục dùng chạm để nói.** Các thử nghiệm dưới đây chỉ phát lại tệp và chấm quyết định mô phỏng. Không gửi lệnh, không cấp quyền micro hoặc mở Maps, Spotify. Chưa xác nhận trên ARM64, micro, loa hoặc xe. Không có bộ nghiệm thu cabin độc lập.
+**Bản thử BS12 hiện dùng TinyASR VI tinh chỉnh làm engine chính.** R4 có gói đối chứng riêng. Ưu tiên chạm để nói khi xe đỗ. [Hướng dẫn và giới hạn bản thử](BS12-trial.md) · [Đánh giá TinyASR trên V8](M1-v8-tinyasr-fit.md). Các phép đo M1 dưới đây dùng tệp phát lại, chưa xác nhận trên ARM64, micro, loa hoặc xe. Không có bộ nghiệm thu cabin độc lập.
 
-## Hướng hiện tại · ASR có sẵn, dừng huấn luyện
+## Đợt sàng lọc ASR có sẵn trước khi chuyển sang TinyASR
 
-Đóng băng V8 làm đối chứng. [Bản BS12 dùng thử](BS12-trial.md) có package riêng, dùng bộ R gốc, có kiểm tra đích giả cho M3 và M4. Không chuyển trọng số nghiên cứu vào ứng dụng. [Danh mục 32 mục về quyền sử dụng](../tools/m1_asr_open/licenses.csv) ghi riêng model gốc, bản chuyển đổi, runtime, dữ liệu và hạng mục còn phải duyệt trước khi phân phối.
+Đợt này giữ V8 làm đối chứng và dùng R gốc trong APK. [Danh mục 32 mục về quyền sử dụng](../tools/m1_asr_open/licenses.csv) ghi riêng model gốc, bản chuyển đổi, runtime, dữ liệu và hạng mục còn phải duyệt trước khi phân phối.
 
 [Sàng lọc PC](M1-asr-screen.csv) dùng một luồng CPU, mỗi bản ghi chỉ giải mã một lần, không gợi ý, không gọi Intent hoặc bộ chặn âm học. 96 câu VKYC unseen1 gồm 16 mở nhạc, 16 tắt nhạc, 64 câu thiết bị khác. Cùng 96 WAV trộn riêng với DEMAND TCAR kênh 1 ở 10 dB. Thêm 22 FOSD và 30 FLEURS đọc nguyên câu. Tổng 244 lượt từ 148 bản thu. Các câu dài kiểm tra tính tổng quát, có thể trùng nguồn học model. Tính từ sau chuyển chữ thường, chuẩn hóa NFC và bỏ dấu câu, giữ dấu tiếng Việt. Không quy đổi số viết bằng chữ. Đệm trái 100 ms nếu dài tối đa 2 giây. Không lưu bản chép ra Git. Đối chiếu băm cả âm thanh và nhãn theo nhóm.
 

@@ -6,7 +6,7 @@
     </queries>
     <instrumentation android:name="com.signapse.drive.lab.M3Probe" android:targetPackage="${applicationId}" />
     <instrumentation android:name="com.signapse.drive.lab.M4Probe" android:targetPackage="${applicationId}" />
-    <application android:label="Signapse Drive BS12" tools:replace="android:label">
+    <application android:label="${trialLabel}" tools:replace="android:label">
         <activity android:name=".LabActivity" tools:node="remove" />
         <activity android:name=".DriveActivity" android:exported="false" tools:replace="android:exported">
             <intent-filter tools:node="removeAll" />

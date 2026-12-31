@@ -1,4 +1,4 @@
-# PowerShell 7. Requires M3 debug targets and the pinned R build with Piper clips.
+# PowerShell 7. Requires M3 debug targets and the pinned build with Piper clips.
 param([switch]$TrialEmulator,[string[]]$Cases = @('key','joined','pause','longPause','partial','bare','negative','cancel','stop','sleep','call','mic','tts'))
 . "$PSScriptRoot/emulator-common.ps1"
 Invoke-DriveExclusive -Owner 'M4 foreground service' -Task {
@@ -6,7 +6,7 @@ Invoke-DriveExclusive -Owner 'M4 foreground service' -Task {
     $ns = $pkg
     $entry = "DriveActivity"
     if ($TrialEmulator) {
-        $pkg = "com.signapse.drive.bs12test"
+        $pkg = "com.signapse.drive.tinytest"
         $entry = "TrialActivity"
     }
     Get-DriveBuild -TrialEmulator:$TrialEmulator | Format-List

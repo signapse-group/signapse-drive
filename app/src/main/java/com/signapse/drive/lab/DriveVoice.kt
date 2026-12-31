@@ -42,25 +42,27 @@ internal class MicGuard(private val start: Long) {
     fun noSpeechTimeout(now: Long) = readyAt?.let { now - it >= 5500 } ?: false
 }
 
-// R uses the extended encoder on Docker, with no hotwords or wake stage.
+// Both engines use the same session, intent and verification gates.
 private class Recognition(val verdict: Verdict, val expires: Long, val message: String)
 
 private class VoiceEngine(context: Context) : AutoCloseable {
     private val dir = context.filesDir
     private fun path(name: String) = File(dir, name).absolutePath
+    private val tiny = context.resources.getBoolean(R.bool.use_tiny_asr)
     private val encoder = if (context.getString(R.string.cabin_pin) == "disabled")
         "r4-encoder.onnx" else "r4-extended.onnx"
 
     init {
         require(context.getString(R.string.music_verifier_pin) != "disabled")
-        Benchmark(context).verify(listOf(encoder, "r4-decoder.onnx", "r4-joiner.onnx", "tokens.txt"),
+        Benchmark(context).verify(if (tiny) listOf(TinyChain.MODEL) else listOf(encoder, "r4-decoder.onnx", "r4-joiner.onnx", "tokens.txt"),
             clips = true, music = false, pipeline = true, profile = Profile.BACKGROUND)
     }
 
     private val intent = IntentBridge(dir)
     private val primary = MusicVerifier.read(File(dir, "music-veto.f32"))
     private val alternate = MusicVerifier.read(File(dir, "music-veto-bed.f32"))
-    private val asr = withCpuProvider(dir, context.resources.getBoolean(R.bool.disable_asr_arena)) { cpu ->
+    private val tinyDecoder = if (tiny) TinyChain(dir) else null
+    private val asr = if (tiny) null else withCpuProvider(dir, context.resources.getBoolean(R.bool.disable_asr_arena)) { cpu ->
         val model = OfflineModelConfig(transducer = OfflineTransducerModelConfig(
             encoder = path(encoder), decoder = path("r4-decoder.onnx"), joiner = path("r4-joiner.onnx")),
             tokens = path("tokens.txt"), modelType = "transducer", numThreads = 1)
@@ -77,7 +79,7 @@ private class VoiceEngine(context: Context) : AutoCloseable {
             try {
                 val replay = Replay(id, route, Profile.BACKGROUND, null, intent, primary, alternate)
                 val expires = elapsedRealtime() + 12_000
-                val decoder = OfflineChain(asr)
+                val decoder = tinyDecoder ?: OfflineChain(checkNotNull(asr))
                 val result = when {
                     packet == null -> replay.run(raw, vad, decoder)
                     !packet.verified(decoder) -> Verdict(Outcome.REJECT)
@@ -102,7 +104,10 @@ private class VoiceEngine(context: Context) : AutoCloseable {
         return message
     }
 
-    override fun close() { asr.release() }
+    override fun close() {
+        tinyDecoder?.close()
+        asr?.release()
+    }
 }
 
 // The main looper owns start/cancel and the final delivery. A stale
