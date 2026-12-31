@@ -1,0 +1,32 @@
+OPEN_APP|chạy spotify=spotify|bật bản đồ lên coi nào|vào giùm tôi google maps
+CLOSE_APP|thoát waze=waze|dẹp cửa sổ ứng dụng này giúp|đóng cái chrome lại nha
+SWITCH_APP|chuyển sang viber=viber|đổi ứng dụng về cái hồi nãy|trở về bên youtube
+LIST_APPS|liệt kê hết ứng dụng trên xe|có cài những phần mềm nào vậy|mở cho anh xem danh mục app
+NAVIGATE|đi tới hồ tràm=hồ tràm|hướng dẫn mình đi đến bến xe miền tây|từ chỗ này tới cầu vượt linh xuân đi sao
+SEARCH_PLACE|tìm siêu thị mini gần đây=siêu thị mini|xem giùm có hiệu thuốc nào quanh đây|tìm quán ăn còn mở gần mình
+NAVIGATE_HOME|về nhà cho kịp cơm nào|chọn đường về nhà giúp tôi với|đưa tôi về địa chỉ nhà mình
+NAVIGATE_WORK|đi làm thôi em ơi|cho anh đến văn phòng làm việc|lấy địa chỉ công ty làm đích đến
+STOP_NAVIGATION|thôi tắt chỉ đường cho anh|dừng cái tuyến này lại|kết thúc dẫn đường đến sân bay
+PLAY_MUSIC|mở bài tuổi hồng thơ ngây=tuổi hồng thơ ngây|anh muốn nghe ít nhạc jazz|bật cho cả xe nghe nhạc xuân
+PLAY_VIDEO|xem phim gia đình=gia đình|cho chạy clip bóng đá hôm qua|chiếu một video trên youtube
+PAUSE|khoan phát nữa dừng nhạc lại|cho tạm dừng tiếng nhạc|ngưng cái video đang xem lại đã
+RESUME|cho tiếp tục nghe phần đang dở|chạy tiếp đi vừa tạm dừng ấy|nghe nốt bản này nhé
+NEXT|bật hộ anh bài kế tiếp|đổi sang một bài mới xem|bỏ qua clip này đi
+PREVIOUS|quay lại bài trước nghe thử|nghe lại bản nhạc vừa xong|chuyển lại video đằng trước
+SEEK|tua lên 26 giây=+26s|tua lùi 8 giây=-8s|nhảy sang phút thứ ba
+VOLUME_UP|tăng âm thanh thêm hai nấc|loa nhỏ quá nghe chẳng rõ|mở lớn tiếng một chút
+VOLUME_DOWN|cho nhạc xuống nhỏ chút|giảm hộ âm lượng loa|nói bé lại một tí nào
+SET_VOLUME|âm lượng 43 phần trăm=43|cho volume về ba mươi lăm=35|để loa mức 16=16
+MUTE|cắt tiếng tạm một chút|tắt âm đi cho yên|cho về chế độ im lặng nhé
+UNMUTE|thoát chế độ mute dùm|cho loa có âm thanh lại|bật lại tiếng giúp tôi nào
+BRIGHTNESS_UP|sáng thêm cho dễ nhìn|màn hình đen quá tăng sáng đi|làm ơn cho sáng màn hình lên
+BRIGHTNESS_DOWN|chói quá cho màn hình tối bớt|màn sáng gắt quá em|giảm mức ánh sáng màn hình đi
+SET_BRIGHTNESS|đặt sáng 49=49|độ sáng sáu mươi sáu phần trăm=66|chỉnh mức sáng về 32=32
+HOME_SCREEN|trở về màn hình home|ra chỗ giao diện chính cho anh|quay về màn hình ngoài cùng
+BACK|lùi lại một trang giúp|cho quay ngược một bước|bấm phím quay về
+OPEN_SETTINGS|vào tùy chọn của hệ thống|cho xem phần cài đặt máy|mở màn hình thiết lập box
+WIFI_SETTINGS|xem giúp tôi các mạng wifi|tôi muốn chọn mạng không dây|hiển thị mục wi fi
+BLUETOOTH_SETTINGS|cho mở danh sách bluetooth|truy cập mục bluetooth trên máy|xem kết nối bluetooth hiện tại
+NEGATE|không cần đưa tôi về nhà|đừng có tắt nhạc đi nhé|khỏi chỉnh âm lượng
+CANCEL|bỏ câu lệnh đó cho tôi|hủy hết cái vừa yêu cầu|thôi mình nhầm
+OUT_OF_SCOPE|gọi cho người nhà|bật đèn trần trong xe|ngoài trời bao nhiêu độ

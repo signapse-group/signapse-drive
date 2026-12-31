@@ -1,0 +1,14 @@
+batch,group,cases,words,trialErrors,after,trialMusicError,correctSupportedAfter,otherSupportedAfter,verb,noun,missing,candidateSha
+vkyc/dev,other,64,128,15,55,0,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+vkyc/dev,play,16,32,1,15,0,14,0,0,1,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+vkyc/dev,stop,16,32,3,14,0,12,0,1,2,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+challenge-noise/eval,other,96,256,129,22,1,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+pairs/eval,other,80,160,90,11,25,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+pairs/eval,play,10,20,3,7,0,7,0,3,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+pairs/eval,stop,10,20,18,0,0,0,0,8,10,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+pairs-noise/eval,other,80,160,95,10,25,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+pairs-noise/eval,play,10,20,5,5,0,5,0,5,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+pairs-noise/eval,stop,10,20,16,1,0,1,0,7,9,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+negative/eval,other,96,369,47,61,1,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+negative-noise/eval,other,96,369,58,56,3,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2
+challenge/eval,other,96,256,99,35,2,0,0,0,0,0,3bb3392f076a1f4a0b24339d84bf999d672d68cd1acbaa2cefd93e1bdbc950f2

@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="com.signapse.mock.maps" />
+        <package android:name="com.signapse.mock.music" />
+    </queries>
+    <instrumentation android:name=".M4Probe" android:targetPackage="com.signapse.drive.lab" />
+    <instrumentation android:name=".M3Probe" android:targetPackage="com.signapse.drive.lab" />
+</manifest>

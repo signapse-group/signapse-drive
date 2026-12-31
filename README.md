@@ -1,18 +1,35 @@
 # Signapse Drive
 
-**Bản đo nội bộ M1 · Chưa đủ điều kiện thay Kiki.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký phát hành sẽ được chọn sau khi kiểm thử.
+[Rà soát tầng hiểu ý và kết quả hồi quy](intent/bridge/README.md) ghi lại thay đổi sau V8. APK mới kèm trọng số tách tham số. Số liệu Lab trước đây áp dụng cho bản đã đo.
 
-## Tiến độ ngày 29/12/2026
+**Bản thử nội bộ M4 · Chưa đủ điều kiện thay Kiki.** Signapse Drive là trợ lý giọng nói tiếng Việt của Signapse dành cho Android Box trên ô tô. BS12 là thiết bị mục tiêu đầu tiên. Câu đánh thức và khóa ký phát hành sẽ được chọn sau khi kiểm thử.
+
+## Dùng thử trên BS12 · 31/12/2026
+
+[Bản thử nội bộ và checklist xe đỗ](emulator/BS12-trial.md) dùng gói riêng `com.signapse.drive.bs12test`. APK ARM64 chứa sẵn bộ R, không cần chép model qua ADB. Giữ chạm để nói và để câu đánh thức tắt. Đã kiểm tra bản x86_64 trên Docker, chưa nghiệm thu micro hoặc tác vụ thực trên BS12. [Đối chứng V8 và đánh giá ASR](emulator/M1-joint.md) tiếp tục độc lập với bản thử.
+
+## Tiến độ ngày 30/12/2026
+
+**[Đánh giá M1 và quyết định chuyển mốc](emulator/M1-review.md).** Đã hoàn tất vòng Docker và bài tải 2 giờ. Đã chốt R làm nền Lab cho M2. Xem [cách thử M2](emulator/M2.md) và [điều khiển ứng dụng M3](emulator/M3.md). Các kết quả trên [giọng thật VN-SLU](emulator/M1-vnslu.md) cho thấy phải kiểm tra từ gọi trên nhiều người nói, kể cả khi bản thử nhận tốt một giọng tổng hợp.
+
+[M1.1–M1.5](ROADMAP.md#3-phân-công-m1) đã nối đường phát lại WAV qua VAD, ASR và Intent VI trong cùng tiến trình Lab. Phiên âm thanh phụ trách ASR, VAD, wake word và công cụ Docker. Phiên Intent VI giữ dữ liệu, luật và model trong `intent/`. Các lượt đo dùng [khóa chung](emulator/README.md#dùng-chung-giả-lập). Lab chỉ mô phỏng quyết định, không gọi ứng dụng đích.
+
+Xem [ba cấu hình VAD](emulator/M1.md), [đối chiếu Hybrid v3 và Cascade trên văn bản](intent/cascade/README.md), [thử đánh thức liên tục](emulator/M1-stream.md) và [đo toàn chuỗi](emulator/M1-integration.md). Các phép thử âm thanh dùng Android 13 API 33 x86_64 trên Docker. Còn thiếu dữ liệu cabin có đồng ý, xác minh trên ARM64 và phím thật trên xe.
 
 | Mốc | Đã kiểm chứng | Còn mở |
 |---|---|---|
 | M0 · Khả thi trên BS12 | Xác nhận ARM64, Android 13, tín hiệu mic 16 kHz và ứng dụng nhận intent Maps, Spotify. | Thử phím vô lăng, mic cabin, quyền sau khởi động lại và hành động thực tế trên xe đỗ. |
-| M1 · Đang thử engine | Đã chạy APK Kotlin/Sherpa-ONNX trên BS12, so sánh 3 model, đo 72 câu đọc thật và thử lệnh tổng hợp. GitHub Actions chạy build, lint và 9 kiểm thử JVM. | Chưa chốt ASR hoặc câu đánh thức. Cần giảm thời gian nạp và bộ nhớ, kiểm tra lệnh ngắn, phủ định và tên riêng bằng giọng thật trong cabin. |
-| M2–M5 · Chưa triển khai | Bản lab chỉ đo, không gửi lệnh, không nghe nền và không thay trợ lý mặc định. | Chờ kết quả M1 trước khi triển khai bản bấm để nói. |
+| M1 · Lab | Vòng đầu trên BS12 thử 3 model và 72 câu đọc thật. Vòng Docker thử thêm Cabin R4, R1, VAD, xác minh từ gọi và nối Hybrid v3. Bản mới đã qua build, lint và 53 kiểm thử JVM cục bộ. | Đã chọn R để thử chạm nói. Chưa chốt câu đánh thức. Tỷ lệ đúng lệnh và khả năng chuyển giọng chưa đạt. |
+| M2 · Chạm để nói | Giao diện, mic nổi và mô phỏng lệnh trên Docker với model ngoài APK. | Chưa thử mic cabin. Nghe nền thuộc M4. |
+| M2.1 · [Giao diện BS12](prototype/README.md) | [Bốn mục cài đặt Android](emulator/M2.md), ngày/đêm và micro nổi theo [prototype](prototype/index.html). | Đối chiếu trên box và xe đỗ. |
+| M3 · Điều khiển ứng dụng | [Bộ điều phối và đích thử trên Docker](emulator/M3.md). | Xác nhận Maps, trình phát, audio focus và quyền trên thiết bị thật. |
+| M4 · Phím và nghe nền | [Dịch vụ, sự kiện giả và WAV trên Docker](emulator/M4.md). Mặc định tắt. | Chưa đạt KWS, chưa xác nhận phím và đường thu thật. |
 
-**Cấu hình thử tiếp theo** là Zipformer VI INT8, 2 luồng, giải mã greedy và đệm 200 ms trước câu dài tối đa 2 giây. Với giọng tổng hợp Piper, số lệnh đúng tăng từ 2/5 lên 4/5. Chưa xác minh lợi ích này trên lệnh người thật.
+**Trên BS12** đang thử Zipformer VI INT8, 2 luồng, giải mã greedy và đệm 200 ms trước câu dài tối đa 2 giây. Với giọng tổng hợp Piper, số lệnh đúng tăng từ 2/5 lên 4/5. Chưa xác minh lợi ích này trên lệnh người thật.
 
-Trên 48 câu đọc FLEURS dành cho kiểm thử, greedy đạt tỷ lệ lỗi từ 8,17%, p95 giải mã 1,39 giây. Beam search giảm tỷ lệ lỗi xuống 7,98% nhưng tăng thời gian CPU 26%. Nạp model mất khoảng 5,8–6 giây và PSS quan sát được vượt 300 MiB ở câu dài.
+**Toàn chuỗi trên Docker.** [Bản L](emulator/M1-integration.md#bản-thu-khác-và-nhạc-nền) đúng 50/96 lệnh nhạc ở bản gốc và 45/96 khi thêm nhiễu 10 dB trên bản thu thứ hai của 48 người. Có 0 hành động sai trên 192 lệnh và 384 lượt âm tính trong phép thử này. [Lần kiểm tra tách người trước đó](emulator/M1-integration.md#lỗi-khi-thử-48-người-tách-riêng) từng có một hành động sai trên lệnh hợp lệ. Đã giữ cả kết quả trước và sau sửa.
+
+**Vòng đầu trên BS12.** Trên 48 câu đọc FLEURS dành cho kiểm thử, greedy đạt tỷ lệ lỗi từ 8,17%, p95 giải mã 1,39 giây. Beam search giảm tỷ lệ lỗi xuống 7,98% nhưng tăng thời gian CPU 26%. Nạp model mất khoảng 5,8–6 giây và PSS quan sát được vượt 300 MiB ở câu dài.
 
 [Cách build và kết quả vòng đầu](LAB.md) · [Chạy Lab trên Docker Android 13 khi không có BS12](emulator/README.md) · [Phân tích Zipformer VI](M1-VI.md) · [186 lượt đo](BS12-VI.csv) · [CI trên main](https://github.com/signapse-group/signapse-drive/actions/workflows/android.yml?query=branch%3Amain)
 

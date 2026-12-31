@@ -1,0 +1,12 @@
+<resources>
+    <string name="floating_channel">Mic nổi</string>
+    <string name="floating_title">Mic nổi đang bật</string>
+    <string name="floating_message">Chạm nút mic nổi để nói. Kéo nút để đổi vị trí.</string>
+    <string name="floating_stop">Tắt mic nổi</string>
+    <string name="floating_open">Chạm để nói</string>
+    <string name="floating_prepare">Đang chuẩn bị</string>
+    <string name="floating_listen">Đang nghe</string>
+    <string name="floating_process">Đang xử lý</string>
+    <string name="floating_error">Chạm để thử lại</string>
+    <string name="floating_failed">Không mở được mic nổi. Bạn vẫn có thể chạm để nói trong ứng dụng.</string>
+</resources>

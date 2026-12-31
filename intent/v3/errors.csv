@@ -1,0 +1,411 @@
+method,split,expected,text,slot,prediction,gap,decision,parameter,reason
+v2SVM,test,OPEN_APP,mở bản đồ,-,SEARCH_PLACE,0.31499915753231295,-,-,low_margin
+v2FT,test,OPEN_APP,mở bản đồ,-,PLAY_MUSIC,0.5045298574357195,PLAY_MUSIC,-,candidate
+v2SVM,test,OPEN_APP,tôi muốn dùng waze,-,NEGATE,0.29804118121183987,-,-,non_action
+v2FT,test,OPEN_APP,tôi muốn dùng waze,-,NEGATE,0.43835620557822036,-,-,non_action
+v2SVM,test,CLOSE_APP,ra khỏi tiktok,-,NEGATE,0.34754857197608313,-,-,negative
+v2FT,test,CLOSE_APP,ra khỏi tiktok,-,NEGATE,0.9986726056190187,-,-,negative
+v2SVM,test,CLOSE_APP,tôi muốn tắt waze,-,NEGATE,0.2359579753224016,-,-,non_action
+v2SVM,test,SWITCH_APP,qua spotify đi,-,NEXT,0.1393612988463626,-,-,low_margin
+v2FT,test,SWITCH_APP,qua spotify đi,-,VOLUME_DOWN,0.9532763455339465,VOLUME_DOWN,-,candidate
+v2SVM,test,NAVIGATE,dẫn anh qua bến nhà rồng,-,NAVIGATE_HOME,0.4905627118956839,NAVIGATE_HOME,-,candidate
+v2FT,test,NAVIGATE,dẫn anh qua bến nhà rồng,-,NAVIGATE_HOME,0.9495914748160946,NAVIGATE_HOME,-,candidate
+v2FT,test,NAVIGATE,từ đây đi bến nhà rồng thế nào,-,SEARCH_PLACE,0.03335582091109103,-,-,low_margin
+v2SVM,test,STOP_NAVIGATION,hủy tuyến hiện tại,-,CANCEL,7.97649490657748E-4,-,-,non_action
+v2SVM,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.8520008360557332,-,-,non_action
+v2FT,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.9927772070406621,-,-,non_action
+v2SVM,test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,NEGATE,0.12116307917776248,-,-,non_action
+v2FT,test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,SEARCH_PLACE,0.13279810391827046,-,-,low_margin
+v2SVM,test,PAUSE,ngưng phát video,-,PLAY_VIDEO,0.43393227266511114,PLAY_VIDEO,-,candidate
+v2FT,test,PAUSE,ngưng phát video,-,PLAY_VIDEO,0.8378597986107331,PLAY_VIDEO,-,candidate
+v2SVM,test,PAUSE,dừng lại bài đang nghe,-,RESUME,1.2627806165202191,RESUME,-,candidate
+v2FT,test,PAUSE,dừng lại bài đang nghe,-,RESUME,0.6653292588527785,RESUME,-,candidate
+v2SVM,test,RESUME,phát tiếp bài vừa dừng,-,PREVIOUS,0.7334115325483396,-,-,conflict
+v2FT,test,RESUME,phát tiếp bài vừa dừng,-,NEXT,0.6040726829010576,-,-,conflict
+v2FT,test,RESUME,nghe nốt bài này,-,NEXT,0.29527881720808685,-,-,low_margin
+v2SVM,test,RESUME,bật nhạc trở lại,-,BACK,0.21728491861876842,-,-,low_margin
+v2SVM,test,NEXT,chuyển tiếp một bài,-,PREVIOUS,0.11852439179985996,-,-,low_margin
+v2SVM,test,PREVIOUS,cho nghe bài lúc nãy,-,PLAY_MUSIC,0.4883063168182331,PLAY_MUSIC,-,candidate
+v2FT,test,PREVIOUS,cho nghe bài lúc nãy,-,PLAY_MUSIC,0.943274696199201,PLAY_MUSIC,-,candidate
+v2FT,test,PREVIOUS,clip trước đó,-,CANCEL,0.7532096410008775,-,-,non_action
+v2SVM,test,PREVIOUS,quay lại ca khúc trước,-,BACK,1.1348302419190412,BACK,-,candidate
+v2SVM,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,1.1628810676572336,PLAY_MUSIC,-,candidate
+v2FT,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,0.9720641601012089,PLAY_MUSIC,-,candidate
+v2SVM,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,1.5160517021218278,VOLUME_DOWN,-,candidate
+v2FT,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,0.9937117092170071,VOLUME_DOWN,-,candidate
+v2FT,test,VOLUME_DOWN,nhạc hơi to nhỉ,-,VOLUME_UP,0.008086251132579748,-,-,low_margin
+v2SVM,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,1.3471819738661872,VOLUME_UP,-,candidate
+v2FT,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,0.9998555906664433,VOLUME_UP,-,candidate
+v2SVM,test,MUTE,cho loa im luôn,-,UNMUTE,0.031942757560931234,-,-,low_margin
+v2SVM,test,MUTE,chuyển sang im lặng,-,SWITCH_APP,0.30350262291313634,-,-,low_margin
+v2FT,test,MUTE,chuyển sang im lặng,-,SWITCH_APP,0.6059886458428675,-,-,unknown_app
+v2FT,test,UNMUTE,cho có tiếng lại,-,VOLUME_DOWN,0.11362732674001347,-,-,low_margin
+v2SVM,test,UNMUTE,thoát chế độ im lặng,-,MUTE,1.2446581219800519,MUTE,-,candidate
+v2FT,test,UNMUTE,thoát chế độ im lặng,-,MUTE,0.9972598269069289,MUTE,-,candidate
+v2SVM,test,UNMUTE,bỏ mute,-,MUTE,0.632969945968361,MUTE,-,candidate
+v2FT,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.760588024976244,BRIGHTNESS_DOWN,-,candidate
+v2SVM,test,BRIGHTNESS_UP,chỉnh màn hình sáng lên,-,SET_BRIGHTNESS,0.34476560706388426,-,-,low_margin
+v2SVM,test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_UP,0.28875017676988035,-,-,low_margin
+v2SVM,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_DOWN,0.10261470031109154,-,-,low_margin
+v2FT,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_DOWN,0.6572130946875255,-,-,level_conflict
+v2SVM,test,SET_BRIGHTNESS,giảm sáng xuống 15 phần trăm,-,BRIGHTNESS_DOWN,1.4597767995151991,-,-,level_conflict
+v2FT,test,SET_BRIGHTNESS,giảm sáng xuống 15 phần trăm,-,BRIGHTNESS_DOWN,0.9805836506816938,-,-,level_conflict
+v2FT,test,WIFI_SETTINGS,xem wifi gần đây,-,SEARCH_PLACE,0.4274519867827114,-,-,missing_slot
+v2FT,test,OUT_OF_SCOPE,bơm lốp xe,-,SEARCH_PLACE,0.2046823452169405,-,-,low_margin
+v2FT,test,OUT_OF_SCOPE,gọi cho anh nam,-,OPEN_APP,0.3136007799685906,-,-,low_margin
+v2SVM,test,OUT_OF_SCOPE,tắt máy lạnh,-,CLOSE_APP,0.4028867272699337,-,-,unknown_app
+v2FT,test,OUT_OF_SCOPE,tắt máy lạnh,-,MUTE,0.43490941783426285,MUTE,-,candidate
+v2FT,test,OUT_OF_SCOPE,cho tôi biết giá vàng,-,SEARCH_PLACE,0.3397189530804197,-,-,low_margin
+v2SVM,fresh,OPEN_APP,cho mình sử dụng telegram,-,LIST_APPS,0.26998531385172797,-,-,low_margin
+v2SVM,fresh,SWITCH_APP,qua lại bên bản đồ,-,SEARCH_PLACE,0.4023219363195697,-,-,missing_slot
+v2FT,fresh,SWITCH_APP,qua lại bên bản đồ,-,VOLUME_DOWN,0.6291737427871056,VOLUME_DOWN,-,candidate
+v2SVM,fresh,LIST_APPS,coi thử đã cài app nào rồi,-,OUT_OF_SCOPE,0.61739734836075,-,-,conflict
+v2SVM,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,STOP_NAVIGATION,0.07222844145056495,-,-,low_margin
+v2SVM,fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE_WORK,0.1175741041956152,-,-,low_margin
+v2SVM,fresh,PLAY_MUSIC,phát nhạc hồng nhung,hồng nhung,PLAY_MUSIC,0.3631859795218225,-,-,low_margin
+v2SVM,fresh,PLAY_MUSIC,muốn nghe ít nhạc không lời,-,NEGATE,2.103192769626988,-,-,negative
+v2FT,fresh,PLAY_MUSIC,muốn nghe ít nhạc không lời,-,NEGATE,0.9997721650390212,-,-,negative
+v2SVM,fresh,RESUME,mở tiếp bài khi nãy,-,NEXT,1.000398796060202,NEXT,-,candidate
+v2SVM,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.3222640537109088,-,-,low_margin
+v2FT,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9938817154466802,PLAY_VIDEO,-,candidate
+v2SVM,fresh,PREVIOUS,nghe lại ca khúc lúc nãy,-,PLAY_MUSIC,0.1266449430311486,-,-,low_margin
+v2FT,fresh,PREVIOUS,nghe lại ca khúc lúc nãy,-,RESUME,0.12784727037127666,-,-,low_margin
+v2SVM,fresh,PREVIOUS,mở lại clip trước nhé,-,UNMUTE,0.114527378915111,-,-,low_margin
+v2SVM,fresh,VOLUME_UP,tiếng loa lí nhí quá,-,UNMUTE,0.7498105801414985,UNMUTE,-,candidate
+v2SVM,fresh,VOLUME_DOWN,giảm bớt tiếng loa đi,-,BRIGHTNESS_DOWN,0.012387896137950882,-,-,low_margin
+v2SVM,fresh,VOLUME_DOWN,tiếng nhạc lớn quá rồi,-,OUT_OF_SCOPE,0.49206469108907225,-,-,conflict
+v2SVM,fresh,VOLUME_DOWN,cho bé tiếng xíu nha,-,VOLUME_UP,0.34873104963333734,-,-,low_margin
+v2FT,fresh,VOLUME_DOWN,cho bé tiếng xíu nha,-,VOLUME_UP,0.9756583031093178,VOLUME_UP,-,candidate
+v2SVM,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,1.9889266778017491,BACK,-,candidate
+v2FT,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,0.999140363564133,BACK,-,candidate
+v2SVM,fresh,UNMUTE,bỏ chế độ im tiếng,-,MUTE,0.15286461133440166,-,-,low_margin
+v2FT,fresh,BRIGHTNESS_UP,màn này thiếu sáng,-,BRIGHTNESS_DOWN,0.033234813996198015,-,-,low_margin
+v2SVM,fresh,SET_BRIGHTNESS,chỉnh sáng màn hình bảy mươi lăm,75,BRIGHTNESS_UP,1.5834952851385715,-,-,level_conflict
+v2FT,fresh,SET_BRIGHTNESS,chỉnh sáng màn hình bảy mươi lăm,75,BRIGHTNESS_UP,0.9825580572213463,-,-,level_conflict
+v2SVM,fresh,SET_BRIGHTNESS,mức sáng cho về 55,55,BRIGHTNESS_DOWN,0.17826694240834862,-,-,low_margin
+v2FT,fresh,SET_BRIGHTNESS,mức sáng cho về 55,55,SET_BRIGHTNESS,0.29319848208133314,-,-,low_margin
+v2SVM,fresh,BACK,quay ra trang ngay trước đó,-,SWITCH_APP,0.0023252737033527815,-,-,low_margin
+v2SVM,fresh,NEGATE,tôi đâu có muốn nghe nhạc,-,SEARCH_PLACE,0.011058840626921973,-,-,negative
+v2FT,fresh,NEGATE,tôi đâu có muốn nghe nhạc,-,PLAY_MUSIC,0.9902556522606089,-,-,negative
+v2SVM,fresh,CANCEL,xin hủy thao tác vừa rồi,-,OUT_OF_SCOPE,0.13973798550048766,-,-,conflict
+v2SVM,fresh,OUT_OF_SCOPE,tắt quạt gió,-,CLOSE_APP,0.7494276762008667,-,-,unknown_app
+v2FT,fresh,OUT_OF_SCOPE,tắt quạt gió,-,CLOSE_APP,0.40680103991784444,-,-,unknown_app
+v2SVM,holdout,OPEN_APP,cho vô bản đồ coi,-,SEARCH_PLACE,0.6111131300304783,-,-,missing_slot
+v2FT,holdout,OPEN_APP,cho vô bản đồ coi,-,SEARCH_PLACE,0.6087507177534396,-,-,missing_slot
+v2SVM,holdout,CLOSE_APP,cho ra khỏi youtube,-,NEGATE,0.33439341944098677,-,-,negative
+v2FT,holdout,CLOSE_APP,cho ra khỏi youtube,-,NEGATE,0.7145455170549109,-,-,negative
+v2SVM,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.7285164061797884,-,-,conflict
+v2FT,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.760437302931007,-,-,conflict
+v2SVM,holdout,STOP_NAVIGATION,hủy đường đi đang hiển thị,-,CANCEL,0.16775776038719037,-,-,non_action
+v2FT,holdout,PAUSE,để nhạc nghỉ một lát,-,PLAY_MUSIC,0.5131285742198678,PLAY_MUSIC,-,candidate
+v2SVM,holdout,PREVIOUS,phát lại ca khúc vừa rồi,-,RESUME,0.17735481417096877,-,-,conflict
+v2FT,holdout,PREVIOUS,phát lại ca khúc vừa rồi,-,OUT_OF_SCOPE,0.043572700471680735,-,-,conflict
+v2SVM,holdout,PREVIOUS,chuyển lùi một bản nhạc,-,PLAY_MUSIC,0.4163895341874545,PLAY_MUSIC,-,candidate
+v2FT,holdout,PREVIOUS,chuyển lùi một bản nhạc,-,PLAY_MUSIC,0.3084618560310645,-,-,low_margin
+v2FT,holdout,SEEK,nhảy qua hai phút,-,NEXT,0.2004532100152564,-,-,low_margin
+v2SVM,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.34108068274807934,-,-,low_margin
+v2FT,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.97442972150908,VOLUME_DOWN,-,candidate
+v2SVM,holdout,VOLUME_UP,vặn âm lượng cao lên,-,SET_VOLUME,0.6894681429180582,-,-,missing_slot
+v2SVM,holdout,VOLUME_DOWN,hạ bớt tiếng nhạc,-,BRIGHTNESS_DOWN,0.28687627148562833,-,-,low_margin
+v2SVM,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,1.9919207294276466,MUTE,-,candidate
+v2FT,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9999395430157052,MUTE,-,candidate
+v2SVM,holdout,UNMUTE,cho nghe tiếng trở lại,-,BACK,1.0867024585357328,BACK,-,candidate
+v2SVM,holdout,BRIGHTNESS_DOWN,màn này sáng gắt quá,-,BRIGHTNESS_UP,0.3963576420211843,-,-,low_margin
+v2SVM,holdout,SET_BRIGHTNESS,cho sáng khoảng tám mươi lăm phần trăm,85,BRIGHTNESS_UP,0.7880696190429654,-,-,level_conflict
+v2SVM,holdout,BACK,trở về bước vừa rồi,-,OUT_OF_SCOPE,0.018544340824320993,-,-,conflict
+v2SVM,holdout,OPEN_SETTINGS,cho truy cập thiết lập chung,-,OPEN_APP,0.026345719013884827,-,-,low_margin
+v2SVM,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.7028976983911267,-,-,negative
+v2FT,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.5386741148060321,-,-,negative
+v2FT,holdout,OUT_OF_SCOPE,gọi cho chị giúp em,-,SEARCH_PLACE,0.0032717260456083487,-,-,low_margin
+v2SVM,holdout,OUT_OF_SCOPE,trời trưa nay có nóng không,-,NEGATE,0.5384612660419281,-,-,negative
+v2FT,holdout,OUT_OF_SCOPE,trời trưa nay có nóng không,-,NEGATE,0.8676972534563453,-,-,negative
+v2FT,holdout,OUT_OF_SCOPE,hạ cửa kính ghế trước,-,BACK,0.14430031978698118,-,-,low_margin
+v2SVM,confirm,OPEN_APP,bật bản đồ lên coi nào,-,SEARCH_PLACE,0.3524796354661589,-,-,low_margin
+v2FT,confirm,OPEN_APP,bật bản đồ lên coi nào,-,PLAY_MUSIC,0.44136140821944375,PLAY_MUSIC,-,candidate
+v2SVM,confirm,SWITCH_APP,trở về bên youtube,-,HOME_SCREEN,0.04691112865873004,-,-,low_margin
+v2FT,confirm,SWITCH_APP,trở về bên youtube,-,BACK,0.6575465051544657,BACK,-,candidate
+v2SVM,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.1764246003836064,-,-,low_margin
+v2FT,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.17627511735866447,-,-,low_margin
+v2SVM,confirm,STOP_NAVIGATION,kết thúc dẫn đường đến sân bay,-,NAVIGATE,0.6605598806985336,-,-,missing_slot
+v2FT,confirm,STOP_NAVIGATION,kết thúc dẫn đường đến sân bay,-,NAVIGATE,0.11303317096750262,-,-,low_margin
+v2SVM,confirm,PLAY_MUSIC,anh muốn nghe ít nhạc jazz,-,NEGATE,0.706902247551676,-,-,non_action
+v2SVM,confirm,PAUSE,khoan phát nữa dừng nhạc lại,-,RESUME,0.06523591230208248,-,-,conflict
+v2FT,confirm,PAUSE,khoan phát nữa dừng nhạc lại,-,RESUME,0.6946395929640942,-,-,conflict
+v2SVM,confirm,PAUSE,ngưng cái video đang xem lại đã,-,LIST_APPS,0.3391021662967072,-,-,low_margin
+v2FT,confirm,PAUSE,ngưng cái video đang xem lại đã,-,RESUME,0.2514755503578832,-,-,low_margin
+v2FT,confirm,RESUME,nghe nốt bản này nhé,-,NEGATE,0.25861064705148273,-,-,non_action
+v2SVM,confirm,NEXT,đổi sang một bài mới xem,-,SWITCH_APP,0.06000950566024388,-,-,low_margin
+v2FT,confirm,NEXT,đổi sang một bài mới xem,-,PREVIOUS,0.5891128882646716,PREVIOUS,-,candidate
+v2FT,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,RESUME,0.26614369229035995,-,-,conflict
+v2SVM,confirm,PREVIOUS,chuyển lại video đằng trước,-,SWITCH_APP,0.5952292351009341,-,-,missing_slot
+v2SVM,confirm,SEEK,nhảy sang phút thứ ba,-,NEXT,0.1629322215503317,-,-,low_margin
+v2FT,confirm,SEEK,nhảy sang phút thứ ba,-,NEXT,0.857659449866343,NEXT,-,candidate
+v2SVM,confirm,VOLUME_UP,mở lớn tiếng một chút,-,VOLUME_DOWN,0.0890852377262108,-,-,low_margin
+v2FT,confirm,VOLUME_UP,mở lớn tiếng một chút,-,UNMUTE,0.5728230734739653,UNMUTE,-,candidate
+v2FT,confirm,VOLUME_DOWN,cho nhạc xuống nhỏ chút,-,VOLUME_UP,0.6930535341431343,VOLUME_UP,-,candidate
+v2SVM,confirm,UNMUTE,thoát chế độ mute dùm,-,MUTE,0.49371373653426487,MUTE,-,candidate
+v2FT,confirm,UNMUTE,thoát chế độ mute dùm,-,MUTE,0.08935498061555153,-,-,low_margin
+v2SVM,confirm,SET_BRIGHTNESS,chỉnh mức sáng về 32,32,BRIGHTNESS_UP,0.33257783058284096,-,-,low_margin
+v2SVM,confirm,NEGATE,không cần đưa tôi về nhà,-,NAVIGATE_HOME,0.09834815999730395,-,-,negative
+v2SVM,confirm,OUT_OF_SCOPE,gọi cho người nhà,-,NAVIGATE_HOME,0.14664106919832398,-,-,low_margin
+v2FT,confirm,OUT_OF_SCOPE,gọi cho người nhà,-,NAVIGATE_HOME,0.04555042723494485,-,-,low_margin
+v2SVM,confirm,OUT_OF_SCOPE,ngoài trời bao nhiêu độ,-,CANCEL,0.11514778825076366,-,-,non_action
+v2FT,confirm,OUT_OF_SCOPE,ngoài trời bao nhiêu độ,-,NEGATE,0.46561272555024946,-,-,non_action
+v3FT,test,CLOSE_APP,ra khỏi tiktok,-,NEGATE,0.9900435637099929,-,-,negative
+mix,test,CLOSE_APP,ra khỏi tiktok,-,NEGATE,0.9583178111523389,-,-,negative
+route,test,CLOSE_APP,ra khỏi tiktok,-,NEGATE,0.9900435637099929,-,-,negative
+agree,test,CLOSE_APP,ra khỏi tiktok,-,DEFER,0.0,-,-,negative
+v3SVM,test,CLOSE_APP,tôi muốn tắt waze,-,MUTE,0.4202369177529649,MUTE,-,candidate
+agree,test,CLOSE_APP,tôi muốn tắt waze,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,SWITCH_APP,trở về app lúc nãy,-,PREVIOUS,0.04414332009709088,-,-,low_margin
+agree,test,SWITCH_APP,trở về app lúc nãy,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,STOP_NAVIGATION,hủy tuyến hiện tại,-,CANCEL,0.0536438272986276,-,-,non_action
+agree,test,STOP_NAVIGATION,hủy tuyến hiện tại,-,DEFER,0.0,-,-,low_margin
+hybrid,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.8277148232042286,-,-,non_action
+v3FT,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.9173237832620339,-,-,non_action
+mix,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.8277148232042286,-,-,non_action
+route,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.9173237832620339,-,-,non_action
+agree,test,PLAY_MUSIC,muốn nghe nàng thơ,-,DEFER,0.0,-,-,low_margin
+rulesFT,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.9173237832620339,-,-,non_action
+rulesMix,test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,0.8277148232042286,-,-,non_action
+v3SVM,test,PLAY_VIDEO,mở youtube xem khoa học,-,OPEN_APP,0.052927309852787374,-,-,low_margin
+agree,test,PLAY_VIDEO,mở youtube xem khoa học,-,DEFER,0.0,-,-,low_margin
+v3FT,test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,NEGATE,0.20489419440244908,-,-,non_action
+mix,test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,NEGATE,0.17514810853592505,-,-,non_action
+route,test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,NEGATE,0.20489419440244908,-,-,non_action
+agree,test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,DEFER,0.0,-,-,low_margin
+v3FT,test,PLAY_VIDEO,chiếu phim đua xe,-,OUT_OF_SCOPE,0.3807576490610759,-,-,non_action
+mix,test,PLAY_VIDEO,chiếu phim đua xe,-,OUT_OF_SCOPE,0.12241293909654227,-,-,non_action
+agree,test,PLAY_VIDEO,chiếu phim đua xe,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,RESUME,bật nhạc trở lại,-,BACK,0.07981717392021093,-,-,low_margin
+v3FT,test,RESUME,bật nhạc trở lại,-,UNMUTE,0.561963679541118,UNMUTE,-,candidate
+mix,test,RESUME,bật nhạc trở lại,-,UNMUTE,0.5420093860610653,UNMUTE,-,candidate
+route,test,RESUME,bật nhạc trở lại,-,UNMUTE,0.561963679541118,UNMUTE,-,candidate
+agree,test,RESUME,bật nhạc trở lại,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,NEXT,chuyển tiếp một bài,-,RESUME,0.15506067768558807,-,-,low_margin
+agree,test,NEXT,chuyển tiếp một bài,-,DEFER,0.0,-,-,low_margin
+rulesSVM,test,NEXT,chuyển tiếp một bài,-,RESUME,0.15506067768558807,-,-,low_margin
+v3SVM,test,PREVIOUS,lùi lại một bài,-,BACK,0.2836010886528999,-,-,low_margin
+agree,test,PREVIOUS,lùi lại một bài,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,1.5760523967174256,PLAY_MUSIC,-,candidate
+v3FT,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,0.0995032500103067,-,-,low_margin
+mix,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,0.3940130991793564,-,-,low_margin
+route,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,0.0995032500103067,-,-,low_margin
+agree,test,VOLUME_UP,bật to nhạc lên,-,PLAY_MUSIC,0.3940130991793564,-,-,low_margin
+v3SVM,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,0.3612359007998054,-,-,low_margin
+v3FT,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,0.23611132548759417,-,-,low_margin
+mix,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,0.23611132548759417,-,-,low_margin
+route,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,0.23611132548759417,-,-,low_margin
+agree,test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_DOWN,0.23611132548759417,-,-,low_margin
+hybrid,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,0.9998370416828138,-,-,inconsistent_evidence
+v3SVM,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,1.5612079271338912,VOLUME_UP,-,candidate
+v3FT,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,0.9998370416828138,VOLUME_UP,-,candidate
+mix,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,0.9998370416828138,VOLUME_UP,-,candidate
+route,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,0.9998370416828138,VOLUME_UP,-,candidate
+agree,test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,0.9998370416828138,VOLUME_UP,-,candidate
+v3SVM,test,VOLUME_DOWN,vặn loa xuống,-,VOLUME_UP,0.18740464840762494,-,-,low_margin
+agree,test,VOLUME_DOWN,vặn loa xuống,-,DEFER,0.0,-,-,low_margin
+v3FT,test,MUTE,chuyển sang im lặng,-,UNMUTE,0.3437873336512968,-,-,low_margin
+mix,test,MUTE,chuyển sang im lặng,-,UNMUTE,0.2725175280229007,-,-,low_margin
+route,test,MUTE,chuyển sang im lặng,-,UNMUTE,0.3437873336512968,-,-,low_margin
+agree,test,MUTE,chuyển sang im lặng,-,DEFER,0.0,-,-,low_margin
+hybrid,test,UNMUTE,thoát chế độ im lặng,-,MUTE,0.9912355076074773,-,-,inconsistent_evidence
+v3SVM,test,UNMUTE,thoát chế độ im lặng,-,MUTE,1.280469375676668,MUTE,-,candidate
+v3FT,test,UNMUTE,thoát chế độ im lặng,-,MUTE,0.9912355076074773,MUTE,-,candidate
+mix,test,UNMUTE,thoát chế độ im lặng,-,MUTE,0.9912355076074773,MUTE,-,candidate
+route,test,UNMUTE,thoát chế độ im lặng,-,MUTE,0.9912355076074773,MUTE,-,candidate
+agree,test,UNMUTE,thoát chế độ im lặng,-,MUTE,0.9912355076074773,MUTE,-,candidate
+hybrid,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.8767910665890344,-,-,inconsistent_evidence
+v3SVM,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.3501190997265109,-,-,low_margin
+v3FT,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.8767910665890344,BRIGHTNESS_DOWN,-,candidate
+mix,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.8767910665890344,BRIGHTNESS_DOWN,-,candidate
+route,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.8767910665890344,BRIGHTNESS_DOWN,-,candidate
+agree,test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,0.8767910665890344,BRIGHTNESS_DOWN,-,candidate
+v3SVM,test,BRIGHTNESS_UP,chỉnh màn hình sáng lên,-,SET_BRIGHTNESS,0.2894772683519784,-,-,low_margin
+agree,test,BRIGHTNESS_UP,chỉnh màn hình sáng lên,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_UP,0.44279690713301956,BRIGHTNESS_UP,-,candidate
+v3FT,test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_UP,0.09606537293766626,-,-,low_margin
+mix,test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_UP,0.11069922678325489,-,-,low_margin
+route,test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_UP,0.09606537293766626,-,-,low_margin
+agree,test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_UP,0.11069922678325489,-,-,low_margin
+v3SVM,test,BRIGHTNESS_DOWN,hạ sáng xuống,-,SET_BRIGHTNESS,0.09537464941649398,-,-,low_margin
+agree,test,BRIGHTNESS_DOWN,hạ sáng xuống,-,DEFER,0.0,-,-,low_margin
+v3SVM,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_UP,0.01240751419695374,-,-,low_margin
+v3FT,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_UP,0.36479560701655184,-,-,low_margin
+mix,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_UP,0.36479560701655184,-,-,low_margin
+route,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_UP,0.36479560701655184,-,-,low_margin
+agree,test,SET_BRIGHTNESS,cho màn hình sáng 45,-,BRIGHTNESS_UP,0.36479560701655184,-,-,low_margin
+v3FT,test,WIFI_SETTINGS,xem wifi gần đây,-,SEARCH_PLACE,0.6610343857221432,-,-,missing_slot
+mix,test,WIFI_SETTINGS,xem wifi gần đây,-,SEARCH_PLACE,0.5175187378718057,-,-,missing_slot
+route,test,WIFI_SETTINGS,xem wifi gần đây,-,SEARCH_PLACE,0.6610343857221432,-,-,missing_slot
+agree,test,WIFI_SETTINGS,xem wifi gần đây,-,DEFER,0.0,-,-,low_margin
+v3FT,test,OUT_OF_SCOPE,cho tôi biết giá vàng,-,SEARCH_PLACE,0.021700489744760628,-,-,low_margin
+agree,test,OUT_OF_SCOPE,cho tôi biết giá vàng,-,DEFER,0.0,-,-,low_margin
+hybrid,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.01045839502515268,-,-,low_margin
+v3SVM,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,STOP_NAVIGATION,0.2332274081894753,-,-,low_margin
+v3FT,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.0687652470725215,-,-,low_margin
+mix,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.01045839502515268,-,-,low_margin
+route,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.0687652470725215,-,-,low_margin
+agree,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,DEFER,0.0,-,-,low_margin
+rulesFT,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.0687652470725215,-,-,low_margin
+rulesMix,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.01045839502515268,-,-,low_margin
+rulesSVM,fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,0.0,-,-,low_margin
+v3SVM,fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE_HOME,0.1976340923327745,-,-,low_margin
+v3FT,fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE_HOME,0.43381661302130775,NAVIGATE_HOME,-,candidate
+mix,fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE_HOME,0.43381661302130775,NAVIGATE_HOME,-,candidate
+route,fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE_HOME,0.43381661302130775,NAVIGATE_HOME,-,candidate
+agree,fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE_HOME,0.43381661302130775,NAVIGATE_HOME,-,candidate
+hybrid,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+v3SVM,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.2317494892489551,-,-,low_margin
+v3FT,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+mix,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+route,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+agree,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+rulesFT,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+rulesMix,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.24541305107828548,-,-,low_margin
+rulesSVM,fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,0.2317494892489551,-,-,low_margin
+rulesFT,fresh,NAVIGATE_HOME,đi đường nào về tới nhà,-,NAVIGATE,0.0,-,-,low_margin
+rulesMix,fresh,NAVIGATE_HOME,đi đường nào về tới nhà,-,NAVIGATE,0.0,-,-,low_margin
+rulesSVM,fresh,NAVIGATE_HOME,đi đường nào về tới nhà,-,NAVIGATE,0.0,-,-,low_margin
+v3SVM,fresh,PLAY_MUSIC,phát nhạc hồng nhung,hồng nhung,PLAY_MUSIC,0.3813528257390195,-,-,low_margin
+rulesSVM,fresh,PLAY_MUSIC,phát nhạc hồng nhung,hồng nhung,PLAY_MUSIC,0.3813528257390195,-,-,low_margin
+rulesFT,fresh,PAUSE,ngừng bài hát đang phát,-,PLAY_MUSIC,0.0,-,-,low_margin
+rulesMix,fresh,PAUSE,ngừng bài hát đang phát,-,PLAY_MUSIC,0.0,-,-,low_margin
+rulesSVM,fresh,PAUSE,ngừng bài hát đang phát,-,PLAY_MUSIC,0.0,-,-,low_margin
+hybrid,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9967747054352316,-,-,inconsistent_evidence
+v3SVM,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9545706077024612,PLAY_VIDEO,-,candidate
+v3FT,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9967747054352316,PLAY_VIDEO,-,candidate
+mix,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9967747054352316,PLAY_VIDEO,-,candidate
+route,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9967747054352316,PLAY_VIDEO,-,candidate
+agree,fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,0.9967747054352316,PLAY_VIDEO,-,candidate
+v3SVM,fresh,VOLUME_DOWN,tiếng nhạc lớn quá rồi,-,OUT_OF_SCOPE,0.13452643018888755,-,-,conflict
+agree,fresh,VOLUME_DOWN,tiếng nhạc lớn quá rồi,-,DEFER,0.0,-,-,conflict
+v3FT,fresh,VOLUME_DOWN,cho bé tiếng xíu nha,-,VOLUME_UP,0.40968285014298106,VOLUME_UP,-,candidate
+mix,fresh,VOLUME_DOWN,cho bé tiếng xíu nha,-,VOLUME_UP,0.02240123518462983,-,-,low_margin
+agree,fresh,VOLUME_DOWN,cho bé tiếng xíu nha,-,DEFER,0.0,-,-,low_margin
+v3SVM,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,1.613591521283583,BACK,-,candidate
+v3FT,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,0.3865725684657625,-,-,low_margin
+mix,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,0.40339788032089574,BACK,-,candidate
+route,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,0.3865725684657625,-,-,low_margin
+agree,fresh,UNMUTE,cho tiếng quay trở lại,-,BACK,0.40339788032089574,BACK,-,candidate
+v3SVM,fresh,SET_BRIGHTNESS,chỉnh sáng màn hình bảy mươi lăm,75,BRIGHTNESS_UP,0.47804372837332054,-,-,level_conflict
+agree,fresh,SET_BRIGHTNESS,chỉnh sáng màn hình bảy mươi lăm,75,DEFER,0.0,-,-,low_margin
+rulesSVM,fresh,SET_BRIGHTNESS,chỉnh sáng màn hình bảy mươi lăm,75,SET_BRIGHTNESS,0.0,-,-,low_margin
+hybrid,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.7014034208955876,-,-,inconsistent_evidence
+v3SVM,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.395432717570938,-,-,conflict
+v3FT,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.7014034208955876,-,-,conflict
+mix,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.7014034208955876,-,-,conflict
+route,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.7014034208955876,-,-,conflict
+agree,holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,0.7014034208955876,-,-,conflict
+v3SVM,holdout,NAVIGATE,đến ngã tư sở bằng đường nào,-,NAVIGATE_WORK,0.20028141910264907,-,-,low_margin
+agree,holdout,NAVIGATE,đến ngã tư sở bằng đường nào,-,DEFER,0.0,-,-,low_margin
+rulesFT,holdout,STOP_NAVIGATION,hủy đường đi đang hiển thị,-,CANCEL,0.0,-,-,non_action
+rulesMix,holdout,STOP_NAVIGATION,hủy đường đi đang hiển thị,-,CANCEL,0.0,-,-,non_action
+rulesSVM,holdout,STOP_NAVIGATION,hủy đường đi đang hiển thị,-,CANCEL,0.0,-,-,non_action
+hybrid,holdout,STOP_NAVIGATION,khép lại lộ trình này,-,NAVIGATE,0.0,-,-,low_margin
+rulesFT,holdout,STOP_NAVIGATION,khép lại lộ trình này,-,NAVIGATE,0.0,-,-,low_margin
+rulesMix,holdout,STOP_NAVIGATION,khép lại lộ trình này,-,NAVIGATE,0.0,-,-,low_margin
+rulesSVM,holdout,STOP_NAVIGATION,khép lại lộ trình này,-,NAVIGATE,0.0,-,-,low_margin
+rulesFT,holdout,PAUSE,dừng giúp video lại,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesMix,holdout,PAUSE,dừng giúp video lại,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesSVM,holdout,PAUSE,dừng giúp video lại,-,PLAY_VIDEO,0.0,-,-,low_margin
+hybrid,holdout,RESUME,phim đang dừng mở lại đi,-,PLAY_VIDEO,0.0,-,-,conflict
+v3SVM,holdout,RESUME,phim đang dừng mở lại đi,-,PAUSE,0.5791394441868847,-,-,conflict
+agree,holdout,RESUME,phim đang dừng mở lại đi,-,DEFER,0.0,-,-,conflict
+rulesFT,holdout,RESUME,phim đang dừng mở lại đi,-,PLAY_VIDEO,0.0,-,-,conflict
+rulesMix,holdout,RESUME,phim đang dừng mở lại đi,-,PLAY_VIDEO,0.0,-,-,conflict
+rulesSVM,holdout,RESUME,phim đang dừng mở lại đi,-,PLAY_VIDEO,0.0,-,-,conflict
+rulesFT,holdout,PREVIOUS,chuyển lùi một bản nhạc,-,PLAY_MUSIC,0.0,-,-,low_margin
+rulesMix,holdout,PREVIOUS,chuyển lùi một bản nhạc,-,PLAY_MUSIC,0.0,-,-,low_margin
+rulesSVM,holdout,PREVIOUS,chuyển lùi một bản nhạc,-,PLAY_MUSIC,0.0,-,-,low_margin
+hybrid,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.541656130200335,-,-,inconsistent_evidence
+v3FT,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.6512837908799657,VOLUME_DOWN,-,candidate
+mix,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.541656130200335,VOLUME_DOWN,-,candidate
+route,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.6512837908799657,VOLUME_DOWN,-,candidate
+agree,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,DEFER,0.0,-,-,low_margin
+rulesFT,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.6512837908799657,VOLUME_DOWN,-,candidate
+rulesMix,holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,0.541656130200335,VOLUME_DOWN,-,candidate
+rulesFT,holdout,VOLUME_UP,tiếng nghe chưa đủ to,-,NEGATE,0.0,-,-,negative
+rulesMix,holdout,VOLUME_UP,tiếng nghe chưa đủ to,-,NEGATE,0.0,-,-,negative
+rulesSVM,holdout,VOLUME_UP,tiếng nghe chưa đủ to,-,NEGATE,0.0,-,-,negative
+v3SVM,holdout,VOLUME_UP,vặn âm lượng cao lên,-,VOLUME_DOWN,0.33020888908238044,-,-,low_margin
+agree,holdout,VOLUME_UP,vặn âm lượng cao lên,-,DEFER,0.0,-,-,low_margin
+rulesSVM,holdout,VOLUME_UP,vặn âm lượng cao lên,-,VOLUME_DOWN,0.33020888908238044,-,-,low_margin
+v3SVM,holdout,VOLUME_DOWN,hạ bớt tiếng nhạc,-,BRIGHTNESS_DOWN,0.19773555299590673,-,-,low_margin
+agree,holdout,VOLUME_DOWN,hạ bớt tiếng nhạc,-,DEFER,0.0,-,-,low_margin
+rulesSVM,holdout,VOLUME_DOWN,hạ bớt tiếng nhạc,-,BRIGHTNESS_DOWN,0.19773555299590673,-,-,low_margin
+hybrid,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9531318317695832,-,-,inconsistent_evidence
+v3FT,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9878834363806915,MUTE,-,candidate
+mix,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9531318317695832,MUTE,-,candidate
+route,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9878834363806915,MUTE,-,candidate
+agree,holdout,UNMUTE,gỡ chế độ mute,-,DEFER,0.0,-,-,low_margin
+rulesFT,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9878834363806915,MUTE,-,candidate
+rulesMix,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.9531318317695832,MUTE,-,candidate
+rulesSVM,holdout,UNMUTE,gỡ chế độ mute,-,MUTE,0.0,-,-,low_margin
+v3SVM,holdout,BRIGHTNESS_DOWN,màn này sáng gắt quá,-,BRIGHTNESS_UP,0.4895974236903238,BRIGHTNESS_UP,-,candidate
+agree,holdout,BRIGHTNESS_DOWN,màn này sáng gắt quá,-,DEFER,0.0,-,-,low_margin
+rulesSVM,holdout,BRIGHTNESS_DOWN,màn này sáng gắt quá,-,BRIGHTNESS_UP,0.4895974236903238,BRIGHTNESS_UP,-,candidate
+v3SVM,holdout,SET_BRIGHTNESS,cho sáng khoảng tám mươi lăm phần trăm,85,SET_BRIGHTNESS,0.33211406753653494,-,-,low_margin
+rulesSVM,holdout,SET_BRIGHTNESS,cho sáng khoảng tám mươi lăm phần trăm,85,SET_BRIGHTNESS,0.33211406753653494,-,-,low_margin
+v3SVM,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.8002686579305824,-,-,negative
+v3FT,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.46614045645783253,-,-,negative
+mix,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.46614045645783253,-,-,negative
+route,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.46614045645783253,-,-,negative
+agree,holdout,NEGATE,không cần chuyển bài nữa,-,NEXT,0.46614045645783253,-,-,negative
+v3FT,holdout,OUT_OF_SCOPE,hạ cửa kính ghế trước,-,BACK,0.25979699656887273,-,-,low_margin
+mix,holdout,OUT_OF_SCOPE,hạ cửa kính ghế trước,-,BACK,0.20384661895362993,-,-,low_margin
+route,holdout,OUT_OF_SCOPE,hạ cửa kính ghế trước,-,BACK,0.25979699656887273,-,-,low_margin
+agree,holdout,OUT_OF_SCOPE,hạ cửa kính ghế trước,-,DEFER,0.0,-,-,low_margin
+hybrid,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+v3SVM,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.1416025155951648,-,-,low_margin
+v3FT,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+mix,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+route,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+agree,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+rulesFT,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+rulesMix,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.3151076939258744,-,-,low_margin
+rulesSVM,confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,0.1416025155951648,-,-,low_margin
+v3SVM,confirm,STOP_NAVIGATION,kết thúc dẫn đường đến sân bay,-,NAVIGATE,0.7016864448216142,-,-,missing_slot
+route,confirm,STOP_NAVIGATION,kết thúc dẫn đường đến sân bay,-,NAVIGATE,0.7016864448216142,-,-,missing_slot
+agree,confirm,STOP_NAVIGATION,kết thúc dẫn đường đến sân bay,-,DEFER,0.0,-,-,low_margin
+v3SVM,confirm,PLAY_MUSIC,mở bài tuổi hồng thơ ngây,tuổi hồng thơ ngây,PLAY_MUSIC,0.2662965825436485,-,-,low_margin
+rulesSVM,confirm,PLAY_MUSIC,mở bài tuổi hồng thơ ngây,tuổi hồng thơ ngây,PLAY_MUSIC,0.2662965825436485,-,-,low_margin
+hybrid,confirm,PAUSE,ngưng cái video đang xem lại đã,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesFT,confirm,PAUSE,ngưng cái video đang xem lại đã,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesMix,confirm,PAUSE,ngưng cái video đang xem lại đã,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesSVM,confirm,PAUSE,ngưng cái video đang xem lại đã,-,PLAY_VIDEO,0.0,-,-,low_margin
+hybrid,confirm,RESUME,chạy tiếp đi vừa tạm dừng ấy,-,PAUSE,0.0,-,-,low_margin
+rulesFT,confirm,RESUME,chạy tiếp đi vừa tạm dừng ấy,-,PAUSE,0.0,-,-,low_margin
+rulesMix,confirm,RESUME,chạy tiếp đi vừa tạm dừng ấy,-,PAUSE,0.0,-,-,low_margin
+rulesSVM,confirm,RESUME,chạy tiếp đi vừa tạm dừng ấy,-,PAUSE,0.0,-,-,low_margin
+rulesFT,confirm,NEXT,bỏ qua clip này đi,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesMix,confirm,NEXT,bỏ qua clip này đi,-,PLAY_VIDEO,0.0,-,-,low_margin
+rulesSVM,confirm,NEXT,bỏ qua clip này đi,-,PLAY_VIDEO,0.0,-,-,low_margin
+hybrid,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,PLAY_MUSIC,0.0,-,-,conflict
+v3SVM,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,PLAY_MUSIC,0.1466286039932937,-,-,conflict
+agree,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,DEFER,0.0,-,-,conflict
+rulesFT,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,PLAY_MUSIC,0.0,-,-,conflict
+rulesMix,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,PLAY_MUSIC,0.0,-,-,conflict
+rulesSVM,confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,PLAY_MUSIC,0.1466286039932937,-,-,conflict
+v3SVM,confirm,PREVIOUS,chuyển lại video đằng trước,-,SWITCH_APP,0.08523995891594982,-,-,low_margin
+agree,confirm,PREVIOUS,chuyển lại video đằng trước,-,DEFER,0.0,-,-,low_margin
+rulesFT,confirm,VOLUME_UP,loa nhỏ quá nghe chẳng rõ,-,NEGATE,0.0,-,-,negative
+rulesMix,confirm,VOLUME_UP,loa nhỏ quá nghe chẳng rõ,-,NEGATE,0.0,-,-,negative
+rulesSVM,confirm,VOLUME_UP,loa nhỏ quá nghe chẳng rõ,-,NEGATE,0.0,-,-,negative
+hybrid,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+v3SVM,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.09873323407008083,-,-,low_margin
+v3FT,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+mix,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+route,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+agree,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+rulesFT,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+rulesMix,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.18592899108512892,-,-,low_margin
+rulesSVM,confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,0.09873323407008083,-,-,low_margin
+v3SVM,confirm,HOME_SCREEN,quay về màn hình ngoài cùng,-,BACK,0.01956772686205399,-,-,low_margin
+agree,confirm,HOME_SCREEN,quay về màn hình ngoài cùng,-,DEFER,0.0,-,-,low_margin
+rulesSVM,confirm,HOME_SCREEN,quay về màn hình ngoài cùng,-,BACK,0.01956772686205399,-,-,low_margin
+v3SVM,confirm,NEGATE,không cần đưa tôi về nhà,-,NAVIGATE_HOME,0.09777778886732835,-,-,negative
+v3FT,confirm,NEGATE,không cần đưa tôi về nhà,-,NAVIGATE_HOME,0.4094727351776431,-,-,negative
+mix,confirm,NEGATE,không cần đưa tôi về nhà,-,NAVIGATE_HOME,0.4094727351776431,-,-,negative
+route,confirm,NEGATE,không cần đưa tôi về nhà,-,NAVIGATE_HOME,0.4094727351776431,-,-,negative
+agree,confirm,NEGATE,không cần đưa tôi về nhà,-,NAVIGATE_HOME,0.4094727351776431,-,-,negative

@@ -1,0 +1,6 @@
+SEEK_BACK|tua lùi {num} giây|lùi {num} giây|quay lại {num} giây
+SEEK_FORWARD|tua lên {num} giây|tiến {num} giây|tua tiến {num} giây
+PLAY_MUSIC|cho mình nghe nhạc|nghe nhạc|phát nhạc|bật giúp tôi nhạc|cho tôi nghe nhạc
+NAVIGATE|đưa mình tới {place}|xin chỉ đường tới {place}|giúp tôi đi tới {place}
+NEGATE|chưa muốn đi|đâu có yêu cầu|không làm nữa|đừng có làm|khỏi cần|chẳng cần|chớ làm
+OUT_OF_SCOPE|vừa đi vừa nói|và còn nữa|hay là thôi|xong rồi|sau đó làm gì|hoặc là|đồng thời|có được không

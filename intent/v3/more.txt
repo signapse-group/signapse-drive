@@ -1,0 +1,32 @@
+OPEN_APP|mở giúp tôi {app}|bật dùm anh {app}|vào trong {app}|sử dụng {app}|mở cái {app} lên|khởi chạy ngay {app}|chạy app {app}|tôi muốn mở {app}|mở bản đồ google
+CLOSE_APP|ra khỏi app đang chạy|tắt giùm cái {app}|đóng cửa sổ đang mở|cho thoát khỏi {app}|thoát ra ngoài {app}|dừng ứng dụng {app}|kết thúc app hiện tại|đóng bớt ứng dụng này
+SWITCH_APP|chuyển màn hình qua {app}|chuyển về cửa sổ trước|quay sang app kia|đổi sang ứng dụng trước|quay lại bên {app}|tiếp tục dùng {app}|cho trở về ứng dụng cũ|đổi qua app vừa mở
+LIST_APPS|những app nào có sẵn|mình có những phần mềm gì|box đã cài app nào|tìm tất cả ứng dụng|danh mục phần mềm|hiện hết các app|liệt kê ứng dụng trong box|cho xem các ứng dụng đã tải
+NAVIGATE|đặt điểm đến {place}|hướng dẫn đường tới {place}|cho xe đi {place}|chỉ cho anh đi {place}|lên đường tới {place}|đi đường nào tới {place}|đi {place} thế nào|đưa anh qua {place}|cho xin tuyến tới {place}|mở bản đồ đi {place}
+SEARCH_PLACE|có chỗ nào là {poi} gần đây|tìm giúp {poi}|kiếm {poi} gần đây|ở đây có {poi} nào|gần đây có {poi} không|tôi cần tìm {poi}|quanh đây có {poi} không|địa chỉ {poi} ở đâu
+NAVIGATE_HOME|mình về nhà thôi|đưa về nhà mình|cho về nhà riêng|lên tuyến về nhà|trở về nhà thôi|về tới nhà đi đường nào|đặt đích về nhà|chỉ lối đi về nhà
+NAVIGATE_WORK|từ đây đến chỗ làm|tuyến đường đến công ty|đưa mình tới nơi làm việc|về văn phòng|đặt điểm đến cơ quan|tìm đường đi công ty|đến chỗ làm của tôi|đến công sở
+STOP_NAVIGATION|bỏ chỉ đường|kết thúc chuyến|dừng hướng dẫn|cho ngừng dẫn đường|tắt định tuyến|chấm dứt điều hướng|ngắt hướng dẫn đường đi|hủy tuyến đường đang chọn
+PLAY_MUSIC|phát một bài của {artist}|mình muốn nghe {song}|cho nghe {song}|chơi một bài hát|bật chút nhạc|cho nghe {artist}|chọn vài bài nhạc|phát nhạc không lời|bật ca khúc {song}|nghe một bản nhạc
+PLAY_VIDEO|tìm phim {topic}|chiếu đoạn clip {topic}|mở trên youtube video {topic}|bật đoạn phim|cho coi video|xem một đoạn {topic}|mở youtube để xem {topic}|phát đoạn video này
+PAUSE|cho bài đang phát dừng lại|tạm ngưng phát video|nhạc dừng chút|pause video|dừng bài hiện tại|ngừng nhạc đang nghe|ngưng đoạn phim|dừng phát một lát|tạm ngừng clip đang chiếu
+RESUME|tiếp tục bài hát|mở tiếp nhạc|xem tiếp video|phát tiếp từ chỗ vừa dừng|nghe tiếp phần còn lại|bật tiếp bài cũ|tiếp tục phát phim|nghe nốt nhạc|bật lại đoạn đang dở
+NEXT|chuyển qua ca khúc khác|bài kế nữa|cho sang video kế|đổi bài mới|phát bài sau|chuyển clip sau|bỏ qua bản nhạc|bài kế bên|nhảy qua bài khác
+PREVIOUS|mở lại bài lúc nãy|chuyển lùi một bài|quay lại ca khúc vừa phát|bài trước bài này|lùi về clip trước|bật bài cũ|nghe ca khúc trước|quay về video cũ
+SEEK|tiến lên {num} giây|quay lại {num} giây|qua nhanh {num} giây|lùi về đầu bài|tua lại đầu phim|nhảy đến phút {num}|tua bỏ đoạn này|tua tiến {num} giây
+VOLUME_UP|tiếng quá nhỏ|loa hơi bé|khó nghe quá to lên|âm thanh hơi nhỏ|vặn loa to thêm|cho nhạc to lên|lớn tiếng hơn|nâng tiếng lên|tăng âm lên|tiếng lí nhí|nhạc bé tí
+VOLUME_DOWN|tiếng to quá|nhạc hơi ồn|cho loa nhỏ lại|loa to thế|giảm bớt âm thanh|hạ tiếng loa|vặn âm thanh xuống|cho bé tiếng lại|nói nhỏ thôi|tiếng hơi lớn|nhạc to thế
+SET_VOLUME|chỉnh âm lượng xuống {num}|cho loa lên {num}|để tiếng {num}|chỉnh âm thanh về {num}|giảm tiếng còn {num}|đặt âm lượng ở {num} phần trăm|tăng volume tới {num}|âm lượng còn một nửa
+MUTE|tắt hết âm|chuyển qua chế độ im lặng|ngắt âm loa|cho im một lát|tạm thời tắt tiếng|đặt chế độ im tiếng|tắt tiếng nhạc|im lặng một chút
+UNMUTE|bỏ im tiếng|thoát khỏi chế độ tắt tiếng|mở âm lại|nghe tiếng trở lại|cho loa kêu lại|bỏ chế độ mute|khôi phục tiếng loa|cho âm thanh trở lại
+BRIGHTNESS_UP|chỉnh cho sáng thêm|sáng lên nữa|màn hình tối thế|tối quá tăng sáng|màn hơi mờ|màn hình thiếu sáng|làm sáng lên|thiếu ánh sáng trên màn hình
+BRIGHTNESS_DOWN|màn hình chói thế|lóa mắt quá|cho tối đi|ánh sáng mạnh quá|mờ bớt màn hình|giảm đèn nền|hạ bớt sáng|màn hình dịu hơn
+SET_BRIGHTNESS|giảm độ sáng về {num}|chỉnh sáng xuống {num}|đưa độ sáng lên {num}|mức sáng {num}|nâng sáng lên {num}|độ sáng còn một nửa|đặt màn hình sáng {num}|hạ sáng còn {num}
+HOME_SCREEN|trang chính của box|ra màn hình đầu tiên|cho quay lại trang chủ|hiện màn hình chính|ấn phím home|đưa về trang chủ|mở màn hình ban đầu|về trang chính android
+BACK|nhấn nút back|cho lùi một bước|quay lại màn trước|trở ra trang vừa rồi|quay ngược về trước|trở lại trang vừa xem|lùi lại màn hình|nhấn trở về
+OPEN_SETTINGS|vào mục cài đặt|mở trang thiết lập|cài đặt của máy|xem cấu hình hệ thống|mở tùy chọn android|bảng điều chỉnh hệ thống|chỉnh cài đặt chung|vào trang cấu hình
+WIFI_SETTINGS|mở danh sách mạng wifi|xem mạng không dây|cài đặt điểm truy cập wifi|tùy chỉnh wifi|cấu hình wi fi|wifi khả dụng|tìm mạng wifi|vào trang mạng không dây
+BLUETOOTH_SETTINGS|ghép nối bluetooth|danh sách kết nối bluetooth|hiện cấu hình bluetooth|tìm thiết bị bluetooth|mở ghép nối bluetooth|bluetooth nằm ở đâu|xem bluetooth đã ghép|mở trang thiết bị bluetooth
+NEGATE|đâu cần nghe nhạc|tôi đâu có bảo mở nhạc|đừng cho tăng âm lượng|chớ có mở {app}|tôi chưa định mở {app}|đừng có phát video|chẳng muốn chuyển bài|không được chỉ đường
+CANCEL|hủy ngay yêu cầu|ngưng phiên nghe|hủy lời vừa rồi|tôi vừa nói sai|bỏ qua lệnh đó|thôi coi như chưa nói|nhầm rồi thôi|thôi em nghỉ đi
+OUT_OF_SCOPE|mở cửa sổ xe|tắt quạt|gọi người thân|bật máy lạnh|tắt đèn xe|cho biết ngày hôm nay|tắt đèn pha|đóng cửa sau|nhắn cho bố|giá xăng hôm nay bao nhiêu|trời có mưa không|bật sưởi

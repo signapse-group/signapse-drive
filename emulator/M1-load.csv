@@ -1,0 +1,9 @@
+trial,matches,wake,model,threads,loadMs,pssKiB,verifyMs,readyMs,verifyCpuMs,verifyWaitMs,verifyReadKiB,loadCpuMs,loadWaitMs,loadReadKiB
+trace-build-1,3,10,vi-opt,1,1723,183693,822,2545,437,384,0,1615,106,0
+trace-build-2,3,10,vi-opt,1,1947,183777,934,2881,558,375,0,1819,127,0
+trace-build-3,3,10,vi-opt,1,2741,184166,969,3710,620,348,0,2434,305,0
+trace-build-4,3,10,vi-opt,1,1493,183582,697,2190,423,273,0,1425,63,0
+trace-idle-1,3,10,vi-opt,1,1317,184030,699,2016,426,271,0,1195,121,0
+trace-idle-2,3,10,vi-opt,1,1334,184340,669,2003,383,284,0,1245,88,0
+trace-idle-3,3,10,vi-opt,1,1183,183134,630,1813,383,241,0,1079,104,0
+trace-idle-4,3,10,vi-opt,1,1260,184098,770,2030,369,401,0,1137,122,0

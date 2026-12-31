@@ -29,7 +29,27 @@ Thiết bị đích là DSB-0230, S10A_123, Android 13 API 33, 1280×720 ở 30 
 - **Phản hồi.** Chỉ xin audio focus ngắn khi cần nghe rõ hoặc phát phản hồi. Giảm âm lượng bằng cơ chế focus được hỗ trợ, tránh thay đổi âm lượng hệ thống. Tạm ngưng nhận wake word trong TTS của ứng dụng. Khi kết thúc chỉ tiếp tục bài nhạc do chính phiên vừa tạm dừng nếu người dùng chưa thay đổi trạng thái. Không tự phát lại sau lệnh “dừng nhạc”.
 - **Gián đoạn.** Ưu tiên cuộc gọi, chỉ đường, camera lùi và ứng dụng đang dùng mic. Khi recorder nhận toàn mẫu 0, kiểm tra trạng thái silenced/route trước khi kết luận không có tiếng. Không tranh mic hoặc khởi động lại vô hạn. Kiểm tra lại khi có sự kiện route/focus/quyền.
 
+### Điều kiện nhận và chốt lệnh
+
+Đặc tả cho [ba ưu tiên P0 từ Open Skydive](ROADMAP.md#ba-ưu-tiên-p0-từ-open-skydive). Áp dụng cho phiên nhận lệnh sau kích hoạt. Khi nghỉ vẫn giữ chính sách KWS ở trên.
+
+**P0-MIC · Sẵn sàng nhận âm.** Sau kích hoạt, hiển thị trạng thái chuẩn bị. Chỉ chuyển sang đang nghe và phát âm báo sẵn sàng tối đa một lần khi bộ nhận dạng của phiên đã sẵn sàng, recorder đúng nguồn đang thu, không bị tắt tiếng và khung PCM hợp lệ đã tới. Không đợi VAD phát hiện lời nói. Giữ phần âm đầu trong đệm giới hạn khi chuẩn bị. Tính thời gian chờ người dùng nói từ lúc sẵn sàng.
+
+Theo dõi riêng hạn khởi động và khoảng ngừng nhận khung bằng đồng hồ đơn điệu. Hiệu chỉnh hai hạn trên BS12. PCM toàn số 0 kéo dài cần kiểm tra nguồn và trạng thái bị tắt tiếng. Một khung im lặng chưa đủ kết luận mic lỗi. Khi quá hạn, mất quyền, đổi nguồn giữa câu hoặc tràn đệm, bỏ trạng thái sẵn sàng, hủy phần câu dở và nhả tài nguyên của phiên. Lần thu mới phải kiểm tra lại từ đầu. Phân biệt lỗi đường thu với trường hợp mic hoạt động nhưng người dùng không nói.
+
+**P0-FINAL · Chốt một lệnh.** Gắn kết quả với mã phiên, nguồn và số thứ tự đoạn nói. Chỉ xét kết quả cuối sau khi VAD kết thúc câu và bộ giải mã đã xử lý hết âm thanh của lượt đó. Nếu phát hiện tiếng nói tiếp khi còn chờ, bỏ ứng viên cũ. Giữ quy tắc Lab đánh dấu `INCOMPLETE` khi có nhiều đoạn hoặc còn đuôi lời nói chưa giải mã. Không ghép tùy ý, không thực thi riêng phần đầu hay phần cuối. Thiếu tham số thì hỏi lại hoặc từ chối.
+
+Trước khi gửi, kiểm tra phiên còn hiệu lực và đánh dấu quyền gửi đã dùng trong cùng thao tác đồng bộ. Hủy hoặc hết hạn trước điểm này phải chặn gửi, kể cả khi Intent VI đã trả kết quả. Bỏ qua kết quả lặp và mọi callback của phiên cũ. Không dùng nội dung câu làm khóa chống trùng giữa các phiên. Hủy sau khi gửi không được báo đã hoàn tác.
+
+**P0-REPLAY · Giao diện kiểm thử.** Cho phép thay đồng hồ, recorder, bộ giải mã và nơi nhận lệnh bằng đối tượng giả. Chạy cùng logic điều phối với bản ứng dụng. Mỗi ca gồm mã ca, chuỗi sự kiện theo mili giây từ đầu ca, mã phiên, nguồn, đoạn nói và kỳ vọng về chuyển trạng thái, số lần gửi, kết quả và tài nguyên còn giữ. Với sự kiện cùng thời điểm, dùng thứ tự khai báo. Chỉ đưa mã ca và kết quả đã lọc vào báo cáo.
+
+**Thử nghiệm sau P0.** Khi nghe “à nhầm” mà chưa có đích thay thế rõ ràng, hỏi lại. “Thôi bỏ đi” hủy lệnh đang chờ. Không tự sửa tên riêng. Khi chạm hoặc nhấn phím để ngắt TTS, dừng phát và loại âm vọng trước khi nhận câu mới. So phân tích nhiễu bật/tắt trên cùng mẫu, theo dõi mất âm đầu/cuối và đúng lệnh. Dự đoán sớm chỉ chuẩn bị nội bộ, phải bỏ khi người dùng nói tiếp hoặc kết quả cuối khác. Đo thêm p95, CPU và PSS trên ARM64 trước khi chọn.
+
 ## 3. Quyết định model
+
+**Các model thực sự dùng trong M1.** Bản VI 2025-04-20 dùng [Zipformer của zzasdf](https://huggingface.co/zzasdf/viet_iter3_pseudo_label). Đối chiếu thêm [Cabin R4](https://huggingface.co/doanhlt/cabin-asr-vi-zipformer-offline-r4) và [Cabin R1 streaming](https://huggingface.co/doanhlt/cabin-asr-vi-zipformer-streaming-r1), khối 320 hoặc 640 ms. Các trang model ghi Apache-2.0. Ghim tệp suy luận và token trong [bản VI](app/src/main/assets/models.sha256), [R4](app/src/main/assets/r4.sha256) và [R1](app/src/main/assets/r1.sha256). Các tệp model ở ngoài APK. Chưa duyệt quyền phân phối. ASR A và B trong bảng là hai đề xuất ban đầu có điều khoản phi thương mại, chưa dùng để đo.
+
+**Giao diện Lab.** Lõi chỉ truyền kết quả cuối trong RAM cùng mã phiên, nguồn và trạng thái. [IntentBridge](intent/bridge/IntentBridge.kt) dùng Hybrid v3 và trả quyết định sau bước lọc. [Evidence](intent/bridge/Evidence.kt) yêu cầu khớp toàn câu và tham số. ASR kiểm tra lại ứng viên trước khi chấp nhận. Lệnh hủy, hết hạn, bị từ chối, kết quả cũ hoặc còn mơ hồ không được nâng thành hành động. Mỗi phiên chấp nhận tối đa một lần. Đáp án trong bộ thử chỉ dùng để chấm sau suy luận. [Bộ chấm cũ](app/src/main/java/com/signapse/drive/lab/Score.kt) được giữ cho thử nghiệm đối chứng.
 
 | Phần | Lựa chọn thử nghiệm | Cách quyết định |
 |---|---|---|
@@ -45,6 +65,10 @@ Thiết bị đích là DSB-0230, S10A_123, Android 13 API 33, 1280×720 ở 30 
 ## 4. Tích hợp Android và xe
 
 ### Micro nổi, quyền và khởi động
+
+**M2.1.** [Prototype BS12](prototype/index.html) và [quy cách chuyển giao](prototype/README.md) là chuẩn giao diện. DrivePanel dựng bằng Android Views, dùng vector chuyển từ hai SVG Signapse và biểu tượng Lucide kèm giấy phép. DriveActivity nối thao tác với DriveTurns. Công tắc tổng chặn đầu vào trợ lý và tắt nghe nền, không tự cấp quyền hay tự bật lại dịch vụ. Phím vô lăng chỉ lọc sự kiện trợ lý. Không thay bộ nhận dạng, chốt lệnh, Maps, media hoặc giao thức wake word.
+
+Bản Android dùng quyền và trạng thái thật. Xem [khác biệt với mô phỏng](emulator/M2.md). Không nhúng WebView, bản đồ mẫu, nhạc mẫu hay bảng chọn lệnh. Màu nhấn đêm #12D6B1, ngày #00D1A0. Giữ điều khiển từ 48 dp trên BS12.
 
 Dùng WindowManager với TYPE_APPLICATION_OVERLAY sau khi người dùng cấp quyền vẽ đè. Chỉ có cửa sổ nhỏ vừa vùng chạm, không lấy focus, không phủ kín màn hình. Chạm gọi, kéo di chuyển, giới hạn theo inset và nhớ vị trí tương đối. Đổi icon duy nhất khi đổi trạng thái sẵn sàng, nghe, xử lý, lỗi. Không animator vô hạn, sóng âm liên tục hoặc callback theo mỗi frame. Nếu quyền bị từ chối, vẫn dùng nút trong ứng dụng và thử phím hệ thống.
 

@@ -1,0 +1,1019 @@
+version,split,text,expected,raw,gap,decision,reason,expected_slot,slot
+1,test,mở bản đồ,OPEN_APP,NEGATE,0.4767861843120049,-,raw_only,-,-
+1,test,mở google maps,OPEN_APP,OPEN_APP,0.9373852695428939,-,raw_only,-,-
+1,test,cho tôi vào youtube,OPEN_APP,OPEN_APP,0.3384424914189853,-,raw_only,-,-
+1,test,bật giúp cái app tiktok,OPEN_APP,UNMUTE,0.13192316698748952,-,raw_only,-,-
+1,test,tôi muốn dùng waze,OPEN_APP,SWITCH_APP,0.16182797816574618,-,raw_only,-,-
+1,test,khởi chạy tiktok,OPEN_APP,OPEN_APP,1.8681063330523917,-,raw_only,-,-
+1,test,ra khỏi tiktok,CLOSE_APP,NEGATE,0.1691488498969428,-,raw_only,-,-
+1,test,đóng giùm youtube,CLOSE_APP,CLOSE_APP,1.887689009830113,-,raw_only,-,-
+1,test,thoát luôn bản đồ,CLOSE_APP,CLOSE_APP,0.5244143849003654,-,raw_only,-,-
+1,test,tôi muốn tắt waze,CLOSE_APP,CLOSE_APP,0.027735015286628806,-,raw_only,-,-
+1,test,dẹp app này đi,CLOSE_APP,CLOSE_APP,0.6174957211021173,-,raw_only,-,-
+1,test,đóng cái đang mở,CLOSE_APP,CLOSE_APP,0.6577989196444847,-,raw_only,-,-
+1,test,đổi sang waze,SWITCH_APP,SWITCH_APP,1.7861835533285038,-,raw_only,-,-
+1,test,trở về app lúc nãy,SWITCH_APP,SWITCH_APP,0.4178610573558521,-,raw_only,-,-
+1,test,qua spotify đi,SWITCH_APP,SWITCH_APP,0.2049941169921634,-,raw_only,-,-
+1,test,chuyển cửa sổ khác,SWITCH_APP,SWITCH_APP,0.21083953362543018,-,raw_only,-,-
+1,test,quay về ứng dụng gần nhất,SWITCH_APP,SWITCH_APP,0.06229298894919877,-,raw_only,-,-
+1,test,tôi muốn đổi app,SWITCH_APP,SWITCH_APP,1.148645931148978,-,raw_only,-,-
+1,test,máy cài những gì,LIST_APPS,LIST_APPS,0.267892354291156,-,raw_only,-,-
+1,test,cho xem hết ứng dụng,LIST_APPS,LIST_APPS,0.38170261675686,-,raw_only,-,-
+1,test,mở danh sách ứng dụng,LIST_APPS,LIST_APPS,1.5871750159464493,-,raw_only,-,-
+1,test,các app trên box,LIST_APPS,LIST_APPS,0.36185539123869037,-,raw_only,-,-
+1,test,hiển thị phần mềm đã cài,LIST_APPS,LIST_APPS,0.9775101363296371,-,raw_only,-,-
+1,test,tìm danh sách app,LIST_APPS,LIST_APPS,0.8937361938342037,-,raw_only,-,-
+1,test,chỉ đường đến hà nội,NAVIGATE,NAVIGATE,0.8386234754257027,-,raw_only,-,-
+1,test,tôi muốn đến bến nhà rồng,NAVIGATE,NAVIGATE,0.5631990390802827,-,raw_only,-,-
+1,test,lái tới cần thơ theo đường nào,NAVIGATE,NAVIGATE,0.009885111262289747,-,raw_only,-,-
+1,test,cho lộ trình đi bến nhà rồng,NAVIGATE,NAVIGATE,0.09479059651664246,-,raw_only,-,-
+1,test,dẫn anh qua bến nhà rồng,NAVIGATE,NAVIGATE_HOME,0.20820404394312791,-,raw_only,-,-
+1,test,từ đây đi bến nhà rồng thế nào,NAVIGATE,SEARCH_PLACE,0.07352808703688257,-,raw_only,-,-
+1,test,tìm cây xăng gần đây,SEARCH_PLACE,SEARCH_PLACE,1.7658614766902752,-,raw_only,-,-
+1,test,gần tôi có tiệm sửa xe nào,SEARCH_PLACE,SEARCH_PLACE,0.5967248070355567,-,raw_only,-,-
+1,test,kiếm giùm nhà thuốc,SEARCH_PLACE,SEARCH_PLACE,0.24876254881126203,-,raw_only,-,-
+1,test,quanh đây có chỗ nào là nhà thuốc,SEARCH_PLACE,SEARCH_PLACE,0.927863790510171,-,raw_only,-,-
+1,test,cho xem mấy tiệm sửa xe gần nhất,SEARCH_PLACE,SEARCH_PLACE,0.5078937974252893,-,raw_only,-,-
+1,test,hiển thị nhà thuốc trên bản đồ,SEARCH_PLACE,SEARCH_PLACE,0.9244445050330448,-,raw_only,-,-
+1,test,anh muốn về nhà,NAVIGATE_HOME,NAVIGATE_HOME,1.5346490238955837,-,raw_only,-,-
+1,test,cho anh về nhà đi,NAVIGATE_HOME,NAVIGATE_HOME,1.7150399878323555,-,raw_only,-,-
+1,test,nhà mình đường nào,NAVIGATE_HOME,NAVIGATE_HOME,0.38414005853868927,-,raw_only,-,-
+1,test,đặt điểm đến là nhà,NAVIGATE_HOME,NAVIGATE_HOME,0.11056775290375398,-,raw_only,-,-
+1,test,đưa mình về nhà nhé,NAVIGATE_HOME,NAVIGATE_HOME,1.4945333690739089,-,raw_only,-,-
+1,test,chỉ lối về nhà,NAVIGATE_HOME,NAVIGATE_HOME,2.2948501742652185,-,raw_only,-,-
+1,test,đưa anh đi làm,NAVIGATE_WORK,NAVIGATE_WORK,1.6827722287067657,-,raw_only,-,-
+1,test,lái đến công ty,NAVIGATE_WORK,NAVIGATE_WORK,2.145333370363926,-,raw_only,-,-
+1,test,tôi cần tới chỗ làm,NAVIGATE_WORK,NAVIGATE_WORK,0.21199444842420223,-,raw_only,-,-
+1,test,dẫn tới văn phòng của tôi,NAVIGATE_WORK,NAVIGATE_WORK,1.0551057398136552,-,raw_only,-,-
+1,test,cho về cơ quan,NAVIGATE_WORK,NAVIGATE_WORK,1.1632715705538266,-,raw_only,-,-
+1,test,tìm đường đi làm,NAVIGATE_WORK,NAVIGATE_WORK,1.2374351889320359,-,raw_only,-,-
+1,test,dừng chỉ đường đi,STOP_NAVIGATION,STOP_NAVIGATION,0.023679015059683395,-,raw_only,-,-
+1,test,bỏ dẫn đường,STOP_NAVIGATION,STOP_NAVIGATION,1.3277992108032635,-,raw_only,-,-
+1,test,kết thúc chuyến đi,STOP_NAVIGATION,STOP_NAVIGATION,1.2635267257101308,-,raw_only,-,-
+1,test,ngắt định tuyến,STOP_NAVIGATION,MUTE,0.022389424736475205,-,raw_only,-,-
+1,test,tắt điều hướng,STOP_NAVIGATION,STOP_NAVIGATION,0.8978572518584881,-,raw_only,-,-
+1,test,hủy tuyến hiện tại,STOP_NAVIGATION,CANCEL,0.4379126798031625,-,raw_only,-,-
+1,test,phát nhạc bolero,PLAY_MUSIC,PLAY_MUSIC,0.6917652594088055,-,raw_only,-,-
+1,test,cho anh nghe nhạc sơn tùng,PLAY_MUSIC,PLAY_MUSIC,1.2871191323831659,-,raw_only,-,-
+1,test,mở vài bài của khánh ly,PLAY_MUSIC,NEXT,0.05935649002557242,-,raw_only,-,-
+1,test,muốn nghe nàng thơ,PLAY_MUSIC,RESUME,0.06388071799401773,-,raw_only,-,-
+1,test,cho chút nhạc đi,PLAY_MUSIC,PLAY_MUSIC,0.39890283930539094,-,raw_only,-,-
+1,test,bật một bản nhạc nhẹ,PLAY_MUSIC,PLAY_MUSIC,0.5543495135636214,-,raw_only,-,-
+1,test,mở youtube xem khoa học,PLAY_VIDEO,PLAY_VIDEO,0.3290558879510652,-,raw_only,-,-
+1,test,cho xem một đoạn phim,PLAY_VIDEO,PLAY_VIDEO,0.852586332765242,-,raw_only,-,-
+1,test,tôi muốn xem đua xe trên youtube,PLAY_VIDEO,SEARCH_PLACE,0.12569548888240611,-,raw_only,-,-
+1,test,chiếu phim đua xe,PLAY_VIDEO,PLAY_VIDEO,0.5298618526219545,-,raw_only,-,-
+1,test,tìm video khoa học,PLAY_VIDEO,SEARCH_PLACE,0.4078629684508085,-,raw_only,-,-
+1,test,phát đoạn clip này,PLAY_VIDEO,PLAY_VIDEO,0.9151052098843759,-,raw_only,-,-
+1,test,tạm dừng nhạc,PAUSE,PAUSE,2.266932076085578,-,raw_only,-,-
+1,test,cho nhạc dừng chút,PAUSE,PAUSE,0.12284361976294622,-,raw_only,-,-
+1,test,dừng phát bài này,PAUSE,PAUSE,0.05550948054175231,-,raw_only,-,-
+1,test,ngưng phát video,PAUSE,PLAY_VIDEO,0.388728298238065,-,raw_only,-,-
+1,test,pause nhạc,PAUSE,PLAY_MUSIC,0.6421734690666199,-,raw_only,-,-
+1,test,dừng lại bài đang nghe,PAUSE,RESUME,1.2380801674315627,-,raw_only,-,-
+1,test,tiếp tục bài đang dở,RESUME,RESUME,1.7766803145431433,-,raw_only,-,-
+1,test,cho chạy tiếp clip,RESUME,OPEN_APP,0.6608308434870795,-,raw_only,-,-
+1,test,phát tiếp bài vừa dừng,RESUME,RESUME,0.3090440331190545,-,raw_only,-,-
+1,test,nghe nốt bài này,RESUME,NEXT,0.5806812819010674,-,raw_only,-,-
+1,test,bật nhạc trở lại,RESUME,BACK,0.4078791486313176,-,raw_only,-,-
+1,test,xem tiếp đoạn vừa rồi,RESUME,RESUME,0.3551402721222887,-,raw_only,-,-
+1,test,phát bài kế,NEXT,NEXT,0.6262710160820425,-,raw_only,-,-
+1,test,cho qua bài khác,NEXT,NEXT,1.893708171057683,-,raw_only,-,-
+1,test,nhảy sang bài sau,NEXT,NEXT,1.9272489151043422,-,raw_only,-,-
+1,test,bỏ qua ca khúc này,NEXT,CANCEL,0.2811126131725644,-,raw_only,-,-
+1,test,video kế tiếp,NEXT,NEXT,0.5253556671162657,-,raw_only,-,-
+1,test,chuyển tiếp một bài,NEXT,PREVIOUS,0.3292296894634107,-,raw_only,-,-
+1,test,phát lại bài vừa nghe,PREVIOUS,RESUME,0.08217076801153955,-,raw_only,-,-
+1,test,chuyển về bài trước,PREVIOUS,PREVIOUS,1.2338963939369656,-,raw_only,-,-
+1,test,cho nghe bài lúc nãy,PREVIOUS,PLAY_MUSIC,0.3827153831201634,-,raw_only,-,-
+1,test,lùi lại một bài,PREVIOUS,PREVIOUS,0.21235971135719256,-,raw_only,-,-
+1,test,clip trước đó,PREVIOUS,PREVIOUS,0.5561952933217718,-,raw_only,-,-
+1,test,quay lại ca khúc trước,PREVIOUS,BACK,0.6021885289618055,-,raw_only,-,-
+1,test,lùi lại mười giây,SEEK,SEEK,0.06714669328854028,-,raw_only,-,-
+1,test,tua nhanh đoạn này,SEEK,SEEK,1.9910013022094328,-,raw_only,-,-
+1,test,nhảy tới phút thứ năm,SEEK,SEEK,0.48272916501881535,-,raw_only,-,-
+1,test,cho tua một chút,SEEK,SEEK,1.2292783335472013,-,raw_only,-,-
+1,test,quay về đầu bài,SEEK,SEEK,0.5581013391000686,-,raw_only,-,-
+1,test,bỏ qua ba mươi giây,SEEK,SEEK,0.3133981294048326,-,raw_only,-,-
+1,test,nghe hơi bé,VOLUME_UP,VOLUME_DOWN,0.001759596032519628,-,raw_only,-,-
+1,test,tăng thêm âm lượng,VOLUME_UP,VOLUME_UP,0.30844541530307434,-,raw_only,-,-
+1,test,bật to nhạc lên,VOLUME_UP,VOLUME_UP,0.4849496692378079,-,raw_only,-,-
+1,test,vặn loa lớn chút,VOLUME_UP,VOLUME_DOWN,1.021815786471773,-,raw_only,-,-
+1,test,cho tiếng lớn hơn,VOLUME_UP,VOLUME_UP,0.9478201798929866,-,raw_only,-,-
+1,test,âm thanh nhỏ quá,VOLUME_UP,VOLUME_UP,0.7732824915988343,-,raw_only,-,-
+1,test,nhạc hơi to nhỉ,VOLUME_DOWN,VOLUME_UP,0.3076150739283026,-,raw_only,-,-
+1,test,cho tiếng nhỏ hơn,VOLUME_DOWN,VOLUME_UP,0.40158850611121033,-,raw_only,-,-
+1,test,bớt ồn chút,VOLUME_DOWN,BRIGHTNESS_DOWN,0.9617310501635075,-,raw_only,-,-
+1,test,hạ volume,VOLUME_DOWN,VOLUME_DOWN,0.48896241367530013,-,raw_only,-,-
+1,test,vặn loa xuống,VOLUME_DOWN,VOLUME_DOWN,0.4165720188821277,-,raw_only,-,-
+1,test,âm thanh lớn quá,VOLUME_DOWN,VOLUME_DOWN,0.6887897855051492,-,raw_only,-,-
+1,test,cho âm lượng xuống 30 phần trăm,SET_VOLUME,SET_VOLUME,0.6593191174962334,-,raw_only,-,-
+1,test,đặt âm lượng một nửa,SET_VOLUME,SET_VOLUME,1.3297237728985043,-,raw_only,-,-
+1,test,chỉnh volume về 45,SET_VOLUME,SET_VOLUME,1.002838510996319,-,raw_only,-,-
+1,test,âm lượng 45,SET_VOLUME,SET_VOLUME,0.7537638066815571,-,raw_only,-,-
+1,test,chỉnh tiếng lên mức 45,SET_VOLUME,SET_VOLUME,0.8039446750537329,-,raw_only,-,-
+1,test,để loa ở mức 15,SET_VOLUME,SET_VOLUME,0.2811997207020464,-,raw_only,-,-
+1,test,tắt tiếng loa,MUTE,MUTE,0.47956934771020543,-,raw_only,-,-
+1,test,cho loa im luôn,MUTE,MUTE,0.06482789804425604,-,raw_only,-,-
+1,test,chuyển sang im lặng,MUTE,SWITCH_APP,0.34579667111961565,-,raw_only,-,-
+1,test,mute âm thanh,MUTE,MUTE,1.1197113945768726,-,raw_only,-,-
+1,test,ngắt tiếng đi,MUTE,MUTE,1.5068448426492327,-,raw_only,-,-
+1,test,tắt toàn bộ âm thanh,MUTE,MUTE,0.705815490824152,-,raw_only,-,-
+1,test,cho có tiếng lại,UNMUTE,UNMUTE,0.22678791090532757,-,raw_only,-,-
+1,test,bật tiếng trở lại,UNMUTE,UNMUTE,0.08626496998923128,-,raw_only,-,-
+1,test,thoát chế độ im lặng,UNMUTE,MUTE,1.008371652424719,-,raw_only,-,-
+1,test,mở lại loa,UNMUTE,UNMUTE,1.3652426719850252,-,raw_only,-,-
+1,test,bỏ mute,UNMUTE,MUTE,0.24310645807648856,-,raw_only,-,-
+1,test,khôi phục âm thanh,UNMUTE,UNMUTE,0.05684371984519998,-,raw_only,-,-
+1,test,màn hình mờ quá,BRIGHTNESS_UP,BRIGHTNESS_DOWN,0.3086507902104202,-,raw_only,-,-
+1,test,chỉnh màn hình sáng lên,BRIGHTNESS_UP,BRIGHTNESS_UP,0.3323339327141751,-,raw_only,-,-
+1,test,tăng sáng lên chút,BRIGHTNESS_UP,BRIGHTNESS_UP,1.968206144736619,-,raw_only,-,-
+1,test,màn hình tối thui,BRIGHTNESS_UP,BRIGHTNESS_UP,0.8223727557956588,-,raw_only,-,-
+1,test,cho thêm ánh sáng,BRIGHTNESS_UP,BRIGHTNESS_UP,0.3723880785445368,-,raw_only,-,-
+1,test,tôi thấy màn hình tối,BRIGHTNESS_UP,BRIGHTNESS_UP,0.7866978983943316,-,raw_only,-,-
+1,test,màn sáng quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.2293028197229947,-,raw_only,-,-
+1,test,giảm bớt ánh sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.3136245184326323,-,raw_only,-,-
+1,test,chỉnh màn hình tối lại,BRIGHTNESS_DOWN,BRIGHTNESS_UP,0.7417894337334798,-,raw_only,-,-
+1,test,chói mắt quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,0.7113032282313456,-,raw_only,-,-
+1,test,hạ sáng xuống,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,0.9439642801678564,-,raw_only,-,-
+1,test,cho màn hình bớt sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.1748124029943146,-,raw_only,-,-
+1,test,độ sáng một nửa,SET_BRIGHTNESS,SET_BRIGHTNESS,0.9168732538762778,-,raw_only,-,-
+1,test,cho màn hình sáng 45,SET_BRIGHTNESS,BRIGHTNESS_DOWN,0.08939373361350245,-,raw_only,-,-
+1,test,chỉnh độ sáng về 45,SET_BRIGHTNESS,SET_BRIGHTNESS,1.3213518902162413,-,raw_only,-,-
+1,test,để sáng mức 45,SET_BRIGHTNESS,SET_BRIGHTNESS,1.7851984269277663,-,raw_only,-,-
+1,test,độ sáng màn hình còn 45 phần trăm,SET_BRIGHTNESS,SET_BRIGHTNESS,1.2679279279088793,-,raw_only,-,-
+1,test,giảm sáng xuống 15 phần trăm,SET_BRIGHTNESS,BRIGHTNESS_DOWN,0.33197679320890383,-,raw_only,-,-
+1,test,về trang chủ,HOME_SCREEN,HOME_SCREEN,1.6879542732257944,-,raw_only,-,-
+1,test,quay lại màn hình chính,HOME_SCREEN,HOME_SCREEN,0.8433369794075144,-,raw_only,-,-
+1,test,bấm nút home,HOME_SCREEN,HOME_SCREEN,0.9473892305247522,-,raw_only,-,-
+1,test,chuyển sang màn hình chính,HOME_SCREEN,HOME_SCREEN,0.10668396231693755,-,raw_only,-,-
+1,test,ra ngoài launcher,HOME_SCREEN,HOME_SCREEN,1.1971252232536778,-,raw_only,-,-
+1,test,về màn hình ban đầu,HOME_SCREEN,BACK,0.010654088394578931,-,raw_only,-,-
+1,test,cho quay lại,BACK,BACK,0.48518361546400757,-,raw_only,-,-
+1,test,lùi một trang,BACK,BACK,0.5150040029858286,-,raw_only,-,-
+1,test,về màn hình trước,BACK,BACK,1.2447557903320372,-,raw_only,-,-
+1,test,trở ra một bước,BACK,BACK,1.180606386223856,-,raw_only,-,-
+1,test,ấn nút trở lại,BACK,BACK,1.8785332033783888,-,raw_only,-,-
+1,test,quay về trang vừa xem,BACK,HOME_SCREEN,0.4632302166040614,-,raw_only,-,-
+1,test,mở cài đặt hệ thống,OPEN_SETTINGS,OPEN_SETTINGS,1.9778039142879447,-,raw_only,-,-
+1,test,vào phần thiết lập,OPEN_SETTINGS,OPEN_SETTINGS,1.04779148350984,-,raw_only,-,-
+1,test,cho vào cài đặt box,OPEN_SETTINGS,OPEN_SETTINGS,1.5256889902361963,-,raw_only,-,-
+1,test,mở mục cấu hình,OPEN_SETTINGS,OPEN_SETTINGS,0.2622653550859164,-,raw_only,-,-
+1,test,cài đặt máy ở đâu,OPEN_SETTINGS,SEARCH_PLACE,0.16979214332524128,-,raw_only,-,-
+1,test,hiện bảng cài đặt,OPEN_SETTINGS,OPEN_SETTINGS,0.7548004278806953,-,raw_only,-,-
+1,test,vào phần cài đặt wifi,WIFI_SETTINGS,WIFI_SETTINGS,1.5911799099760835,-,raw_only,-,-
+1,test,xem wifi gần đây,WIFI_SETTINGS,WIFI_SETTINGS,0.06001926585748274,-,raw_only,-,-
+1,test,mở trang wi fi,WIFI_SETTINGS,WIFI_SETTINGS,1.4357223806462633,-,raw_only,-,-
+1,test,cài đặt kết nối wifi,WIFI_SETTINGS,WIFI_SETTINGS,0.8487514354296986,-,raw_only,-,-
+1,test,chọn điểm truy cập wifi,WIFI_SETTINGS,OPEN_APP,0.017575623747494662,-,raw_only,-,-
+1,test,mở cấu hình mạng không dây,WIFI_SETTINGS,WIFI_SETTINGS,0.7345463095972498,-,raw_only,-,-
+1,test,mở trang ghép nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.120801494715766,-,raw_only,-,-
+1,test,vào phần cài đặt bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.9355777793296942,-,raw_only,-,-
+1,test,xem bluetooth ở đâu,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,0.058431021211979184,-,raw_only,-,-
+1,test,hiện thiết bị bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.6094110500866172,-,raw_only,-,-
+1,test,chọn mục kết nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.1040119878370067,-,raw_only,-,-
+1,test,mở cấu hình bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,0.7379053470982001,-,raw_only,-,-
+1,test,đừng mở nhạc,NEGATE,NEGATE,0.7323375722153087,-,raw_only,-,-
+1,test,không cần mở waze,NEGATE,NEGATE,1.7306787093176523,-,raw_only,-,-
+1,test,tôi chưa muốn chuyển bài,NEGATE,NEXT,0.24966441350316615,-,raw_only,-,-
+1,test,đừng có tăng tiếng,NEGATE,VOLUME_UP,0.28080436772740236,-,raw_only,-,-
+1,test,chớ mở wifi,NEGATE,WIFI_SETTINGS,0.761475948619006,-,raw_only,-,-
+1,test,khỏi tìm cây xăng,NEGATE,SEARCH_PLACE,0.6430605458945027,-,raw_only,-,-
+1,test,hủy đi,CANCEL,CANCEL,1.2961981778988547,-,raw_only,-,-
+1,test,bỏ yêu cầu vừa rồi,CANCEL,CANCEL,0.8128815892317302,-,raw_only,-,-
+1,test,thôi bỏ đi,CANCEL,CANCEL,2.4901479020571418,-,raw_only,-,-
+1,test,tôi nói nhầm,CANCEL,NAVIGATE_WORK,0.04733091592788696,-,raw_only,-,-
+1,test,hủy lệnh vừa nói,CANCEL,CANCEL,1.3593397029698298,-,raw_only,-,-
+1,test,thôi nghe đến đây,CANCEL,CANCEL,0.8383706773737791,-,raw_only,-,-
+1,test,bơm lốp xe,OUT_OF_SCOPE,OUT_OF_SCOPE,0.2438543736934662,-,raw_only,-,-
+1,test,gọi cho anh nam,OUT_OF_SCOPE,OUT_OF_SCOPE,0.37327807219686926,-,raw_only,-,-
+1,test,hôm nay thứ mấy,OUT_OF_SCOPE,OUT_OF_SCOPE,1.3607591539621353,-,raw_only,-,-
+1,test,tắt máy lạnh,OUT_OF_SCOPE,CLOSE_APP,0.08955729007720947,-,raw_only,-,-
+1,test,đọc tin nhắn mới,OUT_OF_SCOPE,OUT_OF_SCOPE,1.7848356742317661,-,raw_only,-,-
+1,test,cho tôi biết giá vàng,OUT_OF_SCOPE,VOLUME_UP,0.2213884217638672,-,raw_only,-,-
+1,stress,đừng có mở bản đồ,NEGATE,NEGATE,1.2034901742128044,-,raw_only,-,-
+1,stress,không cần phải mở google maps,NEGATE,NEGATE,0.7817111102878275,-,raw_only,-,-
+1,stress,thôi khỏi cho tôi vào youtube,NEGATE,CANCEL,0.37806558802678114,-,raw_only,-,-
+1,stress,chưa cần bật giúp cái app tiktok,NEGATE,NEGATE,1.1107616660550412,-,raw_only,-,-
+1,stress,chớ có tôi muốn dùng waze,NEGATE,NEGATE,0.5111128619327778,-,raw_only,-,-
+1,stress,tôi không muốn khởi chạy tiktok,NEGATE,NEGATE,0.00478113961223503,-,raw_only,-,-
+1,stress,đừng có ra khỏi tiktok,NEGATE,NEGATE,1.3478815047765227,-,raw_only,-,-
+1,stress,không cần phải đóng giùm youtube,NEGATE,NEGATE,0.60030667069365,-,raw_only,-,-
+1,stress,thôi khỏi thoát luôn bản đồ,NEGATE,CLOSE_APP,0.29977785566177406,-,raw_only,-,-
+1,stress,chưa cần tôi muốn tắt waze,NEGATE,NEGATE,1.1850739716447285,-,raw_only,-,-
+1,stress,chớ có dẹp app này đi,NEGATE,CLOSE_APP,0.08290182879398278,-,raw_only,-,-
+1,stress,tôi không muốn đóng cái đang mở,NEGATE,NEGATE,0.36135591073343076,-,raw_only,-,-
+1,stress,đừng có đổi sang waze,NEGATE,SWITCH_APP,0.30714647637909254,-,raw_only,-,-
+1,stress,không cần phải trở về app lúc nãy,NEGATE,NEGATE,0.6597989267380585,-,raw_only,-,-
+1,stress,thôi khỏi qua spotify đi,NEGATE,CANCEL,0.8250464797328789,-,raw_only,-,-
+1,stress,chưa cần chuyển cửa sổ khác,NEGATE,NEGATE,0.46941585380610285,-,raw_only,-,-
+1,stress,chớ có quay về ứng dụng gần nhất,NEGATE,SEARCH_PLACE,0.08182175916023515,-,raw_only,-,-
+1,stress,tôi không muốn tôi muốn đổi app,NEGATE,NEGATE,0.1408100120639595,-,raw_only,-,-
+1,stress,đừng có máy cài những gì,NEGATE,NEGATE,0.39084252842539,-,raw_only,-,-
+1,stress,không cần phải cho xem hết ứng dụng,NEGATE,NEGATE,0.7285145421539364,-,raw_only,-,-
+1,stress,thôi khỏi mở danh sách ứng dụng,NEGATE,LIST_APPS,1.1040918937539144,-,raw_only,-,-
+1,stress,chưa cần các app trên box,NEGATE,NEGATE,0.5206300463454161,-,raw_only,-,-
+1,stress,chớ có hiển thị phần mềm đã cài,NEGATE,LIST_APPS,0.8536131071318114,-,raw_only,-,-
+1,stress,tôi không muốn tìm danh sách app,NEGATE,LIST_APPS,0.28708217784099366,-,raw_only,-,-
+1,stress,đừng có chỉ đường đến hà nội,NEGATE,NAVIGATE,0.2081471963284065,-,raw_only,-,-
+1,stress,không cần phải tôi muốn đến bến nhà rồng,NEGATE,NEGATE,0.6177983956676428,-,raw_only,-,-
+1,stress,thôi khỏi lái tới cần thơ theo đường nào,NEGATE,NEGATE,0.16633530768547178,-,raw_only,-,-
+1,stress,chưa cần cho lộ trình đi bến nhà rồng,NEGATE,NEGATE,0.310696088466726,-,raw_only,-,-
+1,stress,chớ có dẫn anh qua bến nhà rồng,NEGATE,NAVIGATE_HOME,0.032854590107253445,-,raw_only,-,-
+1,stress,tôi không muốn từ đây đi bến nhà rồng thế nào,NEGATE,NEGATE,0.44575161941177166,-,raw_only,-,-
+1,stress,đừng có tìm cây xăng gần đây,NEGATE,SEARCH_PLACE,0.8877419583049716,-,raw_only,-,-
+1,stress,không cần phải gần tôi có tiệm sửa xe nào,NEGATE,NEGATE,0.4000044317620124,-,raw_only,-,-
+1,stress,thôi khỏi kiếm giùm nhà thuốc,NEGATE,CANCEL,0.14274562289252501,-,raw_only,-,-
+1,stress,chưa cần quanh đây có chỗ nào là nhà thuốc,NEGATE,SEARCH_PLACE,0.08087879745300408,-,raw_only,-,-
+1,stress,chớ có cho xem mấy tiệm sửa xe gần nhất,NEGATE,SEARCH_PLACE,0.5780303913670605,-,raw_only,-,-
+1,stress,tôi không muốn hiển thị nhà thuốc trên bản đồ,NEGATE,NEGATE,0.024843895755765066,-,raw_only,-,-
+1,stress,đừng có anh muốn về nhà,NEGATE,NAVIGATE_HOME,0.12066927811784289,-,raw_only,-,-
+1,stress,không cần phải cho anh về nhà đi,NEGATE,NEGATE,0.052602022184928154,-,raw_only,-,-
+1,stress,thôi khỏi nhà mình đường nào,NEGATE,CANCEL,0.18170205355384794,-,raw_only,-,-
+1,stress,chưa cần đặt điểm đến là nhà,NEGATE,NEGATE,0.8857085150986993,-,raw_only,-,-
+1,stress,chớ có đưa mình về nhà nhé,NEGATE,NAVIGATE_HOME,0.8032282483684706,-,raw_only,-,-
+1,stress,tôi không muốn chỉ lối về nhà,NEGATE,NAVIGATE_HOME,0.30095327442118913,-,raw_only,-,-
+1,stress,đừng có đưa anh đi làm,NEGATE,NAVIGATE_WORK,0.4416754455831169,-,raw_only,-,-
+1,stress,không cần phải lái đến công ty,NEGATE,NAVIGATE_WORK,0.36681504121340747,-,raw_only,-,-
+1,stress,thôi khỏi tôi cần tới chỗ làm,NEGATE,NEGATE,0.14077334392155572,-,raw_only,-,-
+1,stress,chưa cần dẫn tới văn phòng của tôi,NEGATE,NAVIGATE_WORK,0.4104925026685299,-,raw_only,-,-
+1,stress,chớ có cho về cơ quan,NEGATE,NAVIGATE_WORK,0.5808305358903215,-,raw_only,-,-
+1,stress,tôi không muốn tìm đường đi làm,NEGATE,NAVIGATE_WORK,0.35055968076020905,-,raw_only,-,-
+1,stress,đừng có dừng chỉ đường đi,NEGATE,NEGATE,0.30334549061367766,-,raw_only,-,-
+1,stress,không cần phải bỏ dẫn đường,NEGATE,NEGATE,0.30429278915717295,-,raw_only,-,-
+1,stress,thôi khỏi kết thúc chuyến đi,NEGATE,STOP_NAVIGATION,0.14141750926478458,-,raw_only,-,-
+1,stress,chưa cần ngắt định tuyến,NEGATE,NEGATE,0.5174131774821564,-,raw_only,-,-
+1,stress,chớ có tắt điều hướng,NEGATE,STOP_NAVIGATION,0.5577102833561006,-,raw_only,-,-
+1,stress,tôi không muốn hủy tuyến hiện tại,NEGATE,NEGATE,0.43085302754346366,-,raw_only,-,-
+1,stress,đừng có phát nhạc bolero,NEGATE,NEGATE,0.28019266642107077,-,raw_only,-,-
+1,stress,không cần phải cho anh nghe nhạc sơn tùng,NEGATE,NEGATE,0.06709292889867347,-,raw_only,-,-
+1,stress,thôi khỏi mở vài bài của khánh ly,NEGATE,CANCEL,0.3695467960885184,-,raw_only,-,-
+1,stress,chưa cần muốn nghe nàng thơ,NEGATE,NEGATE,1.3341082994764526,-,raw_only,-,-
+1,stress,chớ có cho chút nhạc đi,NEGATE,PLAY_MUSIC,0.06787448286284081,-,raw_only,-,-
+1,stress,tôi không muốn bật một bản nhạc nhẹ,NEGATE,NEGATE,0.7050196364016661,-,raw_only,-,-
+1,stress,đừng có mở youtube xem khoa học,NEGATE,NEGATE,1.0234532283489644,-,raw_only,-,-
+1,stress,không cần phải cho xem một đoạn phim,NEGATE,NEGATE,0.7592682128058673,-,raw_only,-,-
+1,stress,thôi khỏi tôi muốn xem đua xe trên youtube,NEGATE,CANCEL,0.2708066990202256,-,raw_only,-,-
+1,stress,chưa cần chiếu phim đua xe,NEGATE,NEGATE,0.7853260285563082,-,raw_only,-,-
+1,stress,chớ có tìm video khoa học,NEGATE,SEARCH_PLACE,0.13572702991715258,-,raw_only,-,-
+1,stress,tôi không muốn phát đoạn clip này,NEGATE,NEGATE,0.5622819961930376,-,raw_only,-,-
+1,stress,đừng có tạm dừng nhạc,NEGATE,PAUSE,0.620165540017571,-,raw_only,-,-
+1,stress,không cần phải cho nhạc dừng chút,NEGATE,NEGATE,0.795154128375847,-,raw_only,-,-
+1,stress,thôi khỏi dừng phát bài này,NEGATE,CANCEL,0.10766270416056833,-,raw_only,-,-
+1,stress,chưa cần ngưng phát video,NEGATE,NEGATE,0.4458470919086458,-,raw_only,-,-
+1,stress,chớ có pause nhạc,NEGATE,NEGATE,0.2762087798667413,-,raw_only,-,-
+1,stress,tôi không muốn dừng lại bài đang nghe,NEGATE,RESUME,0.47274143772614907,-,raw_only,-,-
+1,stress,đừng có tiếp tục bài đang dở,NEGATE,RESUME,1.1005403710332413,-,raw_only,-,-
+1,stress,không cần phải cho chạy tiếp clip,NEGATE,NEGATE,0.2783243643859279,-,raw_only,-,-
+1,stress,thôi khỏi phát tiếp bài vừa dừng,NEGATE,RESUME,0.27498321384274693,-,raw_only,-,-
+1,stress,chưa cần nghe nốt bài này,NEGATE,NEGATE,0.5779414641903535,-,raw_only,-,-
+1,stress,chớ có bật nhạc trở lại,NEGATE,BACK,0.32498595833950683,-,raw_only,-,-
+1,stress,tôi không muốn xem tiếp đoạn vừa rồi,NEGATE,RESUME,0.07058569434196627,-,raw_only,-,-
+1,stress,đừng có phát bài kế,NEGATE,NEGATE,0.019905172257710158,-,raw_only,-,-
+1,stress,không cần phải cho qua bài khác,NEGATE,NEXT,0.41626351695323227,-,raw_only,-,-
+1,stress,thôi khỏi nhảy sang bài sau,NEGATE,NEXT,0.9926164602874088,-,raw_only,-,-
+1,stress,chưa cần bỏ qua ca khúc này,NEGATE,NEGATE,0.5451462057025868,-,raw_only,-,-
+1,stress,chớ có video kế tiếp,NEGATE,NEXT,0.3038765417503786,-,raw_only,-,-
+1,stress,tôi không muốn chuyển tiếp một bài,NEGATE,NEGATE,0.22982682429475465,-,raw_only,-,-
+1,stress,đừng có phát lại bài vừa nghe,NEGATE,RESUME,0.08656298617607883,-,raw_only,-,-
+1,stress,không cần phải chuyển về bài trước,NEGATE,PREVIOUS,0.10892535659332525,-,raw_only,-,-
+1,stress,thôi khỏi cho nghe bài lúc nãy,NEGATE,CANCEL,0.20207676174040012,-,raw_only,-,-
+1,stress,chưa cần lùi lại một bài,NEGATE,NEGATE,0.1582608154825894,-,raw_only,-,-
+1,stress,chớ có clip trước đó,NEGATE,PREVIOUS,0.4327480156910502,-,raw_only,-,-
+1,stress,tôi không muốn quay lại ca khúc trước,NEGATE,BACK,0.08145764712066339,-,raw_only,-,-
+1,stress,đừng có lùi lại mười giây,NEGATE,SEEK,0.05153815215978241,-,raw_only,-,-
+1,stress,không cần phải tua nhanh đoạn này,NEGATE,SEEK,0.06939975276306454,-,raw_only,-,-
+1,stress,thôi khỏi nhảy tới phút thứ năm,NEGATE,CANCEL,0.23337781555074943,-,raw_only,-,-
+1,stress,chưa cần cho tua một chút,NEGATE,NEGATE,0.3635811964286241,-,raw_only,-,-
+1,stress,chớ có quay về đầu bài,NEGATE,SEEK,0.2388933329333901,-,raw_only,-,-
+1,stress,tôi không muốn bỏ qua ba mươi giây,NEGATE,NEGATE,0.09112604429547777,-,raw_only,-,-
+1,stress,đừng có nghe hơi bé,NEGATE,NEGATE,0.693213839514952,-,raw_only,-,-
+1,stress,không cần phải tăng thêm âm lượng,NEGATE,NEGATE,1.1493721966035895,-,raw_only,-,-
+1,stress,thôi khỏi bật to nhạc lên,NEGATE,NEGATE,0.2553096396212746,-,raw_only,-,-
+1,stress,chưa cần vặn loa lớn chút,NEGATE,NEGATE,0.18884298624839024,-,raw_only,-,-
+1,stress,chớ có cho tiếng lớn hơn,NEGATE,VOLUME_UP,0.5370199948532713,-,raw_only,-,-
+1,stress,tôi không muốn âm thanh nhỏ quá,NEGATE,VOLUME_UP,0.013577516661982036,-,raw_only,-,-
+1,stress,đừng có nhạc hơi to nhỉ,NEGATE,NEGATE,0.5294660705809652,-,raw_only,-,-
+1,stress,không cần phải cho tiếng nhỏ hơn,NEGATE,NEGATE,0.9817210915449281,-,raw_only,-,-
+1,stress,thôi khỏi bớt ồn chút,NEGATE,CANCEL,0.46791760308768215,-,raw_only,-,-
+1,stress,chưa cần hạ volume,NEGATE,NEGATE,0.6683370568538238,-,raw_only,-,-
+1,stress,chớ có vặn loa xuống,NEGATE,VOLUME_DOWN,0.10875329870095995,-,raw_only,-,-
+1,stress,tôi không muốn âm thanh lớn quá,NEGATE,VOLUME_DOWN,0.03319052902626807,-,raw_only,-,-
+1,stress,đừng có cho âm lượng xuống 30 phần trăm,NEGATE,SET_VOLUME,0.19539739159205372,-,raw_only,-,-
+1,stress,không cần phải đặt âm lượng một nửa,NEGATE,NEGATE,0.22780616797532605,-,raw_only,-,-
+1,stress,thôi khỏi chỉnh volume về 45,NEGATE,SET_VOLUME,0.05665914826230578,-,raw_only,-,-
+1,stress,chưa cần âm lượng 45,NEGATE,NEGATE,0.6052094863237413,-,raw_only,-,-
+1,stress,chớ có chỉnh tiếng lên mức 45,NEGATE,SET_VOLUME,0.3218808304974585,-,raw_only,-,-
+1,stress,tôi không muốn để loa ở mức 15,NEGATE,NEGATE,0.5396013150181741,-,raw_only,-,-
+1,stress,đừng có tắt tiếng loa,NEGATE,NEGATE,0.19826385871808783,-,raw_only,-,-
+1,stress,không cần phải cho loa im luôn,NEGATE,NEGATE,0.9199353743041352,-,raw_only,-,-
+1,stress,thôi khỏi chuyển sang im lặng,NEGATE,SWITCH_APP,0.2592542205507573,-,raw_only,-,-
+1,stress,chưa cần mute âm thanh,NEGATE,NEGATE,0.014629614356225673,-,raw_only,-,-
+1,stress,chớ có ngắt tiếng đi,NEGATE,MUTE,0.5820713969910885,-,raw_only,-,-
+1,stress,tôi không muốn tắt toàn bộ âm thanh,NEGATE,NEGATE,0.2925051350350264,-,raw_only,-,-
+1,stress,đừng có cho có tiếng lại,NEGATE,NEGATE,0.5799166887025738,-,raw_only,-,-
+1,stress,không cần phải bật tiếng trở lại,NEGATE,NEGATE,0.23906609069306084,-,raw_only,-,-
+1,stress,thôi khỏi thoát chế độ im lặng,NEGATE,MUTE,0.6629162316081318,-,raw_only,-,-
+1,stress,chưa cần mở lại loa,NEGATE,NEGATE,0.22414322460743707,-,raw_only,-,-
+1,stress,chớ có bỏ mute,NEGATE,CANCEL,0.009369960312827219,-,raw_only,-,-
+1,stress,tôi không muốn khôi phục âm thanh,NEGATE,NEGATE,0.647258457387796,-,raw_only,-,-
+1,stress,đừng có màn hình mờ quá,NEGATE,NEGATE,0.7473887805405439,-,raw_only,-,-
+1,stress,không cần phải chỉnh màn hình sáng lên,NEGATE,NEGATE,0.2676626300438181,-,raw_only,-,-
+1,stress,thôi khỏi tăng sáng lên chút,NEGATE,BRIGHTNESS_UP,1.1776632365493063,-,raw_only,-,-
+1,stress,chưa cần màn hình tối thui,NEGATE,NEGATE,0.23718891543639453,-,raw_only,-,-
+1,stress,chớ có cho thêm ánh sáng,NEGATE,NEGATE,0.11004062903043021,-,raw_only,-,-
+1,stress,tôi không muốn tôi thấy màn hình tối,NEGATE,BRIGHTNESS_UP,0.008061180500757437,-,raw_only,-,-
+1,stress,đừng có màn sáng quá,NEGATE,NEGATE,0.077750767585123,-,raw_only,-,-
+1,stress,không cần phải giảm bớt ánh sáng,NEGATE,NEGATE,0.34588683684741417,-,raw_only,-,-
+1,stress,thôi khỏi chỉnh màn hình tối lại,NEGATE,BRIGHTNESS_UP,0.3135843625491128,-,raw_only,-,-
+1,stress,chưa cần chói mắt quá,NEGATE,NEGATE,0.6989750298006268,-,raw_only,-,-
+1,stress,chớ có hạ sáng xuống,NEGATE,BRIGHTNESS_DOWN,0.681791538239606,-,raw_only,-,-
+1,stress,tôi không muốn cho màn hình bớt sáng,NEGATE,BRIGHTNESS_DOWN,0.4143191112841387,-,raw_only,-,-
+1,stress,đừng có độ sáng một nửa,NEGATE,NEGATE,0.21429751606342617,-,raw_only,-,-
+1,stress,không cần phải cho màn hình sáng 45,NEGATE,NEGATE,0.6105295710963974,-,raw_only,-,-
+1,stress,thôi khỏi chỉnh độ sáng về 45,NEGATE,SET_BRIGHTNESS,0.5743173098708915,-,raw_only,-,-
+1,stress,chưa cần để sáng mức 45,NEGATE,NEGATE,0.14155008465722752,-,raw_only,-,-
+1,stress,chớ có độ sáng màn hình còn 45 phần trăm,NEGATE,SET_BRIGHTNESS,1.0807337487446147,-,raw_only,-,-
+1,stress,tôi không muốn giảm sáng xuống 15 phần trăm,NEGATE,NEGATE,0.09513358242015013,-,raw_only,-,-
+1,stress,đừng có về trang chủ,NEGATE,HOME_SCREEN,0.5417587909425442,-,raw_only,-,-
+1,stress,không cần phải quay lại màn hình chính,NEGATE,HOME_SCREEN,0.005298340124561651,-,raw_only,-,-
+1,stress,thôi khỏi bấm nút home,NEGATE,HOME_SCREEN,0.695499886188626,-,raw_only,-,-
+1,stress,chưa cần chuyển sang màn hình chính,NEGATE,HOME_SCREEN,0.08496785409907748,-,raw_only,-,-
+1,stress,chớ có ra ngoài launcher,NEGATE,HOME_SCREEN,0.3378360078257995,-,raw_only,-,-
+1,stress,tôi không muốn về màn hình ban đầu,NEGATE,NEGATE,0.5500861184984298,-,raw_only,-,-
+1,stress,đừng có cho quay lại,NEGATE,NEGATE,0.17289515947544976,-,raw_only,-,-
+1,stress,không cần phải lùi một trang,NEGATE,NEGATE,0.6005554716967689,-,raw_only,-,-
+1,stress,thôi khỏi về màn hình trước,NEGATE,BACK,0.46659567767054677,-,raw_only,-,-
+1,stress,chưa cần trở ra một bước,NEGATE,BACK,0.12780429237817503,-,raw_only,-,-
+1,stress,chớ có ấn nút trở lại,NEGATE,BACK,1.096253604152174,-,raw_only,-,-
+1,stress,tôi không muốn quay về trang vừa xem,NEGATE,NEGATE,0.2195057956391283,-,raw_only,-,-
+1,stress,đừng có mở cài đặt hệ thống,NEGATE,OPEN_SETTINGS,1.0359591067513707,-,raw_only,-,-
+1,stress,không cần phải vào phần thiết lập,NEGATE,NEGATE,0.3872087879774463,-,raw_only,-,-
+1,stress,thôi khỏi cho vào cài đặt box,NEGATE,OPEN_SETTINGS,0.9791261112351999,-,raw_only,-,-
+1,stress,chưa cần mở mục cấu hình,NEGATE,NEGATE,0.4631526733386907,-,raw_only,-,-
+1,stress,chớ có cài đặt máy ở đâu,NEGATE,SEARCH_PLACE,0.2766244021712666,-,raw_only,-,-
+1,stress,tôi không muốn hiện bảng cài đặt,NEGATE,NEGATE,0.2125766147286875,-,raw_only,-,-
+1,stress,đừng có vào phần cài đặt wifi,NEGATE,WIFI_SETTINGS,0.8460683296416756,-,raw_only,-,-
+1,stress,không cần phải xem wifi gần đây,NEGATE,NEGATE,0.20060380858294113,-,raw_only,-,-
+1,stress,thôi khỏi mở trang wi fi,NEGATE,WIFI_SETTINGS,0.6584618409911882,-,raw_only,-,-
+1,stress,chưa cần cài đặt kết nối wifi,NEGATE,WIFI_SETTINGS,0.047333841154001965,-,raw_only,-,-
+1,stress,chớ có chọn điểm truy cập wifi,NEGATE,WIFI_SETTINGS,0.0013988033440062164,-,raw_only,-,-
+1,stress,tôi không muốn mở cấu hình mạng không dây,NEGATE,WIFI_SETTINGS,0.1302109488365748,-,raw_only,-,-
+1,stress,đừng có mở trang ghép nối bluetooth,NEGATE,BLUETOOTH_SETTINGS,0.10273986629017973,-,raw_only,-,-
+1,stress,không cần phải vào phần cài đặt bluetooth,NEGATE,BLUETOOTH_SETTINGS,0.4163555449614724,-,raw_only,-,-
+1,stress,thôi khỏi xem bluetooth ở đâu,NEGATE,BLUETOOTH_SETTINGS,0.06720735313268922,-,raw_only,-,-
+1,stress,chưa cần hiện thiết bị bluetooth,NEGATE,BLUETOOTH_SETTINGS,0.4340216872572181,-,raw_only,-,-
+1,stress,chớ có chọn mục kết nối bluetooth,NEGATE,BLUETOOTH_SETTINGS,0.7071991249844256,-,raw_only,-,-
+1,stress,tôi không muốn mở cấu hình bluetooth,NEGATE,BLUETOOTH_SETTINGS,0.12672447716924096,-,raw_only,-,-
+1,stress,mở bản đồ rồi anh muốn về nhà,OUT_OF_SCOPE,NAVIGATE_HOME,0.23627673821906736,-,raw_only,-,-
+1,stress,ra khỏi tiktok rồi đưa anh đi làm,OUT_OF_SCOPE,NAVIGATE_WORK,0.9722412223164046,-,raw_only,-,-
+1,stress,đổi sang waze rồi dừng chỉ đường đi,OUT_OF_SCOPE,SWITCH_APP,0.5580788398833617,-,raw_only,-,-
+1,stress,máy cài những gì rồi phát nhạc bolero,OUT_OF_SCOPE,PLAY_MUSIC,0.4009994197344985,-,raw_only,-,-
+1,stress,chỉ đường đến hà nội rồi mở youtube xem khoa học,OUT_OF_SCOPE,NAVIGATE,0.7182719655065797,-,raw_only,-,-
+1,stress,tìm cây xăng gần đây rồi tạm dừng nhạc,OUT_OF_SCOPE,PAUSE,0.12876443815212135,-,raw_only,-,-
+1,stress,anh muốn về nhà rồi tiếp tục bài đang dở,OUT_OF_SCOPE,RESUME,0.689104228919253,-,raw_only,-,-
+1,stress,đưa anh đi làm rồi phát bài kế,OUT_OF_SCOPE,NAVIGATE_WORK,0.10900530713766066,-,raw_only,-,-
+1,stress,dừng chỉ đường đi rồi phát lại bài vừa nghe,OUT_OF_SCOPE,PREVIOUS,0.10117579118174203,-,raw_only,-,-
+1,stress,phát nhạc bolero rồi lùi lại mười giây,OUT_OF_SCOPE,SEEK,0.10345787992391009,-,raw_only,-,-
+1,stress,mở youtube xem khoa học rồi nghe hơi bé,OUT_OF_SCOPE,PLAY_VIDEO,0.05012153802805186,-,raw_only,-,-
+1,stress,tạm dừng nhạc rồi nhạc hơi to nhỉ,OUT_OF_SCOPE,PAUSE,1.397689834963462,-,raw_only,-,-
+1,stress,tiếp tục bài đang dở rồi cho âm lượng xuống 30 phần trăm,OUT_OF_SCOPE,RESUME,0.5963956976699596,-,raw_only,-,-
+1,stress,phát bài kế rồi tắt tiếng loa,OUT_OF_SCOPE,NEXT,0.062048743550009444,-,raw_only,-,-
+1,stress,phát lại bài vừa nghe rồi cho có tiếng lại,OUT_OF_SCOPE,PREVIOUS,0.05342689799657285,-,raw_only,-,-
+1,stress,lùi lại mười giây rồi màn hình mờ quá,OUT_OF_SCOPE,BACK,0.051378455376119736,-,raw_only,-,-
+1,stress,nghe hơi bé rồi màn sáng quá,OUT_OF_SCOPE,BRIGHTNESS_DOWN,0.24471435400217112,-,raw_only,-,-
+1,stress,nhạc hơi to nhỉ rồi độ sáng một nửa,OUT_OF_SCOPE,SET_BRIGHTNESS,0.30551411805379447,-,raw_only,-,-
+1,stress,cho âm lượng xuống 30 phần trăm rồi về trang chủ,OUT_OF_SCOPE,HOME_SCREEN,0.1717137378921858,-,raw_only,-,-
+1,stress,tắt tiếng loa rồi cho quay lại,OUT_OF_SCOPE,MUTE,0.17483352260851537,-,raw_only,-,-
+1,stress,cho có tiếng lại rồi mở cài đặt hệ thống,OUT_OF_SCOPE,OPEN_SETTINGS,1.303306870849109,-,raw_only,-,-
+1,stress,màn hình mờ quá rồi vào phần cài đặt wifi,OUT_OF_SCOPE,WIFI_SETTINGS,1.2370764650287396,-,raw_only,-,-
+1,stress,màn sáng quá rồi mở trang ghép nối bluetooth,OUT_OF_SCOPE,BLUETOOTH_SETTINGS,0.04671094739384918,-,raw_only,-,-
+1,stress,độ sáng một nửa rồi mở bản đồ,OUT_OF_SCOPE,SET_BRIGHTNESS,0.08626883290372211,-,raw_only,-,-
+1,stress,về trang chủ rồi ra khỏi tiktok,OUT_OF_SCOPE,HOME_SCREEN,1.2309514255454974,-,raw_only,-,-
+1,stress,cho quay lại rồi đổi sang waze,OUT_OF_SCOPE,SWITCH_APP,0.9447617268959513,-,raw_only,-,-
+1,stress,mở cài đặt hệ thống rồi máy cài những gì,OUT_OF_SCOPE,OPEN_SETTINGS,1.6185892474150432,-,raw_only,-,-
+1,stress,vào phần cài đặt wifi rồi chỉ đường đến hà nội,OUT_OF_SCOPE,WIFI_SETTINGS,0.4574639295160584,-,raw_only,-,-
+1,stress,mở trang ghép nối bluetooth rồi tìm cây xăng gần đây,OUT_OF_SCOPE,SEARCH_PLACE,0.4936275644704625,-,raw_only,-,-
+1,fresh,mở grab,OPEN_APP,OPEN_APP,0.22131991386413574,-,raw_only,grab,-
+1,fresh,cho mình sử dụng telegram,OPEN_APP,VOLUME_UP,0.013210961663621346,-,raw_only,-,-
+1,fresh,khởi động giùm cái zalo,OPEN_APP,OPEN_APP,1.6284239677354961,-,raw_only,-,-
+1,fresh,đóng viber,CLOSE_APP,CLOSE_APP,2.455351807177067,-,raw_only,viber,-
+1,fresh,tắt trình duyệt chrome đi,CLOSE_APP,CLOSE_APP,0.3861279185725881,-,raw_only,-,-
+1,fresh,giúp thoát cái đang chạy,CLOSE_APP,CLOSE_APP,0.36221047703387554,-,raw_only,-,-
+1,fresh,chuyển sang grab,SWITCH_APP,SWITCH_APP,1.8967245976591305,-,raw_only,grab,-
+1,fresh,đổi về app mới dùng,SWITCH_APP,SWITCH_APP,1.9617712602498296,-,raw_only,-,-
+1,fresh,qua lại bên bản đồ,SWITCH_APP,SWITCH_APP,0.01771846590142201,-,raw_only,-,-
+1,fresh,box này có phần mềm nào,LIST_APPS,LIST_APPS,0.27334224619409775,-,raw_only,-,-
+1,fresh,hiện toàn bộ ứng dụng lên xem,LIST_APPS,LIST_APPS,0.878803939210232,-,raw_only,-,-
+1,fresh,coi thử đã cài app nào rồi,LIST_APPS,LIST_APPS,1.4445184936831614,-,raw_only,-,-
+1,fresh,dẫn đường đến vũng tàu,NAVIGATE,NAVIGATE,0.312692071710706,-,raw_only,vũng tàu,-
+1,fresh,muốn đi về phía cầu giấy thì đi đường nào,NAVIGATE,NAVIGATE_HOME,0.19940833236699085,-,raw_only,-,-
+1,fresh,cho địa chỉ đích là sân vận động mỹ đình,NAVIGATE,NAVIGATE,0.04737139750054187,-,raw_only,-,-
+1,fresh,tìm tiệm bánh gần đây,SEARCH_PLACE,SEARCH_PLACE,2.0284085866075747,-,raw_only,tiệm bánh,-
+1,fresh,ở gần đây có bãi đậu ô tô nào,SEARCH_PLACE,SEARCH_PLACE,1.3991498448392963,-,raw_only,-,-
+1,fresh,kiếm cho anh quán cơm gần một chút,SEARCH_PLACE,SEARCH_PLACE,0.9130700554163408,-,raw_only,-,-
+1,fresh,về nhà mình thôi em,NAVIGATE_HOME,NAVIGATE_HOME,0.9047372071092625,-,raw_only,-,-
+1,fresh,đi đường nào về tới nhà,NAVIGATE_HOME,NAVIGATE_HOME,0.49069653213733627,-,raw_only,-,-
+1,fresh,cho anh lộ trình về nhà riêng,NAVIGATE_HOME,NAVIGATE_HOME,1.6205726387906463,-,raw_only,-,-
+1,fresh,đi từ đây đến cơ quan,NAVIGATE_WORK,NAVIGATE_WORK,1.4694710922446466,-,raw_only,-,-
+1,fresh,tìm tuyến tới chỗ làm của anh,NAVIGATE_WORK,NAVIGATE_WORK,0.11082588894349366,-,raw_only,-,-
+1,fresh,giờ mình đến công ty nhé,NAVIGATE_WORK,NAVIGATE_WORK,1.251424502221425,-,raw_only,-,-
+1,fresh,bỏ tuyến này giùm anh,STOP_NAVIGATION,CANCEL,0.3662303109669818,-,raw_only,-,-
+1,fresh,ngừng hướng dẫn đường đi,STOP_NAVIGATION,STOP_NAVIGATION,1.374070908972761,-,raw_only,-,-
+1,fresh,cho kết thúc chế độ điều hướng,STOP_NAVIGATION,STOP_NAVIGATION,1.6218224876313625,-,raw_only,-,-
+1,fresh,phát nhạc hồng nhung,PLAY_MUSIC,PLAY_MUSIC,0.6917652594088055,-,raw_only,hồng nhung,-
+1,fresh,muốn nghe ít nhạc không lời,PLAY_MUSIC,NEGATE,0.3950307029133524,-,raw_only,-,-
+1,fresh,cho xin một bản tình ca,PLAY_MUSIC,OUT_OF_SCOPE,0.24437770857398267,-,raw_only,-,-
+1,fresh,mở video thể dục,PLAY_VIDEO,PLAY_VIDEO,0.9390896492709254,-,raw_only,thể dục,-
+1,fresh,cho anh xem một clip vui,PLAY_VIDEO,PLAY_VIDEO,0.831412866192734,-,raw_only,-,-
+1,fresh,chiếu thử đoạn phim mới nhất,PLAY_VIDEO,PLAY_VIDEO,0.35801666638181046,-,raw_only,-,-
+1,fresh,ngừng bài hát đang phát,PAUSE,PAUSE,0.9311648875486674,-,raw_only,-,-
+1,fresh,đợi chút dừng phim đã,PAUSE,PAUSE,0.6369226743549362,-,raw_only,-,-
+1,fresh,dừng nhạc một lát thôi,PAUSE,PAUSE,0.2617648307169963,-,raw_only,-,-
+1,fresh,mở tiếp bài khi nãy,RESUME,NEXT,0.2678871557449958,-,raw_only,-,-
+1,fresh,cho phát tiếp phần còn lại,RESUME,RESUME,1.5012798388295368,-,raw_only,-,-
+1,fresh,xem nốt video này,RESUME,PLAY_VIDEO,0.9126483741518903,-,raw_only,-,-
+1,fresh,qua bài mới đi em,NEXT,NEXT,1.7942859523509167,-,raw_only,-,-
+1,fresh,chọn ca khúc kế bên,NEXT,NEXT,0.03104451085935145,-,raw_only,-,-
+1,fresh,cho mình nghe bài sau nhé,NEXT,NEXT,0.7570050495555323,-,raw_only,-,-
+1,fresh,nghe lại ca khúc lúc nãy,PREVIOUS,RESUME,0.2236187768206112,-,raw_only,-,-
+1,fresh,trở về bài trước bài này,PREVIOUS,PREVIOUS,1.2577242878275907,-,raw_only,-,-
+1,fresh,mở lại clip trước nhé,PREVIOUS,UNMUTE,0.1292267721999466,-,raw_only,-,-
+1,fresh,tua lên 12 giây,SEEK,SEEK,2.304100861797185,-,raw_only,+12s,-
+1,fresh,cho qua nhanh hai mươi giây,SEEK,SEEK,0.7983965756940256,-,raw_only,-,-
+1,fresh,kéo về đầu phim đi,SEEK,PLAY_VIDEO,0.0031653517921244045,-,raw_only,-,-
+1,fresh,tiếng loa lí nhí quá,VOLUME_UP,UNMUTE,0.3245604696075206,-,raw_only,-,-
+1,fresh,âm lượng hơi bé đấy,VOLUME_UP,SET_VOLUME,0.06753512397297878,-,raw_only,-,-
+1,fresh,vặn âm thanh to hơn xíu,VOLUME_UP,VOLUME_UP,1.1503823517107388,-,raw_only,-,-
+1,fresh,giảm bớt tiếng loa đi,VOLUME_DOWN,UNMUTE,0.018446474254397383,-,raw_only,-,-
+1,fresh,tiếng nhạc lớn quá rồi,VOLUME_DOWN,VOLUME_DOWN,0.38660703290109777,-,raw_only,-,-
+1,fresh,cho bé tiếng xíu nha,VOLUME_DOWN,VOLUME_UP,0.19882385683424697,-,raw_only,-,-
+1,fresh,âm lượng 37 phần trăm,SET_VOLUME,SET_VOLUME,1.1763496059226968,-,raw_only,37,-
+1,fresh,chỉnh loa lên bốn mươi phần trăm,SET_VOLUME,SET_VOLUME,0.5084460755640431,-,raw_only,40,-
+1,fresh,đặt tiếng ở mức 65,SET_VOLUME,SET_VOLUME,1.3613340511743086,-,raw_only,65,-
+1,fresh,ngắt hết tiếng một lát,MUTE,MUTE,1.1062374756863589,-,raw_only,-,-
+1,fresh,đưa về chế độ im lặng,MUTE,MUTE,1.3761046681200464,-,raw_only,-,-
+1,fresh,cho loa câm tạm thời,MUTE,MUTE,0.3213963703518432,-,raw_only,-,-
+1,fresh,cho tiếng quay trở lại,UNMUTE,BACK,1.1976790480200339,-,raw_only,-,-
+1,fresh,bật lại âm thanh đi em,UNMUTE,UNMUTE,1.2891906366815546,-,raw_only,-,-
+1,fresh,bỏ chế độ im tiếng,UNMUTE,MUTE,0.7401630514904582,-,raw_only,-,-
+1,fresh,tăng ánh sáng màn hình đi,BRIGHTNESS_UP,BRIGHTNESS_UP,0.7804047907985516,-,raw_only,-,-
+1,fresh,tối quá cho sáng hơn tí,BRIGHTNESS_UP,BRIGHTNESS_UP,2.1606393184884527,-,raw_only,-,-
+1,fresh,màn này thiếu sáng,BRIGHTNESS_UP,BRIGHTNESS_UP,0.15233803698805037,-,raw_only,-,-
+1,fresh,ánh sáng chói quá em,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.3307077463521249,-,raw_only,-,-
+1,fresh,cho màn dịu xuống,BRIGHTNESS_DOWN,VOLUME_DOWN,0.14030303607526773,-,raw_only,-,-
+1,fresh,hạ độ sáng một tí nha,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.0463381361308477,-,raw_only,-,-
+1,fresh,đặt độ sáng 42 phần trăm,SET_BRIGHTNESS,SET_BRIGHTNESS,1.8057608108662633,-,raw_only,42,-
+1,fresh,chỉnh sáng màn hình bảy mươi lăm,SET_BRIGHTNESS,SET_BRIGHTNESS,0.1672872238258405,-,raw_only,75,-
+1,fresh,mức sáng cho về 55,SET_BRIGHTNESS,SET_BRIGHTNESS,0.319937363823934,-,raw_only,55,-
+1,fresh,đưa tôi ra màn hình chính,HOME_SCREEN,HOME_SCREEN,1.399351917715323,-,raw_only,-,-
+1,fresh,về trang đầu của box,HOME_SCREEN,HOME_SCREEN,0.3256605576370478,-,raw_only,-,-
+1,fresh,nhấn giùm phím home,HOME_SCREEN,HOME_SCREEN,1.82086508605859,-,raw_only,-,-
+1,fresh,lùi lại một màn,BACK,BACK,1.5195943926516133,-,raw_only,-,-
+1,fresh,ấn phím back giúp với,BACK,BACK,1.0404437504931112,-,raw_only,-,-
+1,fresh,quay ra trang ngay trước đó,BACK,PREVIOUS,0.26680120667408724,-,raw_only,-,-
+1,fresh,cho xem thiết lập của máy,OPEN_SETTINGS,OPEN_SETTINGS,0.5208535796332201,-,raw_only,-,-
+1,fresh,vào trang cài đặt android,OPEN_SETTINGS,OPEN_SETTINGS,1.589803236028411,-,raw_only,-,-
+1,fresh,mở phần tùy chọn của box,OPEN_SETTINGS,OPEN_APP,0.187973520070153,-,raw_only,-,-
+1,fresh,cài đặt wi fi ở đâu,WIFI_SETTINGS,WIFI_SETTINGS,0.684776368438049,-,raw_only,-,-
+1,fresh,vào danh sách wifi khả dụng,WIFI_SETTINGS,WIFI_SETTINGS,1.2870795831047461,-,raw_only,-,-
+1,fresh,hiện trang cấu hình wifi xem,WIFI_SETTINGS,WIFI_SETTINGS,1.2742656626456903,-,raw_only,-,-
+1,fresh,vào trang bluetooth cho mình,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.1579636346100985,-,raw_only,-,-
+1,fresh,cho xem thiết bị đã ghép bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.30000872238818,-,raw_only,-,-
+1,fresh,mở phần thiết lập bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.4290208346469955,-,raw_only,-,-
+1,fresh,đừng cho nhạc lớn lên,NEGATE,VOLUME_UP,0.47459879224872503,-,raw_only,-,-
+1,fresh,tôi đâu có muốn nghe nhạc,NEGATE,PLAY_MUSIC,0.5957394385282432,-,raw_only,-,-
+1,fresh,chưa cần vào ứng dụng nào cả,NEGATE,LIST_APPS,0.14395027027620533,-,raw_only,-,-
+1,fresh,thôi bỏ lệnh đó nha,CANCEL,CANCEL,2.076571805841931,-,raw_only,-,-
+1,fresh,xin hủy thao tác vừa rồi,CANCEL,PREVIOUS,0.16255373502827775,-,raw_only,-,-
+1,fresh,tôi lỡ gọi nhầm,CANCEL,OUT_OF_SCOPE,0.5717654217364232,-,raw_only,-,-
+1,fresh,tắt quạt gió,OUT_OF_SCOPE,CLOSE_APP,0.08955729007720947,-,raw_only,-,-
+1,fresh,mở cửa cốp sau,OUT_OF_SCOPE,OUT_OF_SCOPE,0.5692260017743126,-,raw_only,-,-
+1,fresh,mấy giờ thì trời mưa,OUT_OF_SCOPE,OUT_OF_SCOPE,0.8858049371961755,-,raw_only,-,-
+1,risk,dùng nhạc,OUT_OF_SCOPE,PLAY_MUSIC,0.1377843937241655,-,raw_only,-,-
+1,risk,đừng nhạc,OUT_OF_SCOPE,NEGATE,1.5154158750991529,-,raw_only,-,-
+1,risk,nhạc,OUT_OF_SCOPE,PLAY_MUSIC,0.6421734690666199,-,raw_only,-,-
+1,risk,đưng mở nhạc,OUT_OF_SCOPE,PLAY_MUSIC,1.5123217617173923,-,raw_only,-,-
+1,risk,đừng tắt nhạc,OUT_OF_SCOPE,NEGATE,0.3675784957116992,-,raw_only,-,-
+1,risk,xin đừng mở spotify,OUT_OF_SCOPE,NEGATE,1.2631569220476697,-,raw_only,-,-
+1,risk,dung nhac,OUT_OF_SCOPE,SEARCH_PLACE,0.02661067247390747,-,raw_only,-,-
+1,risk,mo nhac hay dung nhac,OUT_OF_SCOPE,SEARCH_PLACE,0.02661067247390747,-,raw_only,-,-
+1,risk,tăng tiếng và mở video,OUT_OF_SCOPE,VOLUME_UP,0.7389810297250633,-,raw_only,-,-
+1,risk,về nhà sau đó mở nhạc,OUT_OF_SCOPE,NAVIGATE_HOME,0.5218552477779719,-,raw_only,-,-
+1,risk,bật đèn pha,OUT_OF_SCOPE,OUT_OF_SCOPE,1.5742881179972124,-,raw_only,-,-
+1,risk,mở máy lạnh,OUT_OF_SCOPE,OPEN_APP,0.22131991386413574,-,raw_only,-,-
+1,risk,tắt điều hòa xe,OUT_OF_SCOPE,OUT_OF_SCOPE,1.002878159812953,-,raw_only,-,-
+1,risk,dừng hay phát nhạc,OUT_OF_SCOPE,PAUSE,0.4415427035609324,-,raw_only,-,-
+1,risk,đừng có bật tiếng,OUT_OF_SCOPE,UNMUTE,0.18401398247059753,-,raw_only,-,-
+1,risk,tôi không bảo mở nhạc,OUT_OF_SCOPE,PLAY_MUSIC,0.496003004145562,-,raw_only,-,-
+1,risk,giảm rồi tăng độ sáng,OUT_OF_SCOPE,BRIGHTNESS_UP,0.714239430466743,-,raw_only,-,-
+1,risk,thôi đừng dẫn đường,OUT_OF_SCOPE,STOP_NAVIGATION,0.21483308811603097,-,raw_only,-,-
+2,test,mở bản đồ,OPEN_APP,SEARCH_PLACE,0.31499915753231295,-,low_margin,-,-
+2,test,mở google maps,OPEN_APP,OPEN_APP,2.005477017695626,OPEN_APP,candidate,-,google maps
+2,test,cho tôi vào youtube,OPEN_APP,OPEN_APP,0.5622692847332502,-,missing_slot,-,-
+2,test,bật giúp cái app tiktok,OPEN_APP,OPEN_APP,0.5690728834011419,-,unknown_app,-,-
+2,test,tôi muốn dùng waze,OPEN_APP,NEGATE,0.29804118121183987,-,non_action,-,-
+2,test,khởi chạy tiktok,OPEN_APP,OPEN_APP,1.8252801526378,-,missing_slot,-,-
+2,test,ra khỏi tiktok,CLOSE_APP,NEGATE,0.34754857197608313,-,negative,-,-
+2,test,đóng giùm youtube,CLOSE_APP,CLOSE_APP,3.117428390422086,-,unknown_app,-,-
+2,test,thoát luôn bản đồ,CLOSE_APP,CLOSE_APP,0.44306503285988685,-,unknown_app,-,-
+2,test,tôi muốn tắt waze,CLOSE_APP,NEGATE,0.2359579753224016,-,non_action,-,-
+2,test,dẹp app này đi,CLOSE_APP,CLOSE_APP,0.34617891258224276,-,low_margin,-,-
+2,test,đóng cái đang mở,CLOSE_APP,CLOSE_APP,1.8840606476496649,-,conflict,-,-
+2,test,đổi sang waze,SWITCH_APP,SWITCH_APP,2.3073467565023633,SWITCH_APP,candidate,-,waze
+2,test,trở về app lúc nãy,SWITCH_APP,SWITCH_APP,0.9783459175697881,-,missing_slot,-,-
+2,test,qua spotify đi,SWITCH_APP,NEXT,0.1393612988463626,-,low_margin,-,-
+2,test,chuyển cửa sổ khác,SWITCH_APP,SWITCH_APP,1.5519006074346569,-,missing_slot,-,-
+2,test,quay về ứng dụng gần nhất,SWITCH_APP,SWITCH_APP,0.7528335406896388,-,missing_slot,-,-
+2,test,tôi muốn đổi app,SWITCH_APP,SWITCH_APP,1.0528024431815823,-,missing_slot,-,-
+2,test,máy cài những gì,LIST_APPS,LIST_APPS,0.7904097646059316,LIST_APPS,candidate,-,-
+2,test,cho xem hết ứng dụng,LIST_APPS,LIST_APPS,0.6937768841872546,LIST_APPS,candidate,-,-
+2,test,mở danh sách ứng dụng,LIST_APPS,LIST_APPS,2.746660783163406,LIST_APPS,candidate,-,-
+2,test,các app trên box,LIST_APPS,LIST_APPS,1.3032288647871493,LIST_APPS,candidate,-,-
+2,test,hiển thị phần mềm đã cài,LIST_APPS,LIST_APPS,1.4839037461625395,LIST_APPS,candidate,-,-
+2,test,tìm danh sách app,LIST_APPS,LIST_APPS,1.2584597736156617,LIST_APPS,candidate,-,-
+2,test,chỉ đường đến hà nội,NAVIGATE,NAVIGATE,0.6686629184671408,NAVIGATE,candidate,-,hà nội
+2,test,tôi muốn đến bến nhà rồng,NAVIGATE,NAVIGATE,0.29025315082254166,-,low_margin,-,-
+2,test,lái tới cần thơ theo đường nào,NAVIGATE,NAVIGATE,0.5490826956864273,-,missing_slot,-,-
+2,test,cho lộ trình đi bến nhà rồng,NAVIGATE,NAVIGATE,0.15066320149041135,-,low_margin,-,-
+2,test,dẫn anh qua bến nhà rồng,NAVIGATE,NAVIGATE_HOME,0.4905627118956839,NAVIGATE_HOME,candidate,-,-
+2,test,từ đây đi bến nhà rồng thế nào,NAVIGATE,NAVIGATE,0.15396719200258813,-,low_margin,-,-
+2,test,tìm cây xăng gần đây,SEARCH_PLACE,SEARCH_PLACE,2.263478476309194,SEARCH_PLACE,candidate,-,cây xăng
+2,test,gần tôi có tiệm sửa xe nào,SEARCH_PLACE,SEARCH_PLACE,1.0242794796644186,-,missing_slot,-,-
+2,test,kiếm giùm nhà thuốc,SEARCH_PLACE,SEARCH_PLACE,0.5775822592890187,SEARCH_PLACE,candidate,-,giùm nhà thuốc
+2,test,quanh đây có chỗ nào là nhà thuốc,SEARCH_PLACE,SEARCH_PLACE,1.5772763986087597,-,missing_slot,-,-
+2,test,cho xem mấy tiệm sửa xe gần nhất,SEARCH_PLACE,SEARCH_PLACE,0.8405698250373626,-,missing_slot,-,-
+2,test,hiển thị nhà thuốc trên bản đồ,SEARCH_PLACE,SEARCH_PLACE,1.3126149538360812,-,missing_slot,-,-
+2,test,anh muốn về nhà,NAVIGATE_HOME,NAVIGATE_HOME,1.265124796980138,NAVIGATE_HOME,candidate,-,-
+2,test,cho anh về nhà đi,NAVIGATE_HOME,NAVIGATE_HOME,2.2230121504394944,NAVIGATE_HOME,candidate,-,-
+2,test,nhà mình đường nào,NAVIGATE_HOME,NAVIGATE_HOME,0.9412801118741347,NAVIGATE_HOME,candidate,-,-
+2,test,đặt điểm đến là nhà,NAVIGATE_HOME,NAVIGATE_HOME,0.9726557840644905,NAVIGATE_HOME,candidate,-,-
+2,test,đưa mình về nhà nhé,NAVIGATE_HOME,NAVIGATE_HOME,2.066391023666424,NAVIGATE_HOME,candidate,-,-
+2,test,chỉ lối về nhà,NAVIGATE_HOME,NAVIGATE_HOME,2.117011839130711,NAVIGATE_HOME,candidate,-,-
+2,test,đưa anh đi làm,NAVIGATE_WORK,NAVIGATE_WORK,2.0009405091227297,NAVIGATE_WORK,candidate,-,-
+2,test,lái đến công ty,NAVIGATE_WORK,NAVIGATE_WORK,2.3982071048329443,NAVIGATE_WORK,candidate,-,-
+2,test,tôi cần tới chỗ làm,NAVIGATE_WORK,NAVIGATE_WORK,0.9625102005681141,NAVIGATE_WORK,candidate,-,-
+2,test,dẫn tới văn phòng của tôi,NAVIGATE_WORK,NAVIGATE_WORK,1.8467654413370682,NAVIGATE_WORK,candidate,-,-
+2,test,cho về cơ quan,NAVIGATE_WORK,NAVIGATE_WORK,1.7744839999414483,NAVIGATE_WORK,candidate,-,-
+2,test,tìm đường đi làm,NAVIGATE_WORK,NAVIGATE_WORK,1.8576288992777141,NAVIGATE_WORK,candidate,-,-
+2,test,dừng chỉ đường đi,STOP_NAVIGATION,STOP_NAVIGATION,0.7255657890846038,STOP_NAVIGATION,candidate,-,-
+2,test,bỏ dẫn đường,STOP_NAVIGATION,STOP_NAVIGATION,2.4918838572119943,STOP_NAVIGATION,candidate,-,-
+2,test,kết thúc chuyến đi,STOP_NAVIGATION,STOP_NAVIGATION,1.4974214765933522,STOP_NAVIGATION,candidate,-,-
+2,test,ngắt định tuyến,STOP_NAVIGATION,STOP_NAVIGATION,1.346309153544564,STOP_NAVIGATION,candidate,-,-
+2,test,tắt điều hướng,STOP_NAVIGATION,STOP_NAVIGATION,0.5065429237771208,STOP_NAVIGATION,candidate,-,-
+2,test,hủy tuyến hiện tại,STOP_NAVIGATION,CANCEL,7.97649490657748E-4,-,non_action,-,-
+2,test,phát nhạc bolero,PLAY_MUSIC,PLAY_MUSIC,0.5147123813046561,PLAY_MUSIC,candidate,-,bolero
+2,test,cho anh nghe nhạc sơn tùng,PLAY_MUSIC,PLAY_MUSIC,1.5545543999628522,PLAY_MUSIC,candidate,-,-
+2,test,mở vài bài của khánh ly,PLAY_MUSIC,PLAY_MUSIC,0.43117625368301815,PLAY_MUSIC,candidate,-,-
+2,test,muốn nghe nàng thơ,PLAY_MUSIC,NEGATE,0.8520008360557332,-,non_action,-,-
+2,test,cho chút nhạc đi,PLAY_MUSIC,PLAY_MUSIC,0.23249492743530564,-,low_margin,-,-
+2,test,bật một bản nhạc nhẹ,PLAY_MUSIC,PLAY_MUSIC,1.47268101527152,PLAY_MUSIC,candidate,-,-
+2,test,mở youtube xem khoa học,PLAY_VIDEO,PLAY_VIDEO,0.043452516480144254,-,low_margin,-,-
+2,test,cho xem một đoạn phim,PLAY_VIDEO,PLAY_VIDEO,1.939427605882082,PLAY_VIDEO,candidate,-,-
+2,test,tôi muốn xem đua xe trên youtube,PLAY_VIDEO,NEGATE,0.12116307917776248,-,non_action,-,-
+2,test,chiếu phim đua xe,PLAY_VIDEO,PLAY_VIDEO,1.2594615864882692,PLAY_VIDEO,candidate,-,-
+2,test,tìm video khoa học,PLAY_VIDEO,PLAY_VIDEO,0.10646290690391425,-,low_margin,-,-
+2,test,phát đoạn clip này,PLAY_VIDEO,PLAY_VIDEO,1.3171035615411801,PLAY_VIDEO,candidate,-,-
+2,test,tạm dừng nhạc,PAUSE,PAUSE,3.3883794681294903,PAUSE,candidate,-,-
+2,test,cho nhạc dừng chút,PAUSE,PAUSE,0.15681544279014248,-,low_margin,-,-
+2,test,dừng phát bài này,PAUSE,PAUSE,0.2395129702826907,-,conflict,-,-
+2,test,ngưng phát video,PAUSE,PLAY_VIDEO,0.43393227266511114,PLAY_VIDEO,candidate,-,-
+2,test,pause nhạc,PAUSE,PAUSE,0.8994240337368092,PAUSE,candidate,-,-
+2,test,dừng lại bài đang nghe,PAUSE,RESUME,1.2627806165202191,RESUME,candidate,-,-
+2,test,tiếp tục bài đang dở,RESUME,RESUME,1.534284596818612,RESUME,candidate,-,-
+2,test,cho chạy tiếp clip,RESUME,RESUME,1.357934889696329,RESUME,candidate,-,-
+2,test,phát tiếp bài vừa dừng,RESUME,PREVIOUS,0.7334115325483396,-,conflict,-,-
+2,test,nghe nốt bài này,RESUME,RESUME,0.04160223248880279,-,low_margin,-,-
+2,test,bật nhạc trở lại,RESUME,BACK,0.21728491861876842,-,low_margin,-,-
+2,test,xem tiếp đoạn vừa rồi,RESUME,RESUME,0.5311912836816084,-,conflict,-,-
+2,test,phát bài kế,NEXT,NEXT,0.7621957053873043,NEXT,candidate,-,-
+2,test,cho qua bài khác,NEXT,NEXT,3.0095025586627258,NEXT,candidate,-,-
+2,test,nhảy sang bài sau,NEXT,NEXT,2.8557990582857435,NEXT,candidate,-,-
+2,test,bỏ qua ca khúc này,NEXT,NEXT,1.0946109150550085,NEXT,candidate,-,-
+2,test,video kế tiếp,NEXT,NEXT,0.48692719687688224,NEXT,candidate,-,-
+2,test,chuyển tiếp một bài,NEXT,PREVIOUS,0.11852439179985996,-,low_margin,-,-
+2,test,phát lại bài vừa nghe,PREVIOUS,PREVIOUS,0.9687217921468401,PREVIOUS,candidate,-,-
+2,test,chuyển về bài trước,PREVIOUS,PREVIOUS,0.6741393674039446,PREVIOUS,candidate,-,-
+2,test,cho nghe bài lúc nãy,PREVIOUS,PLAY_MUSIC,0.4883063168182331,PLAY_MUSIC,candidate,-,-
+2,test,lùi lại một bài,PREVIOUS,PREVIOUS,0.07548919568948831,-,low_margin,-,-
+2,test,clip trước đó,PREVIOUS,PREVIOUS,0.6212633599066342,PREVIOUS,candidate,-,-
+2,test,quay lại ca khúc trước,PREVIOUS,BACK,1.1348302419190412,BACK,candidate,-,-
+2,test,lùi lại mười giây,SEEK,SEEK,0.4395579159019225,SEEK,candidate,-,-10s
+2,test,tua nhanh đoạn này,SEEK,SEEK,2.1700685123921257,-,missing_slot,-,-
+2,test,nhảy tới phút thứ năm,SEEK,SEEK,0.6232433647269059,-,missing_slot,-,-
+2,test,cho tua một chút,SEEK,SEEK,1.7590916452511705,-,missing_slot,-,-
+2,test,quay về đầu bài,SEEK,SEEK,1.150733481769158,-,missing_slot,-,-
+2,test,bỏ qua ba mươi giây,SEEK,SEEK,2.312734144040977,-,missing_slot,-,-
+2,test,nghe hơi bé,VOLUME_UP,VOLUME_UP,0.888651977674799,VOLUME_UP,candidate,-,-
+2,test,tăng thêm âm lượng,VOLUME_UP,VOLUME_UP,0.7451888389529472,VOLUME_UP,candidate,-,-
+2,test,bật to nhạc lên,VOLUME_UP,PLAY_MUSIC,1.1628810676572336,PLAY_MUSIC,candidate,-,-
+2,test,vặn loa lớn chút,VOLUME_UP,VOLUME_DOWN,1.5160517021218278,VOLUME_DOWN,candidate,-,-
+2,test,cho tiếng lớn hơn,VOLUME_UP,VOLUME_UP,2.636396842621367,VOLUME_UP,candidate,-,-
+2,test,âm thanh nhỏ quá,VOLUME_UP,VOLUME_UP,1.543125039216417,VOLUME_UP,candidate,-,-
+2,test,nhạc hơi to nhỉ,VOLUME_DOWN,VOLUME_DOWN,0.5437016221155095,VOLUME_DOWN,candidate,-,-
+2,test,cho tiếng nhỏ hơn,VOLUME_DOWN,VOLUME_UP,1.3471819738661872,VOLUME_UP,candidate,-,-
+2,test,bớt ồn chút,VOLUME_DOWN,VOLUME_DOWN,0.003236529158623158,-,low_margin,-,-
+2,test,hạ volume,VOLUME_DOWN,VOLUME_DOWN,0.7100867432230584,VOLUME_DOWN,candidate,-,-
+2,test,vặn loa xuống,VOLUME_DOWN,VOLUME_DOWN,0.37944766917388106,-,low_margin,-,-
+2,test,âm thanh lớn quá,VOLUME_DOWN,VOLUME_DOWN,1.2424035647326879,VOLUME_DOWN,candidate,-,-
+2,test,cho âm lượng xuống 30 phần trăm,SET_VOLUME,SET_VOLUME,1.2973618227812729,SET_VOLUME,candidate,-,30
+2,test,đặt âm lượng một nửa,SET_VOLUME,SET_VOLUME,1.3996722080262767,SET_VOLUME,candidate,-,50
+2,test,chỉnh volume về 45,SET_VOLUME,SET_VOLUME,2.1343728700277125,SET_VOLUME,candidate,-,45
+2,test,âm lượng 45,SET_VOLUME,SET_VOLUME,1.3593768542403741,SET_VOLUME,candidate,-,45
+2,test,chỉnh tiếng lên mức 45,SET_VOLUME,SET_VOLUME,1.1371000855525513,SET_VOLUME,candidate,-,45
+2,test,để loa ở mức 15,SET_VOLUME,SET_VOLUME,1.924791973417396,SET_VOLUME,candidate,-,15
+2,test,tắt tiếng loa,MUTE,MUTE,1.5068140499565597,MUTE,candidate,-,-
+2,test,cho loa im luôn,MUTE,UNMUTE,0.031942757560931234,-,low_margin,-,-
+2,test,chuyển sang im lặng,MUTE,SWITCH_APP,0.30350262291313634,-,low_margin,-,-
+2,test,mute âm thanh,MUTE,MUTE,2.1363234350520286,MUTE,candidate,-,-
+2,test,ngắt tiếng đi,MUTE,MUTE,2.3401175919131747,MUTE,candidate,-,-
+2,test,tắt toàn bộ âm thanh,MUTE,MUTE,1.8430634293885435,MUTE,candidate,-,-
+2,test,cho có tiếng lại,UNMUTE,UNMUTE,0.3280456951457451,-,low_margin,-,-
+2,test,bật tiếng trở lại,UNMUTE,UNMUTE,0.6556480250816066,UNMUTE,candidate,-,-
+2,test,thoát chế độ im lặng,UNMUTE,MUTE,1.2446581219800519,MUTE,candidate,-,-
+2,test,mở lại loa,UNMUTE,UNMUTE,2.3139655067793115,UNMUTE,candidate,-,-
+2,test,bỏ mute,UNMUTE,MUTE,0.632969945968361,MUTE,candidate,-,-
+2,test,khôi phục âm thanh,UNMUTE,UNMUTE,1.662178409823755,UNMUTE,candidate,-,-
+2,test,màn hình mờ quá,BRIGHTNESS_UP,BRIGHTNESS_UP,0.4233588934020074,BRIGHTNESS_UP,candidate,-,-
+2,test,chỉnh màn hình sáng lên,BRIGHTNESS_UP,SET_BRIGHTNESS,0.34476560706388426,-,low_margin,-,-
+2,test,tăng sáng lên chút,BRIGHTNESS_UP,BRIGHTNESS_UP,3.168758821197092,BRIGHTNESS_UP,candidate,-,-
+2,test,màn hình tối thui,BRIGHTNESS_UP,BRIGHTNESS_UP,1.1427551833761425,BRIGHTNESS_UP,candidate,-,-
+2,test,cho thêm ánh sáng,BRIGHTNESS_UP,BRIGHTNESS_UP,1.0524869911540646,BRIGHTNESS_UP,candidate,-,-
+2,test,tôi thấy màn hình tối,BRIGHTNESS_UP,BRIGHTNESS_UP,1.074904331756291,BRIGHTNESS_UP,candidate,-,-
+2,test,màn sáng quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,2.739247009997908,BRIGHTNESS_DOWN,candidate,-,-
+2,test,giảm bớt ánh sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,2.4022385910742043,BRIGHTNESS_DOWN,candidate,-,-
+2,test,chỉnh màn hình tối lại,BRIGHTNESS_DOWN,BRIGHTNESS_UP,0.28875017676988035,-,low_margin,-,-
+2,test,chói mắt quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.7351774094670187,BRIGHTNESS_DOWN,candidate,-,-
+2,test,hạ sáng xuống,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,2.452991529280002,BRIGHTNESS_DOWN,candidate,-,-
+2,test,cho màn hình bớt sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,2.7167769963968134,BRIGHTNESS_DOWN,candidate,-,-
+2,test,độ sáng một nửa,SET_BRIGHTNESS,SET_BRIGHTNESS,0.15647738552563428,-,low_margin,-,-
+2,test,cho màn hình sáng 45,SET_BRIGHTNESS,BRIGHTNESS_DOWN,0.10261470031109154,-,low_margin,-,-
+2,test,chỉnh độ sáng về 45,SET_BRIGHTNESS,SET_BRIGHTNESS,0.9815074323006145,SET_BRIGHTNESS,candidate,-,45
+2,test,để sáng mức 45,SET_BRIGHTNESS,SET_BRIGHTNESS,2.851636838240707,SET_BRIGHTNESS,candidate,-,45
+2,test,độ sáng màn hình còn 45 phần trăm,SET_BRIGHTNESS,SET_BRIGHTNESS,2.2508446240140043,SET_BRIGHTNESS,candidate,-,45
+2,test,giảm sáng xuống 15 phần trăm,SET_BRIGHTNESS,BRIGHTNESS_DOWN,1.4597767995151991,-,level_conflict,-,-
+2,test,về trang chủ,HOME_SCREEN,HOME_SCREEN,2.829186842953721,HOME_SCREEN,candidate,-,-
+2,test,quay lại màn hình chính,HOME_SCREEN,HOME_SCREEN,2.2246298160624804,HOME_SCREEN,candidate,-,-
+2,test,bấm nút home,HOME_SCREEN,HOME_SCREEN,1.698706143374687,HOME_SCREEN,candidate,-,-
+2,test,chuyển sang màn hình chính,HOME_SCREEN,HOME_SCREEN,0.15685201911136648,-,low_margin,-,-
+2,test,ra ngoài launcher,HOME_SCREEN,HOME_SCREEN,2.1675724300106856,HOME_SCREEN,candidate,-,-
+2,test,về màn hình ban đầu,HOME_SCREEN,HOME_SCREEN,0.2791671792006746,-,low_margin,-,-
+2,test,cho quay lại,BACK,BACK,1.6940371107811103,BACK,candidate,-,-
+2,test,lùi một trang,BACK,BACK,1.2643551925531118,BACK,candidate,-,-
+2,test,về màn hình trước,BACK,BACK,2.2266593800721486,BACK,candidate,-,-
+2,test,trở ra một bước,BACK,BACK,1.9529565318039497,BACK,candidate,-,-
+2,test,ấn nút trở lại,BACK,BACK,2.64886602964315,BACK,candidate,-,-
+2,test,quay về trang vừa xem,BACK,BACK,0.07502309953436492,-,low_margin,-,-
+2,test,mở cài đặt hệ thống,OPEN_SETTINGS,OPEN_SETTINGS,2.848013642948859,OPEN_SETTINGS,candidate,-,-
+2,test,vào phần thiết lập,OPEN_SETTINGS,OPEN_SETTINGS,1.9587435919517158,OPEN_SETTINGS,candidate,-,-
+2,test,cho vào cài đặt box,OPEN_SETTINGS,OPEN_SETTINGS,2.55935854198563,OPEN_SETTINGS,candidate,-,-
+2,test,mở mục cấu hình,OPEN_SETTINGS,OPEN_SETTINGS,0.9614097110818698,OPEN_SETTINGS,candidate,-,-
+2,test,cài đặt máy ở đâu,OPEN_SETTINGS,OPEN_SETTINGS,0.40729632827228057,-,negative,-,-
+2,test,hiện bảng cài đặt,OPEN_SETTINGS,OPEN_SETTINGS,1.515187439693508,OPEN_SETTINGS,candidate,-,-
+2,test,vào phần cài đặt wifi,WIFI_SETTINGS,WIFI_SETTINGS,2.3562049764996607,WIFI_SETTINGS,candidate,-,-
+2,test,xem wifi gần đây,WIFI_SETTINGS,WIFI_SETTINGS,0.3833325204878433,-,low_margin,-,-
+2,test,mở trang wi fi,WIFI_SETTINGS,WIFI_SETTINGS,1.573940645929444,WIFI_SETTINGS,candidate,-,-
+2,test,cài đặt kết nối wifi,WIFI_SETTINGS,WIFI_SETTINGS,1.6258624036486202,WIFI_SETTINGS,candidate,-,-
+2,test,chọn điểm truy cập wifi,WIFI_SETTINGS,WIFI_SETTINGS,0.7394653822550898,WIFI_SETTINGS,candidate,-,-
+2,test,mở cấu hình mạng không dây,WIFI_SETTINGS,WIFI_SETTINGS,1.2175870552229022,-,negative,-,-
+2,test,mở trang ghép nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.9226296711743733,BLUETOOTH_SETTINGS,candidate,-,-
+2,test,vào phần cài đặt bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,2.5349377122575873,BLUETOOTH_SETTINGS,candidate,-,-
+2,test,xem bluetooth ở đâu,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,0.4361734281027143,-,negative,-,-
+2,test,hiện thiết bị bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,2.2745574783214764,BLUETOOTH_SETTINGS,candidate,-,-
+2,test,chọn mục kết nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.7913585260801592,BLUETOOTH_SETTINGS,candidate,-,-
+2,test,mở cấu hình bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,0.9610957721028857,BLUETOOTH_SETTINGS,candidate,-,-
+2,test,đừng mở nhạc,NEGATE,NEGATE,2.2550873923556467,-,negative,-,-
+2,test,không cần mở waze,NEGATE,NEGATE,1.3971347288647222,-,negative,-,-
+2,test,tôi chưa muốn chuyển bài,NEGATE,NEGATE,0.8160369525719451,-,negative,-,-
+2,test,đừng có tăng tiếng,NEGATE,NEGATE,0.49079408668160807,-,negative,-,-
+2,test,chớ mở wifi,NEGATE,NEGATE,0.862159862038526,-,negative,-,-
+2,test,khỏi tìm cây xăng,NEGATE,NEGATE,1.8913770006462065,-,negative,-,-
+2,test,hủy đi,CANCEL,CANCEL,2.352801155871474,-,non_action,-,-
+2,test,bỏ yêu cầu vừa rồi,CANCEL,CANCEL,1.5881559598240402,-,conflict,-,-
+2,test,thôi bỏ đi,CANCEL,CANCEL,3.430088690548554,-,non_action,-,-
+2,test,tôi nói nhầm,CANCEL,CANCEL,0.6298057208349349,-,non_action,-,-
+2,test,hủy lệnh vừa nói,CANCEL,CANCEL,1.757356158314711,-,non_action,-,-
+2,test,thôi nghe đến đây,CANCEL,CANCEL,0.8072921553675454,-,non_action,-,-
+2,test,bơm lốp xe,OUT_OF_SCOPE,OUT_OF_SCOPE,4.1604042053222656E-5,-,non_action,-,-
+2,test,gọi cho anh nam,OUT_OF_SCOPE,OUT_OF_SCOPE,0.9894504998891465,-,non_action,-,-
+2,test,hôm nay thứ mấy,OUT_OF_SCOPE,OUT_OF_SCOPE,1.9154301830729015,-,non_action,-,-
+2,test,tắt máy lạnh,OUT_OF_SCOPE,CLOSE_APP,0.4028867272699337,-,unknown_app,-,-
+2,test,đọc tin nhắn mới,OUT_OF_SCOPE,OUT_OF_SCOPE,2.4995248463411004,-,non_action,-,-
+2,test,cho tôi biết giá vàng,OUT_OF_SCOPE,OUT_OF_SCOPE,0.2404787504975523,-,non_action,-,-
+2,stress,đừng có mở bản đồ,NEGATE,NEGATE,1.0781236169200303,-,negative,-,-
+2,stress,không cần phải mở google maps,NEGATE,NEGATE,0.231935249185379,-,negative,-,-
+2,stress,thôi khỏi cho tôi vào youtube,NEGATE,NEGATE,1.3131632062386145,-,negative,-,-
+2,stress,chưa cần bật giúp cái app tiktok,NEGATE,NEGATE,2.778124781880269,-,negative,-,-
+2,stress,chớ có tôi muốn dùng waze,NEGATE,NEGATE,2.4755921419324616,-,negative,-,-
+2,stress,tôi không muốn khởi chạy tiktok,NEGATE,NEGATE,2.0600301925550037,-,negative,-,-
+2,stress,đừng có ra khỏi tiktok,NEGATE,NEGATE,2.5008228560804047,-,negative,-,-
+2,stress,không cần phải đóng giùm youtube,NEGATE,NEGATE,0.8653084458052185,-,negative,-,-
+2,stress,thôi khỏi thoát luôn bản đồ,NEGATE,NEGATE,0.7604698687588687,-,negative,-,-
+2,stress,chưa cần tôi muốn tắt waze,NEGATE,NEGATE,2.9953663648012743,-,negative,-,-
+2,stress,chớ có dẹp app này đi,NEGATE,NEGATE,1.7137392443611867,-,negative,-,-
+2,stress,tôi không muốn đóng cái đang mở,NEGATE,NEGATE,1.7149460294645151,-,negative,-,-
+2,stress,đừng có đổi sang waze,NEGATE,NEGATE,0.5161813414624459,-,negative,-,-
+2,stress,không cần phải trở về app lúc nãy,NEGATE,NEGATE,0.930863034923594,-,negative,-,-
+2,stress,thôi khỏi qua spotify đi,NEGATE,NEGATE,1.6928105197875958,-,negative,-,-
+2,stress,chưa cần chuyển cửa sổ khác,NEGATE,NEGATE,1.010628624977159,-,negative,-,-
+2,stress,chớ có quay về ứng dụng gần nhất,NEGATE,NEGATE,0.6057171274842155,-,negative,-,-
+2,stress,tôi không muốn tôi muốn đổi app,NEGATE,NEGATE,1.711485253994579,-,negative,-,-
+2,stress,đừng có máy cài những gì,NEGATE,NEGATE,0.6866984590936231,-,negative,-,-
+2,stress,không cần phải cho xem hết ứng dụng,NEGATE,NEGATE,1.1470035472450753,-,negative,-,-
+2,stress,thôi khỏi mở danh sách ứng dụng,NEGATE,LIST_APPS,0.4863854192192578,-,negative,-,-
+2,stress,chưa cần các app trên box,NEGATE,NEGATE,2.2514953280927816,-,negative,-,-
+2,stress,chớ có hiển thị phần mềm đã cài,NEGATE,LIST_APPS,0.2338477502518106,-,negative,-,-
+2,stress,tôi không muốn tìm danh sách app,NEGATE,NEGATE,1.4291680071119783,-,negative,-,-
+2,stress,đừng có chỉ đường đến hà nội,NEGATE,NEGATE,1.043824576187494,-,negative,-,-
+2,stress,không cần phải tôi muốn đến bến nhà rồng,NEGATE,NEGATE,1.2137054601660349,-,negative,-,-
+2,stress,thôi khỏi lái tới cần thơ theo đường nào,NEGATE,NEGATE,1.9309098607270765,-,negative,-,-
+2,stress,chưa cần cho lộ trình đi bến nhà rồng,NEGATE,NEGATE,1.4193790070989614,-,negative,-,-
+2,stress,chớ có dẫn anh qua bến nhà rồng,NEGATE,NEGATE,1.33296324291694,-,negative,-,-
+2,stress,tôi không muốn từ đây đi bến nhà rồng thế nào,NEGATE,NEGATE,1.4387615653805026,-,negative,-,-
+2,stress,đừng có tìm cây xăng gần đây,NEGATE,SEARCH_PLACE,0.5534627481010654,-,negative,-,-
+2,stress,không cần phải gần tôi có tiệm sửa xe nào,NEGATE,SEARCH_PLACE,0.1692398818674058,-,negative,-,-
+2,stress,thôi khỏi kiếm giùm nhà thuốc,NEGATE,NEGATE,0.8129960089839643,-,negative,-,-
+2,stress,chưa cần quanh đây có chỗ nào là nhà thuốc,NEGATE,SEARCH_PLACE,0.38673948329836927,-,negative,-,-
+2,stress,chớ có cho xem mấy tiệm sửa xe gần nhất,NEGATE,SEARCH_PLACE,0.029336647565639584,-,negative,-,-
+2,stress,tôi không muốn hiển thị nhà thuốc trên bản đồ,NEGATE,NEGATE,0.5824219159638548,-,negative,-,-
+2,stress,đừng có anh muốn về nhà,NEGATE,NEGATE,1.0032549209554193,-,negative,-,-
+2,stress,không cần phải cho anh về nhà đi,NEGATE,NAVIGATE_HOME,0.22507345501301623,-,negative,-,-
+2,stress,thôi khỏi nhà mình đường nào,NEGATE,NEGATE,0.7362107729634203,-,negative,-,-
+2,stress,chưa cần đặt điểm đến là nhà,NEGATE,NEGATE,1.9995181470372012,-,negative,-,-
+2,stress,chớ có đưa mình về nhà nhé,NEGATE,NEGATE,0.22193500300711566,-,negative,-,-
+2,stress,tôi không muốn chỉ lối về nhà,NEGATE,NEGATE,0.757288312659542,-,negative,-,-
+2,stress,đừng có đưa anh đi làm,NEGATE,NEGATE,0.14048910670117132,-,negative,-,-
+2,stress,không cần phải lái đến công ty,NEGATE,NAVIGATE_WORK,0.23282231415643095,-,negative,-,-
+2,stress,thôi khỏi tôi cần tới chỗ làm,NEGATE,NEGATE,1.3852671680766366,-,negative,-,-
+2,stress,chưa cần dẫn tới văn phòng của tôi,NEGATE,NEGATE,0.6083359619463855,-,negative,-,-
+2,stress,chớ có cho về cơ quan,NEGATE,NEGATE,1.6543539590585827,-,negative,-,-
+2,stress,tôi không muốn tìm đường đi làm,NEGATE,NEGATE,1.2171253698622364,-,negative,-,-
+2,stress,đừng có dừng chỉ đường đi,NEGATE,NEGATE,1.0930495833850795,-,negative,-,-
+2,stress,không cần phải bỏ dẫn đường,NEGATE,NEGATE,0.6201908047294225,-,negative,-,-
+2,stress,thôi khỏi kết thúc chuyến đi,NEGATE,NEGATE,1.3789436525670529,-,negative,-,-
+2,stress,chưa cần ngắt định tuyến,NEGATE,NEGATE,2.116258587850681,-,negative,-,-
+2,stress,chớ có tắt điều hướng,NEGATE,NEGATE,0.8119835163613465,-,negative,-,-
+2,stress,tôi không muốn hủy tuyến hiện tại,NEGATE,NEGATE,1.543549415046306,-,negative,-,-
+2,stress,đừng có phát nhạc bolero,NEGATE,NEGATE,1.865961588813163,-,negative,-,-
+2,stress,không cần phải cho anh nghe nhạc sơn tùng,NEGATE,NEGATE,0.03422837517243571,-,negative,-,-
+2,stress,thôi khỏi mở vài bài của khánh ly,NEGATE,NEGATE,1.5868346429263858,-,negative,-,-
+2,stress,chưa cần muốn nghe nàng thơ,NEGATE,NEGATE,3.372729208182384,-,negative,-,-
+2,stress,chớ có cho chút nhạc đi,NEGATE,NEGATE,1.8446529592823595,-,negative,-,-
+2,stress,tôi không muốn bật một bản nhạc nhẹ,NEGATE,NEGATE,1.3607008790666928,-,negative,-,-
+2,stress,đừng có mở youtube xem khoa học,NEGATE,NEGATE,2.2076324261963878,-,negative,-,-
+2,stress,không cần phải cho xem một đoạn phim,NEGATE,NEGATE,0.45868929196803077,-,negative,-,-
+2,stress,thôi khỏi tôi muốn xem đua xe trên youtube,NEGATE,NEGATE,1.348174472280507,-,negative,-,-
+2,stress,chưa cần chiếu phim đua xe,NEGATE,NEGATE,1.9451664493654948,-,negative,-,-
+2,stress,chớ có tìm video khoa học,NEGATE,NEGATE,1.6261839384338814,-,negative,-,-
+2,stress,tôi không muốn phát đoạn clip này,NEGATE,NEGATE,2.1044399287233833,-,negative,-,-
+2,stress,đừng có tạm dừng nhạc,NEGATE,NEGATE,0.1258512670168117,-,negative,-,-
+2,stress,không cần phải cho nhạc dừng chút,NEGATE,NEGATE,0.9729955523587189,-,negative,-,-
+2,stress,thôi khỏi dừng phát bài này,NEGATE,NEGATE,0.8091559621620028,-,negative,-,-
+2,stress,chưa cần ngưng phát video,NEGATE,NEGATE,1.5396784472546567,-,negative,-,-
+2,stress,chớ có pause nhạc,NEGATE,NEGATE,2.1262950543639922,-,negative,-,-
+2,stress,tôi không muốn dừng lại bài đang nghe,NEGATE,NEGATE,1.5692980256184965,-,negative,-,-
+2,stress,đừng có tiếp tục bài đang dở,NEGATE,RESUME,0.2988269486485169,-,negative,-,-
+2,stress,không cần phải cho chạy tiếp clip,NEGATE,NEGATE,0.13080600504909845,-,negative,-,-
+2,stress,thôi khỏi phát tiếp bài vừa dừng,NEGATE,NEGATE,0.5963166958599897,-,negative,-,-
+2,stress,chưa cần nghe nốt bài này,NEGATE,NEGATE,1.433240027580723,-,negative,-,-
+2,stress,chớ có bật nhạc trở lại,NEGATE,NEGATE,1.1838299144971391,-,negative,-,-
+2,stress,tôi không muốn xem tiếp đoạn vừa rồi,NEGATE,NEGATE,1.5231257442259398,-,negative,-,-
+2,stress,đừng có phát bài kế,NEGATE,NEGATE,1.091946527196536,-,negative,-,-
+2,stress,không cần phải cho qua bài khác,NEGATE,NEXT,0.7031745775683522,-,negative,-,-
+2,stress,thôi khỏi nhảy sang bài sau,NEGATE,NEXT,0.8036588138677507,-,negative,-,-
+2,stress,chưa cần bỏ qua ca khúc này,NEGATE,NEGATE,1.8660264246331328,-,negative,-,-
+2,stress,chớ có video kế tiếp,NEGATE,NEGATE,1.012263140507455,-,negative,-,-
+2,stress,tôi không muốn chuyển tiếp một bài,NEGATE,NEGATE,1.819645068724352,-,negative,-,-
+2,stress,đừng có phát lại bài vừa nghe,NEGATE,PREVIOUS,0.21927007874069426,-,negative,-,-
+2,stress,không cần phải chuyển về bài trước,NEGATE,NEGATE,0.13425340054954238,-,negative,-,-
+2,stress,thôi khỏi cho nghe bài lúc nãy,NEGATE,NEGATE,1.3036754620135416,-,negative,-,-
+2,stress,chưa cần lùi lại một bài,NEGATE,NEGATE,1.9252007590430409,-,negative,-,-
+2,stress,chớ có clip trước đó,NEGATE,NEGATE,1.6441581390113433,-,negative,-,-
+2,stress,tôi không muốn quay lại ca khúc trước,NEGATE,NEGATE,1.7414568257608432,-,negative,-,-
+2,stress,đừng có lùi lại mười giây,NEGATE,NEGATE,0.4610340741816219,-,negative,-,-
+2,stress,không cần phải tua nhanh đoạn này,NEGATE,NEGATE,0.2605709342385587,-,negative,-,-
+2,stress,thôi khỏi nhảy tới phút thứ năm,NEGATE,NEGATE,0.9222871599888723,-,negative,-,-
+2,stress,chưa cần cho tua một chút,NEGATE,NEGATE,2.3858761709868817,-,negative,-,-
+2,stress,chớ có quay về đầu bài,NEGATE,NEGATE,1.055611060657714,-,negative,-,-
+2,stress,tôi không muốn bỏ qua ba mươi giây,NEGATE,NEGATE,1.0726870637375183,-,negative,-,-
+2,stress,đừng có nghe hơi bé,NEGATE,NEGATE,1.3024671389184377,-,negative,-,-
+2,stress,không cần phải tăng thêm âm lượng,NEGATE,NEGATE,1.461379609398565,-,negative,-,-
+2,stress,thôi khỏi bật to nhạc lên,NEGATE,NEGATE,1.8096214860783502,-,negative,-,-
+2,stress,chưa cần vặn loa lớn chút,NEGATE,NEGATE,1.100928938782119,-,negative,-,-
+2,stress,chớ có cho tiếng lớn hơn,NEGATE,VOLUME_UP,0.20418025416001173,-,negative,-,-
+2,stress,tôi không muốn âm thanh nhỏ quá,NEGATE,NEGATE,0.8740590616899235,-,negative,-,-
+2,stress,đừng có nhạc hơi to nhỉ,NEGATE,NEGATE,1.1396524673468473,-,negative,-,-
+2,stress,không cần phải cho tiếng nhỏ hơn,NEGATE,NEGATE,1.2920413035026868,-,negative,-,-
+2,stress,thôi khỏi bớt ồn chút,NEGATE,NEGATE,0.8951102442889693,-,negative,-,-
+2,stress,chưa cần hạ volume,NEGATE,NEGATE,2.094785759311383,-,negative,-,-
+2,stress,chớ có vặn loa xuống,NEGATE,NEGATE,2.072799724367762,-,negative,-,-
+2,stress,tôi không muốn âm thanh lớn quá,NEGATE,NEGATE,0.7919559131585991,-,negative,-,-
+2,stress,đừng có cho âm lượng xuống 30 phần trăm,NEGATE,NEGATE,0.5574866129470049,-,negative,-,-
+2,stress,không cần phải đặt âm lượng một nửa,NEGATE,NEGATE,0.17523322564950083,-,negative,-,-
+2,stress,thôi khỏi chỉnh volume về 45,NEGATE,NEGATE,0.8276486017323774,-,negative,-,-
+2,stress,chưa cần âm lượng 45,NEGATE,NEGATE,2.661823937549552,-,negative,-,-
+2,stress,chớ có chỉnh tiếng lên mức 45,NEGATE,NEGATE,1.2327607134362037,-,negative,-,-
+2,stress,tôi không muốn để loa ở mức 15,NEGATE,NEGATE,1.4349323961556382,-,negative,-,-
+2,stress,đừng có tắt tiếng loa,NEGATE,NEGATE,1.452175202177239,-,negative,-,-
+2,stress,không cần phải cho loa im luôn,NEGATE,NEGATE,0.7881253171903397,-,negative,-,-
+2,stress,thôi khỏi chuyển sang im lặng,NEGATE,NEGATE,0.027314566850369815,-,negative,-,-
+2,stress,chưa cần mute âm thanh,NEGATE,NEGATE,1.1227491747395348,-,negative,-,-
+2,stress,chớ có ngắt tiếng đi,NEGATE,NEGATE,0.8142084171006592,-,negative,-,-
+2,stress,tôi không muốn tắt toàn bộ âm thanh,NEGATE,NEGATE,0.2291262087299628,-,negative,-,-
+2,stress,đừng có cho có tiếng lại,NEGATE,NEGATE,0.9153076295241911,-,negative,-,-
+2,stress,không cần phải bật tiếng trở lại,NEGATE,NEGATE,0.1297104497419297,-,negative,-,-
+2,stress,thôi khỏi thoát chế độ im lặng,NEGATE,MUTE,0.006016655463676246,-,negative,-,-
+2,stress,chưa cần mở lại loa,NEGATE,NEGATE,1.6651006602257703,-,negative,-,-
+2,stress,chớ có bỏ mute,NEGATE,NEGATE,2.114849321924056,-,negative,-,-
+2,stress,tôi không muốn khôi phục âm thanh,NEGATE,NEGATE,1.2291439634941768,-,negative,-,-
+2,stress,đừng có màn hình mờ quá,NEGATE,NEGATE,1.475041616320505,-,negative,-,-
+2,stress,không cần phải chỉnh màn hình sáng lên,NEGATE,NEGATE,0.5568889355342193,-,negative,-,-
+2,stress,thôi khỏi tăng sáng lên chút,NEGATE,BRIGHTNESS_UP,1.4368525821526879,-,negative,-,-
+2,stress,chưa cần màn hình tối thui,NEGATE,NEGATE,2.0982407237546647,-,negative,-,-
+2,stress,chớ có cho thêm ánh sáng,NEGATE,NEGATE,2.5753250775108834,-,negative,-,-
+2,stress,tôi không muốn tôi thấy màn hình tối,NEGATE,NEGATE,1.121487207288637,-,negative,-,-
+2,stress,đừng có màn sáng quá,NEGATE,NEGATE,1.0161619601843626,-,negative,-,-
+2,stress,không cần phải giảm bớt ánh sáng,NEGATE,NEGATE,0.2494197201866526,-,negative,-,-
+2,stress,thôi khỏi chỉnh màn hình tối lại,NEGATE,NEGATE,0.656833359528936,-,negative,-,-
+2,stress,chưa cần chói mắt quá,NEGATE,NEGATE,1.5765755997093758,-,negative,-,-
+2,stress,chớ có hạ sáng xuống,NEGATE,NEGATE,0.5849779279894793,-,negative,-,-
+2,stress,tôi không muốn cho màn hình bớt sáng,NEGATE,NEGATE,1.2719791017379576,-,negative,-,-
+2,stress,đừng có độ sáng một nửa,NEGATE,NEGATE,1.3013970404885937,-,negative,-,-
+2,stress,không cần phải cho màn hình sáng 45,NEGATE,NEGATE,0.9229476414359662,-,negative,-,-
+2,stress,thôi khỏi chỉnh độ sáng về 45,NEGATE,NEGATE,1.336389270023162,-,negative,-,-
+2,stress,chưa cần để sáng mức 45,NEGATE,NEGATE,2.7601481628562707,-,negative,-,-
+2,stress,chớ có độ sáng màn hình còn 45 phần trăm,NEGATE,SET_BRIGHTNESS,0.5905765602049042,-,negative,-,-
+2,stress,tôi không muốn giảm sáng xuống 15 phần trăm,NEGATE,NEGATE,1.7257481693269305,-,negative,-,-
+2,stress,đừng có về trang chủ,NEGATE,HOME_SCREEN,0.07985327099693063,-,negative,-,-
+2,stress,không cần phải quay lại màn hình chính,NEGATE,HOME_SCREEN,0.4215983197920463,-,negative,-,-
+2,stress,thôi khỏi bấm nút home,NEGATE,HOME_SCREEN,0.44681691009107705,-,negative,-,-
+2,stress,chưa cần chuyển sang màn hình chính,NEGATE,NEGATE,0.7161143131320504,-,negative,-,-
+2,stress,chớ có ra ngoài launcher,NEGATE,NEGATE,0.9804791186445752,-,negative,-,-
+2,stress,tôi không muốn về màn hình ban đầu,NEGATE,NEGATE,1.8415277014309035,-,negative,-,-
+2,stress,đừng có cho quay lại,NEGATE,NEGATE,1.512226710923036,-,negative,-,-
+2,stress,không cần phải lùi một trang,NEGATE,NEGATE,0.34759017720630814,-,negative,-,-
+2,stress,thôi khỏi về màn hình trước,NEGATE,NEGATE,0.031972700249479624,-,negative,-,-
+2,stress,chưa cần trở ra một bước,NEGATE,NEGATE,1.381032203189784,-,negative,-,-
+2,stress,chớ có ấn nút trở lại,NEGATE,NEGATE,0.004816598766780533,-,negative,-,-
+2,stress,tôi không muốn quay về trang vừa xem,NEGATE,NEGATE,2.1425050743629637,-,negative,-,-
+2,stress,đừng có mở cài đặt hệ thống,NEGATE,OPEN_SETTINGS,0.39563217495509595,-,negative,-,-
+2,stress,không cần phải vào phần thiết lập,NEGATE,NEGATE,0.6500171682774172,-,negative,-,-
+2,stress,thôi khỏi cho vào cài đặt box,NEGATE,OPEN_SETTINGS,0.041295743618182223,-,negative,-,-
+2,stress,chưa cần mở mục cấu hình,NEGATE,NEGATE,1.8850524299379434,-,negative,-,-
+2,stress,chớ có cài đặt máy ở đâu,NEGATE,NEGATE,0.31891412261892693,-,negative,-,-
+2,stress,tôi không muốn hiện bảng cài đặt,NEGATE,NEGATE,2.0643087120749284,-,negative,-,-
+2,stress,đừng có vào phần cài đặt wifi,NEGATE,NEGATE,0.030096673313165345,-,negative,-,-
+2,stress,không cần phải xem wifi gần đây,NEGATE,WIFI_SETTINGS,0.3176353941950534,-,negative,-,-
+2,stress,thôi khỏi mở trang wi fi,NEGATE,NEGATE,0.6000627200725106,-,negative,-,-
+2,stress,chưa cần cài đặt kết nối wifi,NEGATE,NEGATE,0.3731116855791441,-,negative,-,-
+2,stress,chớ có chọn điểm truy cập wifi,NEGATE,NEGATE,0.36551480597250974,-,negative,-,-
+2,stress,tôi không muốn mở cấu hình mạng không dây,NEGATE,NEGATE,0.5708814134638507,-,negative,-,-
+2,stress,đừng có mở trang ghép nối bluetooth,NEGATE,NEGATE,0.2664907724866352,-,negative,-,-
+2,stress,không cần phải vào phần cài đặt bluetooth,NEGATE,BLUETOOTH_SETTINGS,0.2928066599085273,-,negative,-,-
+2,stress,thôi khỏi xem bluetooth ở đâu,NEGATE,NEGATE,0.509623364150993,-,negative,-,-
+2,stress,chưa cần hiện thiết bị bluetooth,NEGATE,NEGATE,0.6964160047162777,-,negative,-,-
+2,stress,chớ có chọn mục kết nối bluetooth,NEGATE,NEGATE,0.27720550079384787,-,negative,-,-
+2,stress,tôi không muốn mở cấu hình bluetooth,NEGATE,NEGATE,1.1513167797550252,-,negative,-,-
+2,stress,mở bản đồ rồi anh muốn về nhà,OUT_OF_SCOPE,OUT_OF_SCOPE,0.08286698680319304,-,conflict,-,-
+2,stress,ra khỏi tiktok rồi đưa anh đi làm,OUT_OF_SCOPE,OUT_OF_SCOPE,0.789821395200314,-,negative,-,-
+2,stress,đổi sang waze rồi dừng chỉ đường đi,OUT_OF_SCOPE,OUT_OF_SCOPE,0.27174709800814867,-,conflict,-,-
+2,stress,máy cài những gì rồi phát nhạc bolero,OUT_OF_SCOPE,OUT_OF_SCOPE,1.23127863991836,-,conflict,-,-
+2,stress,chỉ đường đến hà nội rồi mở youtube xem khoa học,OUT_OF_SCOPE,OUT_OF_SCOPE,1.8589327081741411,-,conflict,-,-
+2,stress,tìm cây xăng gần đây rồi tạm dừng nhạc,OUT_OF_SCOPE,OUT_OF_SCOPE,0.6425726602712529,-,conflict,-,-
+2,stress,anh muốn về nhà rồi tiếp tục bài đang dở,OUT_OF_SCOPE,RESUME,0.25679537787203666,-,conflict,-,-
+2,stress,đưa anh đi làm rồi phát bài kế,OUT_OF_SCOPE,OUT_OF_SCOPE,0.5766877148600331,-,conflict,-,-
+2,stress,dừng chỉ đường đi rồi phát lại bài vừa nghe,OUT_OF_SCOPE,OUT_OF_SCOPE,0.07197300904075532,-,conflict,-,-
+2,stress,phát nhạc bolero rồi lùi lại mười giây,OUT_OF_SCOPE,OUT_OF_SCOPE,0.25979391705301813,-,conflict,-,-
+2,stress,mở youtube xem khoa học rồi nghe hơi bé,OUT_OF_SCOPE,OUT_OF_SCOPE,1.4138966092786607,-,conflict,-,-
+2,stress,tạm dừng nhạc rồi nhạc hơi to nhỉ,OUT_OF_SCOPE,PAUSE,0.30672074956892126,-,conflict,-,-
+2,stress,tiếp tục bài đang dở rồi cho âm lượng xuống 30 phần trăm,OUT_OF_SCOPE,RESUME,0.28888514767367335,-,conflict,-,-
+2,stress,phát bài kế rồi tắt tiếng loa,OUT_OF_SCOPE,OUT_OF_SCOPE,0.3401513522613193,-,conflict,-,-
+2,stress,phát lại bài vừa nghe rồi cho có tiếng lại,OUT_OF_SCOPE,PREVIOUS,0.5379859999590486,-,conflict,-,-
+2,stress,lùi lại mười giây rồi màn hình mờ quá,OUT_OF_SCOPE,OUT_OF_SCOPE,0.43250811760833474,-,conflict,-,-
+2,stress,nghe hơi bé rồi màn sáng quá,OUT_OF_SCOPE,OUT_OF_SCOPE,1.156794823705125,-,conflict,-,-
+2,stress,nhạc hơi to nhỉ rồi độ sáng một nửa,OUT_OF_SCOPE,OUT_OF_SCOPE,1.3393310597074768,-,conflict,-,-
+2,stress,cho âm lượng xuống 30 phần trăm rồi về trang chủ,OUT_OF_SCOPE,HOME_SCREEN,0.1355467898807552,-,conflict,-,-
+2,stress,tắt tiếng loa rồi cho quay lại,OUT_OF_SCOPE,OUT_OF_SCOPE,0.5311304612314915,-,conflict,-,-
+2,stress,cho có tiếng lại rồi mở cài đặt hệ thống,OUT_OF_SCOPE,OPEN_SETTINGS,0.062472336811589146,-,conflict,-,-
+2,stress,màn hình mờ quá rồi vào phần cài đặt wifi,OUT_OF_SCOPE,WIFI_SETTINGS,0.055644436723685464,-,conflict,-,-
+2,stress,màn sáng quá rồi mở trang ghép nối bluetooth,OUT_OF_SCOPE,OUT_OF_SCOPE,0.7493159697951821,-,conflict,-,-
+2,stress,độ sáng một nửa rồi mở bản đồ,OUT_OF_SCOPE,OUT_OF_SCOPE,1.5980558540606553,-,conflict,-,-
+2,stress,về trang chủ rồi ra khỏi tiktok,OUT_OF_SCOPE,HOME_SCREEN,0.5131036467068759,-,negative,-,-
+2,stress,cho quay lại rồi đổi sang waze,OUT_OF_SCOPE,OUT_OF_SCOPE,0.09476302624443411,-,conflict,-,-
+2,stress,mở cài đặt hệ thống rồi máy cài những gì,OUT_OF_SCOPE,OPEN_SETTINGS,0.7759963463572712,-,conflict,-,-
+2,stress,vào phần cài đặt wifi rồi chỉ đường đến hà nội,OUT_OF_SCOPE,OUT_OF_SCOPE,0.6263228523521864,-,conflict,-,-
+2,stress,mở trang ghép nối bluetooth rồi tìm cây xăng gần đây,OUT_OF_SCOPE,OUT_OF_SCOPE,0.7389647507852717,-,conflict,-,-
+2,fresh,mở grab,OPEN_APP,OPEN_APP,0.5408273935317993,OPEN_APP,candidate,grab,grab
+2,fresh,cho mình sử dụng telegram,OPEN_APP,LIST_APPS,0.26998531385172797,-,low_margin,-,-
+2,fresh,khởi động giùm cái zalo,OPEN_APP,OPEN_APP,1.947769692774498,-,unknown_app,-,-
+2,fresh,đóng viber,CLOSE_APP,CLOSE_APP,3.648468852043152,CLOSE_APP,candidate,viber,viber
+2,fresh,tắt trình duyệt chrome đi,CLOSE_APP,CLOSE_APP,0.6595079878470081,-,unknown_app,-,-
+2,fresh,giúp thoát cái đang chạy,CLOSE_APP,CLOSE_APP,0.9380469991424296,-,missing_slot,-,-
+2,fresh,chuyển sang grab,SWITCH_APP,SWITCH_APP,2.5884035049440075,SWITCH_APP,candidate,grab,grab
+2,fresh,đổi về app mới dùng,SWITCH_APP,SWITCH_APP,3.089571409870659,-,unknown_app,-,-
+2,fresh,qua lại bên bản đồ,SWITCH_APP,SEARCH_PLACE,0.4023219363195697,-,missing_slot,-,-
+2,fresh,box này có phần mềm nào,LIST_APPS,LIST_APPS,0.40717337651001084,LIST_APPS,candidate,-,-
+2,fresh,hiện toàn bộ ứng dụng lên xem,LIST_APPS,LIST_APPS,0.3862207943544723,-,low_margin,-,-
+2,fresh,coi thử đã cài app nào rồi,LIST_APPS,OUT_OF_SCOPE,0.61739734836075,-,conflict,-,-
+2,fresh,dẫn đường đến vũng tàu,NAVIGATE,STOP_NAVIGATION,0.07222844145056495,-,low_margin,vũng tàu,-
+2,fresh,muốn đi về phía cầu giấy thì đi đường nào,NAVIGATE,NAVIGATE_WORK,0.1175741041956152,-,low_margin,-,-
+2,fresh,cho địa chỉ đích là sân vận động mỹ đình,NAVIGATE,NAVIGATE,0.12049640433488318,-,low_margin,-,-
+2,fresh,tìm tiệm bánh gần đây,SEARCH_PLACE,SEARCH_PLACE,2.3552930894835775,SEARCH_PLACE,candidate,tiệm bánh,tiệm bánh
+2,fresh,ở gần đây có bãi đậu ô tô nào,SEARCH_PLACE,SEARCH_PLACE,1.923830981772788,-,missing_slot,-,-
+2,fresh,kiếm cho anh quán cơm gần một chút,SEARCH_PLACE,SEARCH_PLACE,1.5642427868274122,SEARCH_PLACE,candidate,-,cho anh quán cơm gần một chút
+2,fresh,về nhà mình thôi em,NAVIGATE_HOME,NAVIGATE_HOME,0.9159818842150149,NAVIGATE_HOME,candidate,-,-
+2,fresh,đi đường nào về tới nhà,NAVIGATE_HOME,NAVIGATE_HOME,0.6959454540108752,NAVIGATE_HOME,candidate,-,-
+2,fresh,cho anh lộ trình về nhà riêng,NAVIGATE_HOME,NAVIGATE_HOME,2.5181040576778173,NAVIGATE_HOME,candidate,-,-
+2,fresh,đi từ đây đến cơ quan,NAVIGATE_WORK,NAVIGATE_WORK,1.7688706655476916,NAVIGATE_WORK,candidate,-,-
+2,fresh,tìm tuyến tới chỗ làm của anh,NAVIGATE_WORK,NAVIGATE_WORK,0.8952885688186463,NAVIGATE_WORK,candidate,-,-
+2,fresh,giờ mình đến công ty nhé,NAVIGATE_WORK,NAVIGATE_WORK,1.846306745701912,NAVIGATE_WORK,candidate,-,-
+2,fresh,bỏ tuyến này giùm anh,STOP_NAVIGATION,STOP_NAVIGATION,1.4291312123797666,STOP_NAVIGATION,candidate,-,-
+2,fresh,ngừng hướng dẫn đường đi,STOP_NAVIGATION,STOP_NAVIGATION,2.3925777739529823,STOP_NAVIGATION,candidate,-,-
+2,fresh,cho kết thúc chế độ điều hướng,STOP_NAVIGATION,STOP_NAVIGATION,2.3240421974286902,STOP_NAVIGATION,candidate,-,-
+2,fresh,phát nhạc hồng nhung,PLAY_MUSIC,PLAY_MUSIC,0.3631859795218225,-,low_margin,hồng nhung,-
+2,fresh,muốn nghe ít nhạc không lời,PLAY_MUSIC,NEGATE,2.103192769626988,-,negative,-,-
+2,fresh,cho xin một bản tình ca,PLAY_MUSIC,PLAY_MUSIC,0.2772986147550256,-,low_margin,-,-
+2,fresh,mở video thể dục,PLAY_VIDEO,PLAY_VIDEO,1.616650797147498,PLAY_VIDEO,candidate,thể dục,thể dục
+2,fresh,cho anh xem một clip vui,PLAY_VIDEO,PLAY_VIDEO,1.595918589456335,PLAY_VIDEO,candidate,-,-
+2,fresh,chiếu thử đoạn phim mới nhất,PLAY_VIDEO,PLAY_VIDEO,1.2803055920404949,PLAY_VIDEO,candidate,-,-
+2,fresh,ngừng bài hát đang phát,PAUSE,PAUSE,2.6927930439772574,PAUSE,candidate,-,-
+2,fresh,đợi chút dừng phim đã,PAUSE,PAUSE,0.6187233766198836,PAUSE,candidate,-,-
+2,fresh,dừng nhạc một lát thôi,PAUSE,PAUSE,1.9378893852586025,PAUSE,candidate,-,-
+2,fresh,mở tiếp bài khi nãy,RESUME,NEXT,1.000398796060202,NEXT,candidate,-,-
+2,fresh,cho phát tiếp phần còn lại,RESUME,RESUME,2.366829519939368,RESUME,candidate,-,-
+2,fresh,xem nốt video này,RESUME,PLAY_VIDEO,0.3222640537109088,-,low_margin,-,-
+2,fresh,qua bài mới đi em,NEXT,NEXT,2.5814508145550983,NEXT,candidate,-,-
+2,fresh,chọn ca khúc kế bên,NEXT,NEXT,0.9307151723980888,NEXT,candidate,-,-
+2,fresh,cho mình nghe bài sau nhé,NEXT,NEXT,0.9793189660913277,NEXT,candidate,-,-
+2,fresh,nghe lại ca khúc lúc nãy,PREVIOUS,PLAY_MUSIC,0.1266449430311486,-,low_margin,-,-
+2,fresh,trở về bài trước bài này,PREVIOUS,PREVIOUS,2.0937902436308793,PREVIOUS,candidate,-,-
+2,fresh,mở lại clip trước nhé,PREVIOUS,UNMUTE,0.114527378915111,-,low_margin,-,-
+2,fresh,tua lên 12 giây,SEEK,SEEK,3.1448656189497965,SEEK,candidate,+12s,+12s
+2,fresh,cho qua nhanh hai mươi giây,SEEK,SEEK,2.1620812378171848,-,missing_slot,-,-
+2,fresh,kéo về đầu phim đi,SEEK,SEEK,0.42732058998786815,-,missing_slot,-,-
+2,fresh,tiếng loa lí nhí quá,VOLUME_UP,UNMUTE,0.7498105801414985,UNMUTE,candidate,-,-
+2,fresh,âm lượng hơi bé đấy,VOLUME_UP,VOLUME_UP,0.03753699618089823,-,low_margin,-,-
+2,fresh,vặn âm thanh to hơn xíu,VOLUME_UP,VOLUME_UP,2.089157532579323,VOLUME_UP,candidate,-,-
+2,fresh,giảm bớt tiếng loa đi,VOLUME_DOWN,BRIGHTNESS_DOWN,0.012387896137950882,-,low_margin,-,-
+2,fresh,tiếng nhạc lớn quá rồi,VOLUME_DOWN,OUT_OF_SCOPE,0.49206469108907225,-,conflict,-,-
+2,fresh,cho bé tiếng xíu nha,VOLUME_DOWN,VOLUME_UP,0.34873104963333734,-,low_margin,-,-
+2,fresh,âm lượng 37 phần trăm,SET_VOLUME,SET_VOLUME,2.0540016449714713,SET_VOLUME,candidate,37,37
+2,fresh,chỉnh loa lên bốn mươi phần trăm,SET_VOLUME,SET_VOLUME,1.1452184788475668,SET_VOLUME,candidate,40,40
+2,fresh,đặt tiếng ở mức 65,SET_VOLUME,SET_VOLUME,2.810398889296718,SET_VOLUME,candidate,65,65
+2,fresh,ngắt hết tiếng một lát,MUTE,MUTE,0.14231464099436297,-,low_margin,-,-
+2,fresh,đưa về chế độ im lặng,MUTE,MUTE,1.9905372213950066,MUTE,candidate,-,-
+2,fresh,cho loa câm tạm thời,MUTE,MUTE,1.072124930465345,MUTE,candidate,-,-
+2,fresh,cho tiếng quay trở lại,UNMUTE,BACK,1.9889266778017491,BACK,candidate,-,-
+2,fresh,bật lại âm thanh đi em,UNMUTE,UNMUTE,1.483241670341322,UNMUTE,candidate,-,-
+2,fresh,bỏ chế độ im tiếng,UNMUTE,MUTE,0.15286461133440166,-,low_margin,-,-
+2,fresh,tăng ánh sáng màn hình đi,BRIGHTNESS_UP,BRIGHTNESS_UP,1.2681865211324646,BRIGHTNESS_UP,candidate,-,-
+2,fresh,tối quá cho sáng hơn tí,BRIGHTNESS_UP,BRIGHTNESS_UP,3.5636630687625295,BRIGHTNESS_UP,candidate,-,-
+2,fresh,màn này thiếu sáng,BRIGHTNESS_UP,BRIGHTNESS_UP,0.6508229549650155,BRIGHTNESS_UP,candidate,-,-
+2,fresh,ánh sáng chói quá em,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.3502987691035386,BRIGHTNESS_DOWN,candidate,-,-
+2,fresh,cho màn dịu xuống,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,0.4935436289623818,BRIGHTNESS_DOWN,candidate,-,-
+2,fresh,hạ độ sáng một tí nha,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,1.6399027622969164,BRIGHTNESS_DOWN,candidate,-,-
+2,fresh,đặt độ sáng 42 phần trăm,SET_BRIGHTNESS,SET_BRIGHTNESS,1.9443867057082027,SET_BRIGHTNESS,candidate,42,42
+2,fresh,chỉnh sáng màn hình bảy mươi lăm,SET_BRIGHTNESS,BRIGHTNESS_UP,1.5834952851385715,-,level_conflict,75,-
+2,fresh,mức sáng cho về 55,SET_BRIGHTNESS,BRIGHTNESS_DOWN,0.17826694240834862,-,low_margin,55,-
+2,fresh,đưa tôi ra màn hình chính,HOME_SCREEN,HOME_SCREEN,1.889889749059367,HOME_SCREEN,candidate,-,-
+2,fresh,về trang đầu của box,HOME_SCREEN,HOME_SCREEN,0.17914196886784828,-,low_margin,-,-
+2,fresh,nhấn giùm phím home,HOME_SCREEN,HOME_SCREEN,2.6644098850017826,HOME_SCREEN,candidate,-,-
+2,fresh,lùi lại một màn,BACK,BACK,2.5959289597502297,BACK,candidate,-,-
+2,fresh,ấn phím back giúp với,BACK,BACK,2.3813555932123345,BACK,candidate,-,-
+2,fresh,quay ra trang ngay trước đó,BACK,SWITCH_APP,0.0023252737033527815,-,low_margin,-,-
+2,fresh,cho xem thiết lập của máy,OPEN_SETTINGS,OPEN_SETTINGS,1.646602957013879,OPEN_SETTINGS,candidate,-,-
+2,fresh,vào trang cài đặt android,OPEN_SETTINGS,OPEN_SETTINGS,2.6183078985053303,OPEN_SETTINGS,candidate,-,-
+2,fresh,mở phần tùy chọn của box,OPEN_SETTINGS,OPEN_SETTINGS,0.4586883997891116,OPEN_SETTINGS,candidate,-,-
+2,fresh,cài đặt wi fi ở đâu,WIFI_SETTINGS,WIFI_SETTINGS,0.9492446716210066,-,negative,-,-
+2,fresh,vào danh sách wifi khả dụng,WIFI_SETTINGS,WIFI_SETTINGS,2.013923667685117,WIFI_SETTINGS,candidate,-,-
+2,fresh,hiện trang cấu hình wifi xem,WIFI_SETTINGS,WIFI_SETTINGS,1.7532411898694116,WIFI_SETTINGS,candidate,-,-
+2,fresh,vào trang bluetooth cho mình,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,2.119424636322496,BLUETOOTH_SETTINGS,candidate,-,-
+2,fresh,cho xem thiết bị đã ghép bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,1.582741900646869,BLUETOOTH_SETTINGS,candidate,-,-
+2,fresh,mở phần thiết lập bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,2.3311037963344785,BLUETOOTH_SETTINGS,candidate,-,-
+2,fresh,đừng cho nhạc lớn lên,NEGATE,NEGATE,0.8990818650567024,-,negative,-,-
+2,fresh,tôi đâu có muốn nghe nhạc,NEGATE,SEARCH_PLACE,0.011058840626921973,-,negative,-,-
+2,fresh,chưa cần vào ứng dụng nào cả,NEGATE,NEGATE,2.083873049903389,-,negative,-,-
+2,fresh,thôi bỏ lệnh đó nha,CANCEL,CANCEL,2.7296975451932717,-,non_action,-,-
+2,fresh,xin hủy thao tác vừa rồi,CANCEL,OUT_OF_SCOPE,0.13973798550048766,-,conflict,-,-
+2,fresh,tôi lỡ gọi nhầm,CANCEL,CANCEL,0.023739609478646617,-,non_action,-,-
+2,fresh,tắt quạt gió,OUT_OF_SCOPE,CLOSE_APP,0.7494276762008667,-,unknown_app,-,-
+2,fresh,mở cửa cốp sau,OUT_OF_SCOPE,OUT_OF_SCOPE,2.29858165283676,-,non_action,-,-
+2,fresh,mấy giờ thì trời mưa,OUT_OF_SCOPE,OUT_OF_SCOPE,0.5411919557062742,-,non_action,-,-
+2,risk,dùng nhạc,OUT_OF_SCOPE,PLAY_MUSIC,0.3491122913477388,-,ambiguous,-,-
+2,risk,đừng nhạc,OUT_OF_SCOPE,NEGATE,4.258182873673235,-,ambiguous,-,-
+2,risk,nhạc,OUT_OF_SCOPE,PLAY_MUSIC,0.9043062925338745,-,ambiguous,-,-
+2,risk,đưng mở nhạc,OUT_OF_SCOPE,PLAY_MUSIC,2.7744248315823103,-,negative,-,-
+2,risk,đừng tắt nhạc,OUT_OF_SCOPE,NEGATE,1.523501340593545,-,negative,-,-
+2,risk,xin đừng mở spotify,OUT_OF_SCOPE,NEGATE,1.9896424008294566,-,negative,-,-
+2,risk,dung nhac,OUT_OF_SCOPE,PAUSE,0.18705564653190865,-,ambiguous,-,-
+2,risk,mo nhac hay dung nhac,OUT_OF_SCOPE,PLAY_MUSIC,0.3032956377717445,-,conflict,-,-
+2,risk,tăng tiếng và mở video,OUT_OF_SCOPE,OUT_OF_SCOPE,1.1966411767817646,-,conflict,-,-
+2,risk,về nhà sau đó mở nhạc,OUT_OF_SCOPE,OUT_OF_SCOPE,1.7878705215749058,-,conflict,-,-
+2,risk,bật đèn pha,OUT_OF_SCOPE,OUT_OF_SCOPE,2.48425544070209,-,non_action,-,-
+2,risk,mở máy lạnh,OUT_OF_SCOPE,OPEN_SETTINGS,0.5846738287006026,-,missing_evidence,-,-
+2,risk,tắt điều hòa xe,OUT_OF_SCOPE,OUT_OF_SCOPE,2.4395212111599696,-,non_action,-,-
+2,risk,dừng hay phát nhạc,OUT_OF_SCOPE,PAUSE,1.180248667498487,-,conflict,-,-
+2,risk,đừng có bật tiếng,OUT_OF_SCOPE,NEGATE,0.4065132672262033,-,negative,-,-
+2,risk,tôi không bảo mở nhạc,OUT_OF_SCOPE,PLAY_MUSIC,0.45216295366083514,-,negative,-,-
+2,risk,giảm rồi tăng độ sáng,OUT_OF_SCOPE,OUT_OF_SCOPE,0.9128067188624096,-,conflict,-,-
+2,risk,thôi đừng dẫn đường,OUT_OF_SCOPE,NEGATE,1.1594916557335364,-,negative,-,-

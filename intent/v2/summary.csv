@@ -1,0 +1,17 @@
+model,split,correct,total,macro_f1,false_actions,negatives,p50_us,p95_us
+v1SVM,test,146,192,0.7588,7,18,43.6,60.9
+v1SVM,fresh,71,96,0.7282,5,9,48.9,64.2
+v1SVM,stress,84,203,0.3256,108,203,56.5,76.7
+v1SVM,risk,2,18,0.2,13,18,39.45,55.2
+v1fastText,test,136,192,0.7078,6,18,9.1,11.2
+v1fastText,fresh,69,96,0.7115,4,9,9.7,11.4
+v1fastText,stress,31,203,0.1498,159,203,10.4,12.9
+v1fastText,risk,4,18,0.3636,11,18,8.6,10.3
+v2SVM,test,164,192,0.8542,1,18,47.8,63.6
+v2SVM,fresh,74,96,0.7479,2,9,54.55,78.56
+v2SVM,stress,171,203,0.8728,32,203,63.5,95.26
+v2SVM,risk,5,18,0.4348,8,18,47.3,95.39
+v2fastText,test,163,192,0.8476,4,18,9.0,12.51
+v2fastText,fresh,86,96,0.8943,2,9,9.7,11.4
+v2fastText,stress,171,203,0.7971,30,203,10.5,13.6
+v2fastText,risk,5,18,0.4348,6,18,8.5,12.8

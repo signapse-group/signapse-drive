@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "SignapseDrive"
-include(":app")
+include(":app", ":mockmaps", ":mockmusic")

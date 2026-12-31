@@ -1,6 +1,6 @@
 # Signapse Drive · Lộ trình triển khai và nghiệm thu
 
-[Phạm vi](README.md) · [Kiến trúc](DESIGN.md) · [Roadmap và CI](ROADMAP.md)
+[Phạm vi](README.md) · [Kiến trúc](DESIGN.md) · [Roadmap và CI](ROADMAP.md) · [Đánh giá M1 trên Docker](emulator/M1-review.md)
 
 Đã cài APK lab, đo tín hiệu mic và chạy mẫu tổng hợp trên BS12. Xem [biên bản M0–M1](LAB.md). Chưa thu bộ giọng người dùng, đổi trợ lý mặc định hay thử trên xe. Các ngưỡng bên dưới vẫn là mục tiêu đề xuất.
 
@@ -11,8 +11,9 @@
 | Mốc | Phụ thuộc | Công việc và đầu ra | Điều kiện qua mốc | Ngày |
 |---|---|---|---|---:|
 | M0 · khả thi | Duyệt kế hoạch | Xác nhận firmware, ABI, route mic trên PC/xe, vai trò trợ lý, intent phím, launcher, Maps, trình phát, quyền khi boot. Ghi baseline và phương án trả lại mặc định. Kiểm tra license và nguồn KWS. | Có ma trận hỗ trợ và đường thử phím thật. Nếu chưa tiếp cận xe, chỉ kết luận khả thi trên PC. | 1–2 |
-| M1 · thử engine | M0 có ABI, mẫu và model hợp lệ | Dựng bản đo nội bộ Kotlin ARM64, chạy cùng file WAV trên hai ứng viên nếu được phép, rồi thu mic trực tiếp. Đo nạp model, VAD, RTF, bộ nhớ, lỗi JNI. Thử riêng wake word và nhận phím tối thiểu trước khi xây UI đầy đủ. | Có bảng A/B, bản ghi lỗi theo nhóm, lựa chọn model và kết luận có cần huấn luyện KWS. Nếu không có model đạt, chưa chốt engine. | 3–5 |
+| M1 · thử engine | M0 có ABI, mẫu và model hợp lệ | [M1.1–M1.5](ROADMAP.md#3-phân-công-m1) gồm ASR/VAD, Intent VI, wake word, nối Lab và đo toàn chuỗi. Thử WAV và mic thật trên ARM64, theo dõi RTF, lỗi JNI và phím tối thiểu. | Có bảng A/B, bản ghi lỗi theo nhóm, lựa chọn model và kết luận có cần huấn luyện KWS. Nếu không có model đạt, chưa chốt engine. | 3–5 |
 | M2 · bấm để nói | M1 chọn ASR | Hoàn thiện recorder, điều phối phiên, hủy, timeout, mic nổi tĩnh, báo trạng thái, TTS và quyền. Luật lệnh có thể chuẩn bị từ M0 bằng transcript giả. | Cắt mạng vẫn nhận lệnh, không chạy suy luận khi nghỉ, đổi app không mất mic. Thao tác nhanh không chạy hai phiên. | 3–5 |
+| M2.1 · giao diện | M2 và [prototype](prototype/README.md) | Dựng màn hình quản lý native và mic nổi. | [Đối chiếu 1280 × 720](emulator/M2.md), thử từ chối quyền, kéo, đặt lại, hủy và đường WAV. | Trong M2 |
 | M3 · hành động | M2 có phiên hoàn chỉnh, M0 biết app đích | Tích hợp Maps, app launcher, nhạc, audio focus, thông báo lỗi và quyền tùy chọn. Thử lệnh thực thay vì chỉ ghi transcript. | Mỗi nhóm lệnh có ca thành công, offline, thiếu app, bị từ chối và hủy. Xác minh nhạc thực sự phát và bản đồ đúng đích. | 3–5 |
 | M4 · phím và nghe nền | M1 chứng minh khả thi, M2 có bộ điều phối | Hoàn thiện đường phím, KWS, chuyển từ wake word sang nghe, xử lý sleep, boot, cuộc gọi, mất mic. Thử chống tự kích hoạt từ TTS. | Phím và câu đánh thức cùng đi qua một phiên. Không phải giữ màn hình trợ lý phía trước. Không làm mất phím media. | 4–7 |
 | M5 · thử thay thế | M3 và M4 | So sánh Kiki, kiểm tra tải kéo dài, nhiệt, độ trễ, hồi quy trên xe, kiểm tra chữ ký và quay lại bản gốc. | Có báo cáo đạt/trượt từng tiêu chí, danh sách phần còn thiếu và xác nhận khôi phục. Chỉ đề nghị chuyển mặc định sau khi đạt. | 3–5 |
@@ -57,6 +58,18 @@ Trong các mẫu đo BS12 ở 30 Hz ngày 28/12/2026, CPU Kiki 26.12.01.03 từn
 | Âm nhạc | Spotify và trình phát cục bộ nếu có, hai phiên media, tìm bài, từ chối notification access | Âm thanh qua xe, tạm dừng và trả focus, gián đoạn cuộc gọi, nút trước/sau và âm lượng. |
 | Độ bền | 50 phiên, thử tải 2 giờ, 8 giờ kiểm báo nhầm, kiểm tra RAM/nhiệt, mất kết nối USB | Màn hình thật, chuyển camera lùi trong điều kiện an toàn, không che hình hoặc mất âm thanh. |
 | Quay lại Kiki | Dừng dịch vụ mới, kiểm tra giải phóng mic, trả vai trò và ứng dụng mặc định | Xác nhận phím, giọng nói, Maps và nhạc hoạt động như trước. |
+
+### Kiểm thử phiên nghe P0
+
+Đối chiếu [đặc tả phiên nghe](DESIGN.md#điều-kiện-nhận-và-chốt-lệnh). Từ M1.5, đếm quyết định mô phỏng trên JVM. Ở M2, đếm yêu cầu tới bộ nhận giả và kiểm tra riêng đường thu trên BS12. Chưa gọi Maps hoặc trình phát thật trong các ca này.
+
+| ID | Tình huống | Kết quả bắt buộc |
+|---|---|---|
+| P0-MIC | Đảo thứ tự model sẵn sàng và PCM đầu tiên. Thử phòng yên, mic bị tắt, PCM toàn 0 kéo dài, luồng treo, đổi nguồn, mất quyền và tràn đệm. | Báo nghe một lần khi đủ điều kiện, kể cả khi chưa có lời nói. Không báo sẵn sàng giả. Khi đường thu hỏng, hủy câu dở, gửi 0 lệnh và không giữ mic của phiên lỗi. Kiểm tra phiên kế tiếp hoạt động. |
+| P0-REPLAY | Phát lại cùng chuỗi hai lần. Đảo thứ tự hủy và kết quả cuối tại cùng mốc, thử hết hạn đúng biên, mở phiên mới khi callback cũ còn chờ. | Cùng đầu vào và thứ tự cho cùng kết quả. Hủy trước khi gửi hoặc đến đúng hạn hết hiệu lực thì gửi 0 lần. Nếu đã gửi trước khi hủy thì chỉ gửi 1 lần. Phiên cũ không nhả mic của phiên mới. |
+| P0-FINAL | Thử câu thiếu đích, kết quả tạm, lời nói tiếp chưa giải mã, hai đoạn, kết quả cuối trùng và kết quả muộn. Đối chứng bằng hai phiên cùng nói “bài tiếp”. | Câu chưa đủ hoặc đã hết hiệu lực gửi 0 lần. Kết quả cuối hợp lệ lặp trong một phiên chỉ gửi 1 lần. Hai phiên hợp lệ gửi tổng cộng 2 lần. |
+
+Chặn qua mốc tương ứng khi sai kỳ vọng. Trên BS12, đo từ chạm/phím đến lúc đủ điều kiện P0-MIC theo [ngưỡng hiện hành](#3-ngưỡng-đề-nghị-review), ghi riêng số lần không sẵn sàng và nguyên nhân. Thiếu thiết bị, phím hoặc đường thu thật thì ghi chưa thử cho phần đó. Kết quả JVM không thay thế phép đo thiết bị.
 
 ## 5. Cài thử và hoàn tác sau phê duyệt
 

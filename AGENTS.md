@@ -7,6 +7,24 @@
 3. Đây là ứng dụng Kotlin độc lập dùng Sherpa-ONNX trên Android ARM64. Nhận diện và hiểu lệnh tiếng Việt ngay trên box. Dùng package và khóa ký riêng, không lấy mã, model, khóa hoặc dữ liệu của Kiki. Kiểm tra giấy phép từng model trước khi đóng gói.
 4. Giữ micro nổi tĩnh, wake word, phím vô lăng, bản đồ và nhạc. Không thêm quảng cáo, telemetry hoặc hoạt ảnh chạy liên tục. Không giả định Maps hay Spotify hoạt động offline chỉ vì trợ lý nhận được lệnh offline.
 
+## Hiểu ý tiếng Việt mà không học tắt
+
+- Đọc [biên bản rà soát 272 mục](intent/bridge/README.md). Giữ số ngoại lệ trong `intent/` ở 0. Khi sửa dữ liệu, chạy `python intent/bridge/train_slots.py` rồi `python intent/bridge/train_slots.py --check`. Không sửa trực tiếp trọng số, nhãn lớp kiểm âm hoặc đáp án để qua test.
+- Để model suy ra ý định và trích xuất tham số. Không thêm câu mẫu, từ khóa, regex, danh sách địa danh, tên bài hát hay ngoại lệ theo từng câu để sửa ASR, chọn, chặn hoặc ép nhận lệnh. Quy tắc áp dụng cả cho mã Android, dữ liệu cấu hình và mã sinh tự động. Không dùng nhãn, tên tệp, mã ca hoặc đáp án benchmark làm đầu vào suy luận.
+- Khi gặp lỗi, thêm ca hồi quy độc lập, sửa model hoặc dữ liệu huấn luyện riêng và đo lại trên cách diễn đạt, thực thể chưa dùng để phát triển. Tách theo họ mẫu trước khi sinh biến thể. Giữ đáp án Lab ở bộ chấm. Không đưa mẫu nghiệm thu vào tập học.
+- Cho phép chuẩn hóa chung, kiểm tra kiểu, khoảng âm lượng, quyền, ứng dụng đã cài, hành động hỗ trợ, độ tin cậy và trạng thái phiên. Đưa lời nhắc UI vào tài nguyên Android. Giữ các chốt an toàn cũ đến khi có đối chứng thay thế, không mở rộng luật theo câu.
+- Chạy `python tools/check_nlu.py` và `python -m unittest discover -s tools -p test_check_nlu.py` trước khi bàn giao. CI kiểm tra tĩnh Kotlin/Java. Chỉ xóa mục tương ứng trong `tools/nlu_legacy.txt` khi bỏ mã cũ. Không thêm ngoại lệ, cập nhật dấu vân tay để qua CI hay chuyển luật sang nơi khác. Review riêng đường dữ liệu và khả năng tổng quát hóa.
+
+## Giao diện M2.1
+
+Đọc [prototype BS12](prototype/README.md) và mở [bản mẫu](prototype/index.html) trước khi sửa UI. Đối chiếu bốn mục, hai chế độ màu và micro nổi ở 1280 × 720 theo [M2.1](emulator/M2.md). Giữ điều phối M2–M4, quyền Android và trạng thái nghe nền thực. Không đưa trình mô phỏng web vào APK.
+
+## Phân công M1 và Docker
+
+- Theo [lộ trình M1.1–M1.5](ROADMAP.md#3-phân-công-m1), phiên âm thanh phụ trách ASR, VAD, wake word và công cụ Docker chung. Phiên Intent VI phụ trách dữ liệu, model, luật và benchmark trong `intent/`. Giữ bộ chấm Lab để đối chứng. Không tự nối hai tầng hoặc thay kết quả của phiên kia.
+- Dùng PowerShell 7 và [khóa Docker chung](emulator/README.md#dùng-chung-giả-lập). Mỗi script mới phải bọc cả lượt trong `Invoke-DriveExclusive` từ `tools/emulator-common.ps1`, kể cả biên dịch phục vụ lượt đo, chép tệp, chạy, đọc kết quả và dọn tệp. Với chuỗi nhiều script, bọc cả chuỗi một lần trong cùng tiến trình. Không gọi Docker/ADB riêng để chen vào khi đang chờ khóa. Phải giữ khóa khi khởi động lại, cài hoặc dừng giả lập. Không dừng tiến trình của phiên khác.
+- Khi đối chiếu hiệu năng, không chạy thêm Gradle, huấn luyện nặng hay thao tác noVNC trong lượt đo. Chỉ số từ hai phiên riêng không phải số đo toàn chuỗi.
+
 ## Khi cần test mà không có BS12
 
 Nếu thiếu box hoặc không xác minh được transport BS12, dùng Docker-Android cho các bài test phù hợp. Không cần ghép đôi lại box để chạy giả lập. Xem [hướng dẫn Docker-Android](emulator/README.md) để chuẩn bị máy mới, KVM, SDK và bộ mẫu. Chạy bằng PowerShell 7 tại thư mục gốc repo.

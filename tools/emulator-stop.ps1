@@ -1,2 +1,4 @@
 . "$PSScriptRoot/emulator-common.ps1"
-Invoke-DriveCompose down
+Invoke-DriveExclusive -Owner 'Audio emulator-stop' -Task {
+    Invoke-DriveCompose down
+}

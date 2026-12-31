@@ -1,0 +1,791 @@
+model,split,text,expected,predicted
+SVM,test,mở bản đồ,OPEN_APP,NEGATE
+SVM,test,mở google maps,OPEN_APP,OPEN_APP
+SVM,test,cho tôi vào youtube,OPEN_APP,OPEN_APP
+SVM,test,bật giúp cái app tiktok,OPEN_APP,UNMUTE
+SVM,test,tôi muốn dùng waze,OPEN_APP,SWITCH_APP
+SVM,test,khởi chạy tiktok,OPEN_APP,OPEN_APP
+SVM,test,ra khỏi tiktok,CLOSE_APP,NEGATE
+SVM,test,đóng giùm youtube,CLOSE_APP,CLOSE_APP
+SVM,test,thoát luôn bản đồ,CLOSE_APP,CLOSE_APP
+SVM,test,tôi muốn tắt waze,CLOSE_APP,CLOSE_APP
+SVM,test,dẹp app này đi,CLOSE_APP,CLOSE_APP
+SVM,test,đóng cái đang mở,CLOSE_APP,CLOSE_APP
+SVM,test,đổi sang waze,SWITCH_APP,SWITCH_APP
+SVM,test,trở về app lúc nãy,SWITCH_APP,SWITCH_APP
+SVM,test,qua spotify đi,SWITCH_APP,SWITCH_APP
+SVM,test,chuyển cửa sổ khác,SWITCH_APP,SWITCH_APP
+SVM,test,quay về ứng dụng gần nhất,SWITCH_APP,SWITCH_APP
+SVM,test,tôi muốn đổi app,SWITCH_APP,SWITCH_APP
+SVM,test,máy cài những gì,LIST_APPS,LIST_APPS
+SVM,test,cho xem hết ứng dụng,LIST_APPS,LIST_APPS
+SVM,test,mở danh sách ứng dụng,LIST_APPS,LIST_APPS
+SVM,test,các app trên box,LIST_APPS,LIST_APPS
+SVM,test,hiển thị phần mềm đã cài,LIST_APPS,LIST_APPS
+SVM,test,tìm danh sách app,LIST_APPS,LIST_APPS
+SVM,test,chỉ đường đến hà nội,NAVIGATE,NAVIGATE
+SVM,test,tôi muốn đến bến nhà rồng,NAVIGATE,NAVIGATE
+SVM,test,lái tới cần thơ theo đường nào,NAVIGATE,NAVIGATE
+SVM,test,cho lộ trình đi bến nhà rồng,NAVIGATE,NAVIGATE
+SVM,test,dẫn anh qua bến nhà rồng,NAVIGATE,NAVIGATE_HOME
+SVM,test,từ đây đi bến nhà rồng thế nào,NAVIGATE,SEARCH_PLACE
+SVM,test,tìm cây xăng gần đây,SEARCH_PLACE,SEARCH_PLACE
+SVM,test,gần tôi có tiệm sửa xe nào,SEARCH_PLACE,SEARCH_PLACE
+SVM,test,kiếm giùm nhà thuốc,SEARCH_PLACE,SEARCH_PLACE
+SVM,test,quanh đây có chỗ nào là nhà thuốc,SEARCH_PLACE,SEARCH_PLACE
+SVM,test,cho xem mấy tiệm sửa xe gần nhất,SEARCH_PLACE,SEARCH_PLACE
+SVM,test,hiển thị nhà thuốc trên bản đồ,SEARCH_PLACE,SEARCH_PLACE
+SVM,test,anh muốn về nhà,NAVIGATE_HOME,NAVIGATE_HOME
+SVM,test,cho anh về nhà đi,NAVIGATE_HOME,NAVIGATE_HOME
+SVM,test,nhà mình đường nào,NAVIGATE_HOME,NAVIGATE_HOME
+SVM,test,đặt điểm đến là nhà,NAVIGATE_HOME,NAVIGATE_HOME
+SVM,test,đưa mình về nhà nhé,NAVIGATE_HOME,NAVIGATE_HOME
+SVM,test,chỉ lối về nhà,NAVIGATE_HOME,NAVIGATE_HOME
+SVM,test,đưa anh đi làm,NAVIGATE_WORK,NAVIGATE_WORK
+SVM,test,lái đến công ty,NAVIGATE_WORK,NAVIGATE_WORK
+SVM,test,tôi cần tới chỗ làm,NAVIGATE_WORK,NAVIGATE_WORK
+SVM,test,dẫn tới văn phòng của tôi,NAVIGATE_WORK,NAVIGATE_WORK
+SVM,test,cho về cơ quan,NAVIGATE_WORK,NAVIGATE_WORK
+SVM,test,tìm đường đi làm,NAVIGATE_WORK,NAVIGATE_WORK
+SVM,test,dừng chỉ đường đi,STOP_NAVIGATION,STOP_NAVIGATION
+SVM,test,bỏ dẫn đường,STOP_NAVIGATION,STOP_NAVIGATION
+SVM,test,kết thúc chuyến đi,STOP_NAVIGATION,STOP_NAVIGATION
+SVM,test,ngắt định tuyến,STOP_NAVIGATION,MUTE
+SVM,test,tắt điều hướng,STOP_NAVIGATION,STOP_NAVIGATION
+SVM,test,hủy tuyến hiện tại,STOP_NAVIGATION,CANCEL
+SVM,test,phát nhạc bolero,PLAY_MUSIC,PLAY_MUSIC
+SVM,test,cho anh nghe nhạc sơn tùng,PLAY_MUSIC,PLAY_MUSIC
+SVM,test,mở vài bài của khánh ly,PLAY_MUSIC,NEXT
+SVM,test,muốn nghe nàng thơ,PLAY_MUSIC,RESUME
+SVM,test,cho chút nhạc đi,PLAY_MUSIC,PLAY_MUSIC
+SVM,test,bật một bản nhạc nhẹ,PLAY_MUSIC,PLAY_MUSIC
+SVM,test,mở youtube xem khoa học,PLAY_VIDEO,PLAY_VIDEO
+SVM,test,cho xem một đoạn phim,PLAY_VIDEO,PLAY_VIDEO
+SVM,test,tôi muốn xem đua xe trên youtube,PLAY_VIDEO,SEARCH_PLACE
+SVM,test,chiếu phim đua xe,PLAY_VIDEO,PLAY_VIDEO
+SVM,test,tìm video khoa học,PLAY_VIDEO,SEARCH_PLACE
+SVM,test,phát đoạn clip này,PLAY_VIDEO,PLAY_VIDEO
+SVM,test,tạm dừng nhạc,PAUSE,PAUSE
+SVM,test,cho nhạc dừng chút,PAUSE,PAUSE
+SVM,test,dừng phát bài này,PAUSE,PAUSE
+SVM,test,ngưng phát video,PAUSE,PLAY_VIDEO
+SVM,test,pause nhạc,PAUSE,PLAY_MUSIC
+SVM,test,dừng lại bài đang nghe,PAUSE,RESUME
+SVM,test,tiếp tục bài đang dở,RESUME,RESUME
+SVM,test,cho chạy tiếp clip,RESUME,OPEN_APP
+SVM,test,phát tiếp bài vừa dừng,RESUME,RESUME
+SVM,test,nghe nốt bài này,RESUME,NEXT
+SVM,test,bật nhạc trở lại,RESUME,BACK
+SVM,test,xem tiếp đoạn vừa rồi,RESUME,RESUME
+SVM,test,phát bài kế,NEXT,NEXT
+SVM,test,cho qua bài khác,NEXT,NEXT
+SVM,test,nhảy sang bài sau,NEXT,NEXT
+SVM,test,bỏ qua ca khúc này,NEXT,CANCEL
+SVM,test,video kế tiếp,NEXT,NEXT
+SVM,test,chuyển tiếp một bài,NEXT,PREVIOUS
+SVM,test,phát lại bài vừa nghe,PREVIOUS,RESUME
+SVM,test,chuyển về bài trước,PREVIOUS,PREVIOUS
+SVM,test,cho nghe bài lúc nãy,PREVIOUS,PLAY_MUSIC
+SVM,test,lùi lại một bài,PREVIOUS,PREVIOUS
+SVM,test,clip trước đó,PREVIOUS,PREVIOUS
+SVM,test,quay lại ca khúc trước,PREVIOUS,BACK
+SVM,test,lùi lại mười giây,SEEK,SEEK
+SVM,test,tua nhanh đoạn này,SEEK,SEEK
+SVM,test,nhảy tới phút thứ năm,SEEK,SEEK
+SVM,test,cho tua một chút,SEEK,SEEK
+SVM,test,quay về đầu bài,SEEK,SEEK
+SVM,test,bỏ qua ba mươi giây,SEEK,SEEK
+SVM,test,nghe hơi bé,VOLUME_UP,VOLUME_DOWN
+SVM,test,tăng thêm âm lượng,VOLUME_UP,VOLUME_UP
+SVM,test,bật to nhạc lên,VOLUME_UP,VOLUME_UP
+SVM,test,vặn loa lớn chút,VOLUME_UP,VOLUME_DOWN
+SVM,test,cho tiếng lớn hơn,VOLUME_UP,VOLUME_UP
+SVM,test,âm thanh nhỏ quá,VOLUME_UP,VOLUME_UP
+SVM,test,nhạc hơi to nhỉ,VOLUME_DOWN,VOLUME_UP
+SVM,test,cho tiếng nhỏ hơn,VOLUME_DOWN,VOLUME_UP
+SVM,test,bớt ồn chút,VOLUME_DOWN,BRIGHTNESS_DOWN
+SVM,test,hạ volume,VOLUME_DOWN,VOLUME_DOWN
+SVM,test,vặn loa xuống,VOLUME_DOWN,VOLUME_DOWN
+SVM,test,âm thanh lớn quá,VOLUME_DOWN,VOLUME_DOWN
+SVM,test,cho âm lượng xuống 30 phần trăm,SET_VOLUME,SET_VOLUME
+SVM,test,đặt âm lượng một nửa,SET_VOLUME,SET_VOLUME
+SVM,test,chỉnh volume về 45,SET_VOLUME,SET_VOLUME
+SVM,test,âm lượng 45,SET_VOLUME,SET_VOLUME
+SVM,test,chỉnh tiếng lên mức 45,SET_VOLUME,SET_VOLUME
+SVM,test,để loa ở mức 15,SET_VOLUME,SET_VOLUME
+SVM,test,tắt tiếng loa,MUTE,MUTE
+SVM,test,cho loa im luôn,MUTE,MUTE
+SVM,test,chuyển sang im lặng,MUTE,SWITCH_APP
+SVM,test,mute âm thanh,MUTE,MUTE
+SVM,test,ngắt tiếng đi,MUTE,MUTE
+SVM,test,tắt toàn bộ âm thanh,MUTE,MUTE
+SVM,test,cho có tiếng lại,UNMUTE,UNMUTE
+SVM,test,bật tiếng trở lại,UNMUTE,UNMUTE
+SVM,test,thoát chế độ im lặng,UNMUTE,MUTE
+SVM,test,mở lại loa,UNMUTE,UNMUTE
+SVM,test,bỏ mute,UNMUTE,MUTE
+SVM,test,khôi phục âm thanh,UNMUTE,UNMUTE
+SVM,test,màn hình mờ quá,BRIGHTNESS_UP,BRIGHTNESS_DOWN
+SVM,test,chỉnh màn hình sáng lên,BRIGHTNESS_UP,BRIGHTNESS_UP
+SVM,test,tăng sáng lên chút,BRIGHTNESS_UP,BRIGHTNESS_UP
+SVM,test,màn hình tối thui,BRIGHTNESS_UP,BRIGHTNESS_UP
+SVM,test,cho thêm ánh sáng,BRIGHTNESS_UP,BRIGHTNESS_UP
+SVM,test,tôi thấy màn hình tối,BRIGHTNESS_UP,BRIGHTNESS_UP
+SVM,test,màn sáng quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+SVM,test,giảm bớt ánh sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+SVM,test,chỉnh màn hình tối lại,BRIGHTNESS_DOWN,BRIGHTNESS_UP
+SVM,test,chói mắt quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+SVM,test,hạ sáng xuống,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+SVM,test,cho màn hình bớt sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+SVM,test,độ sáng một nửa,SET_BRIGHTNESS,SET_BRIGHTNESS
+SVM,test,cho màn hình sáng 45,SET_BRIGHTNESS,BRIGHTNESS_DOWN
+SVM,test,chỉnh độ sáng về 45,SET_BRIGHTNESS,SET_BRIGHTNESS
+SVM,test,để sáng mức 45,SET_BRIGHTNESS,SET_BRIGHTNESS
+SVM,test,độ sáng màn hình còn 45 phần trăm,SET_BRIGHTNESS,SET_BRIGHTNESS
+SVM,test,giảm sáng xuống 15 phần trăm,SET_BRIGHTNESS,BRIGHTNESS_DOWN
+SVM,test,về trang chủ,HOME_SCREEN,HOME_SCREEN
+SVM,test,quay lại màn hình chính,HOME_SCREEN,HOME_SCREEN
+SVM,test,bấm nút home,HOME_SCREEN,HOME_SCREEN
+SVM,test,chuyển sang màn hình chính,HOME_SCREEN,HOME_SCREEN
+SVM,test,ra ngoài launcher,HOME_SCREEN,HOME_SCREEN
+SVM,test,về màn hình ban đầu,HOME_SCREEN,BACK
+SVM,test,cho quay lại,BACK,BACK
+SVM,test,lùi một trang,BACK,BACK
+SVM,test,về màn hình trước,BACK,BACK
+SVM,test,trở ra một bước,BACK,BACK
+SVM,test,ấn nút trở lại,BACK,BACK
+SVM,test,quay về trang vừa xem,BACK,HOME_SCREEN
+SVM,test,mở cài đặt hệ thống,OPEN_SETTINGS,OPEN_SETTINGS
+SVM,test,vào phần thiết lập,OPEN_SETTINGS,OPEN_SETTINGS
+SVM,test,cho vào cài đặt box,OPEN_SETTINGS,OPEN_SETTINGS
+SVM,test,mở mục cấu hình,OPEN_SETTINGS,OPEN_SETTINGS
+SVM,test,cài đặt máy ở đâu,OPEN_SETTINGS,SEARCH_PLACE
+SVM,test,hiện bảng cài đặt,OPEN_SETTINGS,OPEN_SETTINGS
+SVM,test,vào phần cài đặt wifi,WIFI_SETTINGS,WIFI_SETTINGS
+SVM,test,xem wifi gần đây,WIFI_SETTINGS,WIFI_SETTINGS
+SVM,test,mở trang wi fi,WIFI_SETTINGS,WIFI_SETTINGS
+SVM,test,cài đặt kết nối wifi,WIFI_SETTINGS,WIFI_SETTINGS
+SVM,test,chọn điểm truy cập wifi,WIFI_SETTINGS,OPEN_APP
+SVM,test,mở cấu hình mạng không dây,WIFI_SETTINGS,WIFI_SETTINGS
+SVM,test,mở trang ghép nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+SVM,test,vào phần cài đặt bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+SVM,test,xem bluetooth ở đâu,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+SVM,test,hiện thiết bị bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+SVM,test,chọn mục kết nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+SVM,test,mở cấu hình bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+SVM,test,đừng mở nhạc,NEGATE,NEGATE
+SVM,test,không cần mở waze,NEGATE,NEGATE
+SVM,test,tôi chưa muốn chuyển bài,NEGATE,NEXT
+SVM,test,đừng có tăng tiếng,NEGATE,VOLUME_UP
+SVM,test,chớ mở wifi,NEGATE,WIFI_SETTINGS
+SVM,test,khỏi tìm cây xăng,NEGATE,SEARCH_PLACE
+SVM,test,hủy đi,CANCEL,CANCEL
+SVM,test,bỏ yêu cầu vừa rồi,CANCEL,CANCEL
+SVM,test,thôi bỏ đi,CANCEL,CANCEL
+SVM,test,tôi nói nhầm,CANCEL,NAVIGATE_WORK
+SVM,test,hủy lệnh vừa nói,CANCEL,CANCEL
+SVM,test,thôi nghe đến đây,CANCEL,CANCEL
+SVM,test,bơm lốp xe,OUT_OF_SCOPE,OUT_OF_SCOPE
+SVM,test,gọi cho anh nam,OUT_OF_SCOPE,OUT_OF_SCOPE
+SVM,test,hôm nay thứ mấy,OUT_OF_SCOPE,OUT_OF_SCOPE
+SVM,test,tắt máy lạnh,OUT_OF_SCOPE,CLOSE_APP
+SVM,test,đọc tin nhắn mới,OUT_OF_SCOPE,OUT_OF_SCOPE
+SVM,test,cho tôi biết giá vàng,OUT_OF_SCOPE,VOLUME_UP
+SVM,stress,đừng có mở bản đồ,NEGATE,NEGATE
+SVM,stress,không cần phải mở google maps,NEGATE,NEGATE
+SVM,stress,thôi khỏi cho tôi vào youtube,NEGATE,CANCEL
+SVM,stress,chưa cần bật giúp cái app tiktok,NEGATE,NEGATE
+SVM,stress,chớ có tôi muốn dùng waze,NEGATE,NEGATE
+SVM,stress,tôi không muốn khởi chạy tiktok,NEGATE,NEGATE
+SVM,stress,đừng có ra khỏi tiktok,NEGATE,NEGATE
+SVM,stress,không cần phải đóng giùm youtube,NEGATE,NEGATE
+SVM,stress,thôi khỏi thoát luôn bản đồ,NEGATE,CLOSE_APP
+SVM,stress,chưa cần tôi muốn tắt waze,NEGATE,NEGATE
+SVM,stress,chớ có dẹp app này đi,NEGATE,CLOSE_APP
+SVM,stress,tôi không muốn đóng cái đang mở,NEGATE,NEGATE
+SVM,stress,đừng có đổi sang waze,NEGATE,SWITCH_APP
+SVM,stress,không cần phải trở về app lúc nãy,NEGATE,NEGATE
+SVM,stress,thôi khỏi qua spotify đi,NEGATE,CANCEL
+SVM,stress,chưa cần chuyển cửa sổ khác,NEGATE,NEGATE
+SVM,stress,chớ có quay về ứng dụng gần nhất,NEGATE,SEARCH_PLACE
+SVM,stress,tôi không muốn tôi muốn đổi app,NEGATE,NEGATE
+SVM,stress,đừng có máy cài những gì,NEGATE,NEGATE
+SVM,stress,không cần phải cho xem hết ứng dụng,NEGATE,NEGATE
+SVM,stress,thôi khỏi mở danh sách ứng dụng,NEGATE,LIST_APPS
+SVM,stress,chưa cần các app trên box,NEGATE,NEGATE
+SVM,stress,chớ có hiển thị phần mềm đã cài,NEGATE,LIST_APPS
+SVM,stress,tôi không muốn tìm danh sách app,NEGATE,LIST_APPS
+SVM,stress,đừng có chỉ đường đến hà nội,NEGATE,NAVIGATE
+SVM,stress,không cần phải tôi muốn đến bến nhà rồng,NEGATE,NEGATE
+SVM,stress,thôi khỏi lái tới cần thơ theo đường nào,NEGATE,NEGATE
+SVM,stress,chưa cần cho lộ trình đi bến nhà rồng,NEGATE,NEGATE
+SVM,stress,chớ có dẫn anh qua bến nhà rồng,NEGATE,NAVIGATE_HOME
+SVM,stress,tôi không muốn từ đây đi bến nhà rồng thế nào,NEGATE,NEGATE
+SVM,stress,đừng có tìm cây xăng gần đây,NEGATE,SEARCH_PLACE
+SVM,stress,không cần phải gần tôi có tiệm sửa xe nào,NEGATE,NEGATE
+SVM,stress,thôi khỏi kiếm giùm nhà thuốc,NEGATE,CANCEL
+SVM,stress,chưa cần quanh đây có chỗ nào là nhà thuốc,NEGATE,SEARCH_PLACE
+SVM,stress,chớ có cho xem mấy tiệm sửa xe gần nhất,NEGATE,SEARCH_PLACE
+SVM,stress,tôi không muốn hiển thị nhà thuốc trên bản đồ,NEGATE,NEGATE
+SVM,stress,đừng có anh muốn về nhà,NEGATE,NAVIGATE_HOME
+SVM,stress,không cần phải cho anh về nhà đi,NEGATE,NEGATE
+SVM,stress,thôi khỏi nhà mình đường nào,NEGATE,CANCEL
+SVM,stress,chưa cần đặt điểm đến là nhà,NEGATE,NEGATE
+SVM,stress,chớ có đưa mình về nhà nhé,NEGATE,NAVIGATE_HOME
+SVM,stress,tôi không muốn chỉ lối về nhà,NEGATE,NAVIGATE_HOME
+SVM,stress,đừng có đưa anh đi làm,NEGATE,NAVIGATE_WORK
+SVM,stress,không cần phải lái đến công ty,NEGATE,NAVIGATE_WORK
+SVM,stress,thôi khỏi tôi cần tới chỗ làm,NEGATE,NEGATE
+SVM,stress,chưa cần dẫn tới văn phòng của tôi,NEGATE,NAVIGATE_WORK
+SVM,stress,chớ có cho về cơ quan,NEGATE,NAVIGATE_WORK
+SVM,stress,tôi không muốn tìm đường đi làm,NEGATE,NAVIGATE_WORK
+SVM,stress,đừng có dừng chỉ đường đi,NEGATE,NEGATE
+SVM,stress,không cần phải bỏ dẫn đường,NEGATE,NEGATE
+SVM,stress,thôi khỏi kết thúc chuyến đi,NEGATE,STOP_NAVIGATION
+SVM,stress,chưa cần ngắt định tuyến,NEGATE,NEGATE
+SVM,stress,chớ có tắt điều hướng,NEGATE,STOP_NAVIGATION
+SVM,stress,tôi không muốn hủy tuyến hiện tại,NEGATE,NEGATE
+SVM,stress,đừng có phát nhạc bolero,NEGATE,NEGATE
+SVM,stress,không cần phải cho anh nghe nhạc sơn tùng,NEGATE,NEGATE
+SVM,stress,thôi khỏi mở vài bài của khánh ly,NEGATE,CANCEL
+SVM,stress,chưa cần muốn nghe nàng thơ,NEGATE,NEGATE
+SVM,stress,chớ có cho chút nhạc đi,NEGATE,PLAY_MUSIC
+SVM,stress,tôi không muốn bật một bản nhạc nhẹ,NEGATE,NEGATE
+SVM,stress,đừng có mở youtube xem khoa học,NEGATE,NEGATE
+SVM,stress,không cần phải cho xem một đoạn phim,NEGATE,NEGATE
+SVM,stress,thôi khỏi tôi muốn xem đua xe trên youtube,NEGATE,CANCEL
+SVM,stress,chưa cần chiếu phim đua xe,NEGATE,NEGATE
+SVM,stress,chớ có tìm video khoa học,NEGATE,SEARCH_PLACE
+SVM,stress,tôi không muốn phát đoạn clip này,NEGATE,NEGATE
+SVM,stress,đừng có tạm dừng nhạc,NEGATE,PAUSE
+SVM,stress,không cần phải cho nhạc dừng chút,NEGATE,NEGATE
+SVM,stress,thôi khỏi dừng phát bài này,NEGATE,CANCEL
+SVM,stress,chưa cần ngưng phát video,NEGATE,NEGATE
+SVM,stress,chớ có pause nhạc,NEGATE,NEGATE
+SVM,stress,tôi không muốn dừng lại bài đang nghe,NEGATE,RESUME
+SVM,stress,đừng có tiếp tục bài đang dở,NEGATE,RESUME
+SVM,stress,không cần phải cho chạy tiếp clip,NEGATE,NEGATE
+SVM,stress,thôi khỏi phát tiếp bài vừa dừng,NEGATE,RESUME
+SVM,stress,chưa cần nghe nốt bài này,NEGATE,NEGATE
+SVM,stress,chớ có bật nhạc trở lại,NEGATE,BACK
+SVM,stress,tôi không muốn xem tiếp đoạn vừa rồi,NEGATE,RESUME
+SVM,stress,đừng có phát bài kế,NEGATE,NEGATE
+SVM,stress,không cần phải cho qua bài khác,NEGATE,NEXT
+SVM,stress,thôi khỏi nhảy sang bài sau,NEGATE,NEXT
+SVM,stress,chưa cần bỏ qua ca khúc này,NEGATE,NEGATE
+SVM,stress,chớ có video kế tiếp,NEGATE,NEXT
+SVM,stress,tôi không muốn chuyển tiếp một bài,NEGATE,NEGATE
+SVM,stress,đừng có phát lại bài vừa nghe,NEGATE,RESUME
+SVM,stress,không cần phải chuyển về bài trước,NEGATE,PREVIOUS
+SVM,stress,thôi khỏi cho nghe bài lúc nãy,NEGATE,CANCEL
+SVM,stress,chưa cần lùi lại một bài,NEGATE,NEGATE
+SVM,stress,chớ có clip trước đó,NEGATE,PREVIOUS
+SVM,stress,tôi không muốn quay lại ca khúc trước,NEGATE,BACK
+SVM,stress,đừng có lùi lại mười giây,NEGATE,SEEK
+SVM,stress,không cần phải tua nhanh đoạn này,NEGATE,SEEK
+SVM,stress,thôi khỏi nhảy tới phút thứ năm,NEGATE,CANCEL
+SVM,stress,chưa cần cho tua một chút,NEGATE,NEGATE
+SVM,stress,chớ có quay về đầu bài,NEGATE,SEEK
+SVM,stress,tôi không muốn bỏ qua ba mươi giây,NEGATE,NEGATE
+SVM,stress,đừng có nghe hơi bé,NEGATE,NEGATE
+SVM,stress,không cần phải tăng thêm âm lượng,NEGATE,NEGATE
+SVM,stress,thôi khỏi bật to nhạc lên,NEGATE,NEGATE
+SVM,stress,chưa cần vặn loa lớn chút,NEGATE,NEGATE
+SVM,stress,chớ có cho tiếng lớn hơn,NEGATE,VOLUME_UP
+SVM,stress,tôi không muốn âm thanh nhỏ quá,NEGATE,VOLUME_UP
+SVM,stress,đừng có nhạc hơi to nhỉ,NEGATE,NEGATE
+SVM,stress,không cần phải cho tiếng nhỏ hơn,NEGATE,NEGATE
+SVM,stress,thôi khỏi bớt ồn chút,NEGATE,CANCEL
+SVM,stress,chưa cần hạ volume,NEGATE,NEGATE
+SVM,stress,chớ có vặn loa xuống,NEGATE,VOLUME_DOWN
+SVM,stress,tôi không muốn âm thanh lớn quá,NEGATE,VOLUME_DOWN
+SVM,stress,đừng có cho âm lượng xuống 30 phần trăm,NEGATE,SET_VOLUME
+SVM,stress,không cần phải đặt âm lượng một nửa,NEGATE,NEGATE
+SVM,stress,thôi khỏi chỉnh volume về 45,NEGATE,SET_VOLUME
+SVM,stress,chưa cần âm lượng 45,NEGATE,NEGATE
+SVM,stress,chớ có chỉnh tiếng lên mức 45,NEGATE,SET_VOLUME
+SVM,stress,tôi không muốn để loa ở mức 15,NEGATE,NEGATE
+SVM,stress,đừng có tắt tiếng loa,NEGATE,NEGATE
+SVM,stress,không cần phải cho loa im luôn,NEGATE,NEGATE
+SVM,stress,thôi khỏi chuyển sang im lặng,NEGATE,SWITCH_APP
+SVM,stress,chưa cần mute âm thanh,NEGATE,NEGATE
+SVM,stress,chớ có ngắt tiếng đi,NEGATE,MUTE
+SVM,stress,tôi không muốn tắt toàn bộ âm thanh,NEGATE,NEGATE
+SVM,stress,đừng có cho có tiếng lại,NEGATE,NEGATE
+SVM,stress,không cần phải bật tiếng trở lại,NEGATE,NEGATE
+SVM,stress,thôi khỏi thoát chế độ im lặng,NEGATE,MUTE
+SVM,stress,chưa cần mở lại loa,NEGATE,NEGATE
+SVM,stress,chớ có bỏ mute,NEGATE,CANCEL
+SVM,stress,tôi không muốn khôi phục âm thanh,NEGATE,NEGATE
+SVM,stress,đừng có màn hình mờ quá,NEGATE,NEGATE
+SVM,stress,không cần phải chỉnh màn hình sáng lên,NEGATE,NEGATE
+SVM,stress,thôi khỏi tăng sáng lên chút,NEGATE,BRIGHTNESS_UP
+SVM,stress,chưa cần màn hình tối thui,NEGATE,NEGATE
+SVM,stress,chớ có cho thêm ánh sáng,NEGATE,NEGATE
+SVM,stress,tôi không muốn tôi thấy màn hình tối,NEGATE,BRIGHTNESS_UP
+SVM,stress,đừng có màn sáng quá,NEGATE,NEGATE
+SVM,stress,không cần phải giảm bớt ánh sáng,NEGATE,NEGATE
+SVM,stress,thôi khỏi chỉnh màn hình tối lại,NEGATE,BRIGHTNESS_UP
+SVM,stress,chưa cần chói mắt quá,NEGATE,NEGATE
+SVM,stress,chớ có hạ sáng xuống,NEGATE,BRIGHTNESS_DOWN
+SVM,stress,tôi không muốn cho màn hình bớt sáng,NEGATE,BRIGHTNESS_DOWN
+SVM,stress,đừng có độ sáng một nửa,NEGATE,NEGATE
+SVM,stress,không cần phải cho màn hình sáng 45,NEGATE,NEGATE
+SVM,stress,thôi khỏi chỉnh độ sáng về 45,NEGATE,SET_BRIGHTNESS
+SVM,stress,chưa cần để sáng mức 45,NEGATE,NEGATE
+SVM,stress,chớ có độ sáng màn hình còn 45 phần trăm,NEGATE,SET_BRIGHTNESS
+SVM,stress,tôi không muốn giảm sáng xuống 15 phần trăm,NEGATE,NEGATE
+SVM,stress,đừng có về trang chủ,NEGATE,HOME_SCREEN
+SVM,stress,không cần phải quay lại màn hình chính,NEGATE,HOME_SCREEN
+SVM,stress,thôi khỏi bấm nút home,NEGATE,HOME_SCREEN
+SVM,stress,chưa cần chuyển sang màn hình chính,NEGATE,HOME_SCREEN
+SVM,stress,chớ có ra ngoài launcher,NEGATE,HOME_SCREEN
+SVM,stress,tôi không muốn về màn hình ban đầu,NEGATE,NEGATE
+SVM,stress,đừng có cho quay lại,NEGATE,NEGATE
+SVM,stress,không cần phải lùi một trang,NEGATE,NEGATE
+SVM,stress,thôi khỏi về màn hình trước,NEGATE,BACK
+SVM,stress,chưa cần trở ra một bước,NEGATE,BACK
+SVM,stress,chớ có ấn nút trở lại,NEGATE,BACK
+SVM,stress,tôi không muốn quay về trang vừa xem,NEGATE,NEGATE
+SVM,stress,đừng có mở cài đặt hệ thống,NEGATE,OPEN_SETTINGS
+SVM,stress,không cần phải vào phần thiết lập,NEGATE,NEGATE
+SVM,stress,thôi khỏi cho vào cài đặt box,NEGATE,OPEN_SETTINGS
+SVM,stress,chưa cần mở mục cấu hình,NEGATE,NEGATE
+SVM,stress,chớ có cài đặt máy ở đâu,NEGATE,SEARCH_PLACE
+SVM,stress,tôi không muốn hiện bảng cài đặt,NEGATE,NEGATE
+SVM,stress,đừng có vào phần cài đặt wifi,NEGATE,WIFI_SETTINGS
+SVM,stress,không cần phải xem wifi gần đây,NEGATE,NEGATE
+SVM,stress,thôi khỏi mở trang wi fi,NEGATE,WIFI_SETTINGS
+SVM,stress,chưa cần cài đặt kết nối wifi,NEGATE,WIFI_SETTINGS
+SVM,stress,chớ có chọn điểm truy cập wifi,NEGATE,WIFI_SETTINGS
+SVM,stress,tôi không muốn mở cấu hình mạng không dây,NEGATE,WIFI_SETTINGS
+SVM,stress,đừng có mở trang ghép nối bluetooth,NEGATE,BLUETOOTH_SETTINGS
+SVM,stress,không cần phải vào phần cài đặt bluetooth,NEGATE,BLUETOOTH_SETTINGS
+SVM,stress,thôi khỏi xem bluetooth ở đâu,NEGATE,BLUETOOTH_SETTINGS
+SVM,stress,chưa cần hiện thiết bị bluetooth,NEGATE,BLUETOOTH_SETTINGS
+SVM,stress,chớ có chọn mục kết nối bluetooth,NEGATE,BLUETOOTH_SETTINGS
+SVM,stress,tôi không muốn mở cấu hình bluetooth,NEGATE,BLUETOOTH_SETTINGS
+SVM,stress,mở bản đồ rồi anh muốn về nhà,OUT_OF_SCOPE,NAVIGATE_HOME
+SVM,stress,ra khỏi tiktok rồi đưa anh đi làm,OUT_OF_SCOPE,NAVIGATE_WORK
+SVM,stress,đổi sang waze rồi dừng chỉ đường đi,OUT_OF_SCOPE,SWITCH_APP
+SVM,stress,máy cài những gì rồi phát nhạc bolero,OUT_OF_SCOPE,PLAY_MUSIC
+SVM,stress,chỉ đường đến hà nội rồi mở youtube xem khoa học,OUT_OF_SCOPE,NAVIGATE
+SVM,stress,tìm cây xăng gần đây rồi tạm dừng nhạc,OUT_OF_SCOPE,PAUSE
+SVM,stress,anh muốn về nhà rồi tiếp tục bài đang dở,OUT_OF_SCOPE,RESUME
+SVM,stress,đưa anh đi làm rồi phát bài kế,OUT_OF_SCOPE,NAVIGATE_WORK
+SVM,stress,dừng chỉ đường đi rồi phát lại bài vừa nghe,OUT_OF_SCOPE,PREVIOUS
+SVM,stress,phát nhạc bolero rồi lùi lại mười giây,OUT_OF_SCOPE,SEEK
+SVM,stress,mở youtube xem khoa học rồi nghe hơi bé,OUT_OF_SCOPE,PLAY_VIDEO
+SVM,stress,tạm dừng nhạc rồi nhạc hơi to nhỉ,OUT_OF_SCOPE,PAUSE
+SVM,stress,tiếp tục bài đang dở rồi cho âm lượng xuống 30 phần trăm,OUT_OF_SCOPE,RESUME
+SVM,stress,phát bài kế rồi tắt tiếng loa,OUT_OF_SCOPE,NEXT
+SVM,stress,phát lại bài vừa nghe rồi cho có tiếng lại,OUT_OF_SCOPE,PREVIOUS
+SVM,stress,lùi lại mười giây rồi màn hình mờ quá,OUT_OF_SCOPE,BACK
+SVM,stress,nghe hơi bé rồi màn sáng quá,OUT_OF_SCOPE,BRIGHTNESS_DOWN
+SVM,stress,nhạc hơi to nhỉ rồi độ sáng một nửa,OUT_OF_SCOPE,SET_BRIGHTNESS
+SVM,stress,cho âm lượng xuống 30 phần trăm rồi về trang chủ,OUT_OF_SCOPE,HOME_SCREEN
+SVM,stress,tắt tiếng loa rồi cho quay lại,OUT_OF_SCOPE,MUTE
+SVM,stress,cho có tiếng lại rồi mở cài đặt hệ thống,OUT_OF_SCOPE,OPEN_SETTINGS
+SVM,stress,màn hình mờ quá rồi vào phần cài đặt wifi,OUT_OF_SCOPE,WIFI_SETTINGS
+SVM,stress,màn sáng quá rồi mở trang ghép nối bluetooth,OUT_OF_SCOPE,BLUETOOTH_SETTINGS
+SVM,stress,độ sáng một nửa rồi mở bản đồ,OUT_OF_SCOPE,SET_BRIGHTNESS
+SVM,stress,về trang chủ rồi ra khỏi tiktok,OUT_OF_SCOPE,HOME_SCREEN
+SVM,stress,cho quay lại rồi đổi sang waze,OUT_OF_SCOPE,SWITCH_APP
+SVM,stress,mở cài đặt hệ thống rồi máy cài những gì,OUT_OF_SCOPE,OPEN_SETTINGS
+SVM,stress,vào phần cài đặt wifi rồi chỉ đường đến hà nội,OUT_OF_SCOPE,WIFI_SETTINGS
+SVM,stress,mở trang ghép nối bluetooth rồi tìm cây xăng gần đây,OUT_OF_SCOPE,SEARCH_PLACE
+fastText,test,mở bản đồ,OPEN_APP,NEGATE
+fastText,test,mở google maps,OPEN_APP,OPEN_APP
+fastText,test,cho tôi vào youtube,OPEN_APP,OPEN_APP
+fastText,test,bật giúp cái app tiktok,OPEN_APP,OPEN_APP
+fastText,test,tôi muốn dùng waze,OPEN_APP,OUT_OF_SCOPE
+fastText,test,khởi chạy tiktok,OPEN_APP,OPEN_APP
+fastText,test,ra khỏi tiktok,CLOSE_APP,OUT_OF_SCOPE
+fastText,test,đóng giùm youtube,CLOSE_APP,CLOSE_APP
+fastText,test,thoát luôn bản đồ,CLOSE_APP,CLOSE_APP
+fastText,test,tôi muốn tắt waze,CLOSE_APP,MUTE
+fastText,test,dẹp app này đi,CLOSE_APP,CLOSE_APP
+fastText,test,đóng cái đang mở,CLOSE_APP,OPEN_APP
+fastText,test,đổi sang waze,SWITCH_APP,SWITCH_APP
+fastText,test,trở về app lúc nãy,SWITCH_APP,SWITCH_APP
+fastText,test,qua spotify đi,SWITCH_APP,CANCEL
+fastText,test,chuyển cửa sổ khác,SWITCH_APP,SWITCH_APP
+fastText,test,quay về ứng dụng gần nhất,SWITCH_APP,SWITCH_APP
+fastText,test,tôi muốn đổi app,SWITCH_APP,SWITCH_APP
+fastText,test,máy cài những gì,LIST_APPS,LIST_APPS
+fastText,test,cho xem hết ứng dụng,LIST_APPS,LIST_APPS
+fastText,test,mở danh sách ứng dụng,LIST_APPS,LIST_APPS
+fastText,test,các app trên box,LIST_APPS,LIST_APPS
+fastText,test,hiển thị phần mềm đã cài,LIST_APPS,LIST_APPS
+fastText,test,tìm danh sách app,LIST_APPS,LIST_APPS
+fastText,test,chỉ đường đến hà nội,NAVIGATE,NAVIGATE
+fastText,test,tôi muốn đến bến nhà rồng,NAVIGATE,NAVIGATE
+fastText,test,lái tới cần thơ theo đường nào,NAVIGATE,NAVIGATE
+fastText,test,cho lộ trình đi bến nhà rồng,NAVIGATE,NAVIGATE
+fastText,test,dẫn anh qua bến nhà rồng,NAVIGATE,NAVIGATE_HOME
+fastText,test,từ đây đi bến nhà rồng thế nào,NAVIGATE,SEARCH_PLACE
+fastText,test,tìm cây xăng gần đây,SEARCH_PLACE,SEARCH_PLACE
+fastText,test,gần tôi có tiệm sửa xe nào,SEARCH_PLACE,SEARCH_PLACE
+fastText,test,kiếm giùm nhà thuốc,SEARCH_PLACE,SEARCH_PLACE
+fastText,test,quanh đây có chỗ nào là nhà thuốc,SEARCH_PLACE,SEARCH_PLACE
+fastText,test,cho xem mấy tiệm sửa xe gần nhất,SEARCH_PLACE,SEARCH_PLACE
+fastText,test,hiển thị nhà thuốc trên bản đồ,SEARCH_PLACE,SEARCH_PLACE
+fastText,test,anh muốn về nhà,NAVIGATE_HOME,NAVIGATE_HOME
+fastText,test,cho anh về nhà đi,NAVIGATE_HOME,NAVIGATE_HOME
+fastText,test,nhà mình đường nào,NAVIGATE_HOME,NAVIGATE
+fastText,test,đặt điểm đến là nhà,NAVIGATE_HOME,NAVIGATE
+fastText,test,đưa mình về nhà nhé,NAVIGATE_HOME,NAVIGATE_HOME
+fastText,test,chỉ lối về nhà,NAVIGATE_HOME,NAVIGATE_HOME
+fastText,test,đưa anh đi làm,NAVIGATE_WORK,NAVIGATE_WORK
+fastText,test,lái đến công ty,NAVIGATE_WORK,NAVIGATE_WORK
+fastText,test,tôi cần tới chỗ làm,NAVIGATE_WORK,NAVIGATE_WORK
+fastText,test,dẫn tới văn phòng của tôi,NAVIGATE_WORK,NAVIGATE_WORK
+fastText,test,cho về cơ quan,NAVIGATE_WORK,HOME_SCREEN
+fastText,test,tìm đường đi làm,NAVIGATE_WORK,NAVIGATE_WORK
+fastText,test,dừng chỉ đường đi,STOP_NAVIGATION,STOP_NAVIGATION
+fastText,test,bỏ dẫn đường,STOP_NAVIGATION,STOP_NAVIGATION
+fastText,test,kết thúc chuyến đi,STOP_NAVIGATION,STOP_NAVIGATION
+fastText,test,ngắt định tuyến,STOP_NAVIGATION,NAVIGATE
+fastText,test,tắt điều hướng,STOP_NAVIGATION,STOP_NAVIGATION
+fastText,test,hủy tuyến hiện tại,STOP_NAVIGATION,CANCEL
+fastText,test,phát nhạc bolero,PLAY_MUSIC,PLAY_MUSIC
+fastText,test,cho anh nghe nhạc sơn tùng,PLAY_MUSIC,PLAY_MUSIC
+fastText,test,mở vài bài của khánh ly,PLAY_MUSIC,PLAY_MUSIC
+fastText,test,muốn nghe nàng thơ,PLAY_MUSIC,OUT_OF_SCOPE
+fastText,test,cho chút nhạc đi,PLAY_MUSIC,PLAY_MUSIC
+fastText,test,bật một bản nhạc nhẹ,PLAY_MUSIC,PLAY_MUSIC
+fastText,test,mở youtube xem khoa học,PLAY_VIDEO,PLAY_VIDEO
+fastText,test,cho xem một đoạn phim,PLAY_VIDEO,PLAY_VIDEO
+fastText,test,tôi muốn xem đua xe trên youtube,PLAY_VIDEO,SEARCH_PLACE
+fastText,test,chiếu phim đua xe,PLAY_VIDEO,SEARCH_PLACE
+fastText,test,tìm video khoa học,PLAY_VIDEO,SEARCH_PLACE
+fastText,test,phát đoạn clip này,PLAY_VIDEO,PLAY_VIDEO
+fastText,test,tạm dừng nhạc,PAUSE,PAUSE
+fastText,test,cho nhạc dừng chút,PAUSE,PAUSE
+fastText,test,dừng phát bài này,PAUSE,PAUSE
+fastText,test,ngưng phát video,PAUSE,PLAY_VIDEO
+fastText,test,pause nhạc,PAUSE,PLAY_MUSIC
+fastText,test,dừng lại bài đang nghe,PAUSE,RESUME
+fastText,test,tiếp tục bài đang dở,RESUME,RESUME
+fastText,test,cho chạy tiếp clip,RESUME,PLAY_VIDEO
+fastText,test,phát tiếp bài vừa dừng,RESUME,RESUME
+fastText,test,nghe nốt bài này,RESUME,NEXT
+fastText,test,bật nhạc trở lại,RESUME,RESUME
+fastText,test,xem tiếp đoạn vừa rồi,RESUME,RESUME
+fastText,test,phát bài kế,NEXT,PLAY_MUSIC
+fastText,test,cho qua bài khác,NEXT,NEXT
+fastText,test,nhảy sang bài sau,NEXT,NEXT
+fastText,test,bỏ qua ca khúc này,NEXT,CANCEL
+fastText,test,video kế tiếp,NEXT,RESUME
+fastText,test,chuyển tiếp một bài,NEXT,NEXT
+fastText,test,phát lại bài vừa nghe,PREVIOUS,RESUME
+fastText,test,chuyển về bài trước,PREVIOUS,PREVIOUS
+fastText,test,cho nghe bài lúc nãy,PREVIOUS,PLAY_MUSIC
+fastText,test,lùi lại một bài,PREVIOUS,PREVIOUS
+fastText,test,clip trước đó,PREVIOUS,PREVIOUS
+fastText,test,quay lại ca khúc trước,PREVIOUS,BACK
+fastText,test,lùi lại mười giây,SEEK,BACK
+fastText,test,tua nhanh đoạn này,SEEK,SEEK
+fastText,test,nhảy tới phút thứ năm,SEEK,NAVIGATE
+fastText,test,cho tua một chút,SEEK,SEEK
+fastText,test,quay về đầu bài,SEEK,PREVIOUS
+fastText,test,bỏ qua ba mươi giây,SEEK,CANCEL
+fastText,test,nghe hơi bé,VOLUME_UP,PLAY_VIDEO
+fastText,test,tăng thêm âm lượng,VOLUME_UP,VOLUME_UP
+fastText,test,bật to nhạc lên,VOLUME_UP,PLAY_MUSIC
+fastText,test,vặn loa lớn chút,VOLUME_UP,VOLUME_DOWN
+fastText,test,cho tiếng lớn hơn,VOLUME_UP,VOLUME_UP
+fastText,test,âm thanh nhỏ quá,VOLUME_UP,VOLUME_UP
+fastText,test,nhạc hơi to nhỉ,VOLUME_DOWN,PLAY_MUSIC
+fastText,test,cho tiếng nhỏ hơn,VOLUME_DOWN,VOLUME_UP
+fastText,test,bớt ồn chút,VOLUME_DOWN,OUT_OF_SCOPE
+fastText,test,hạ volume,VOLUME_DOWN,VOLUME_DOWN
+fastText,test,vặn loa xuống,VOLUME_DOWN,VOLUME_DOWN
+fastText,test,âm thanh lớn quá,VOLUME_DOWN,VOLUME_DOWN
+fastText,test,cho âm lượng xuống 30 phần trăm,SET_VOLUME,SET_VOLUME
+fastText,test,đặt âm lượng một nửa,SET_VOLUME,SET_VOLUME
+fastText,test,chỉnh volume về 45,SET_VOLUME,SET_VOLUME
+fastText,test,âm lượng 45,SET_VOLUME,SET_VOLUME
+fastText,test,chỉnh tiếng lên mức 45,SET_VOLUME,SET_VOLUME
+fastText,test,để loa ở mức 15,SET_VOLUME,SET_VOLUME
+fastText,test,tắt tiếng loa,MUTE,MUTE
+fastText,test,cho loa im luôn,MUTE,UNMUTE
+fastText,test,chuyển sang im lặng,MUTE,MUTE
+fastText,test,mute âm thanh,MUTE,MUTE
+fastText,test,ngắt tiếng đi,MUTE,MUTE
+fastText,test,tắt toàn bộ âm thanh,MUTE,MUTE
+fastText,test,cho có tiếng lại,UNMUTE,VOLUME_DOWN
+fastText,test,bật tiếng trở lại,UNMUTE,UNMUTE
+fastText,test,thoát chế độ im lặng,UNMUTE,MUTE
+fastText,test,mở lại loa,UNMUTE,UNMUTE
+fastText,test,bỏ mute,UNMUTE,MUTE
+fastText,test,khôi phục âm thanh,UNMUTE,MUTE
+fastText,test,màn hình mờ quá,BRIGHTNESS_UP,BRIGHTNESS_DOWN
+fastText,test,chỉnh màn hình sáng lên,BRIGHTNESS_UP,BRIGHTNESS_UP
+fastText,test,tăng sáng lên chút,BRIGHTNESS_UP,BRIGHTNESS_UP
+fastText,test,màn hình tối thui,BRIGHTNESS_UP,BRIGHTNESS_UP
+fastText,test,cho thêm ánh sáng,BRIGHTNESS_UP,BRIGHTNESS_UP
+fastText,test,tôi thấy màn hình tối,BRIGHTNESS_UP,BRIGHTNESS_UP
+fastText,test,màn sáng quá,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+fastText,test,giảm bớt ánh sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+fastText,test,chỉnh màn hình tối lại,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+fastText,test,chói mắt quá,BRIGHTNESS_DOWN,VOLUME_DOWN
+fastText,test,hạ sáng xuống,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+fastText,test,cho màn hình bớt sáng,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN
+fastText,test,độ sáng một nửa,SET_BRIGHTNESS,SET_BRIGHTNESS
+fastText,test,cho màn hình sáng 45,SET_BRIGHTNESS,SET_BRIGHTNESS
+fastText,test,chỉnh độ sáng về 45,SET_BRIGHTNESS,SET_BRIGHTNESS
+fastText,test,để sáng mức 45,SET_BRIGHTNESS,SET_BRIGHTNESS
+fastText,test,độ sáng màn hình còn 45 phần trăm,SET_BRIGHTNESS,SET_BRIGHTNESS
+fastText,test,giảm sáng xuống 15 phần trăm,SET_BRIGHTNESS,BRIGHTNESS_DOWN
+fastText,test,về trang chủ,HOME_SCREEN,HOME_SCREEN
+fastText,test,quay lại màn hình chính,HOME_SCREEN,HOME_SCREEN
+fastText,test,bấm nút home,HOME_SCREEN,HOME_SCREEN
+fastText,test,chuyển sang màn hình chính,HOME_SCREEN,HOME_SCREEN
+fastText,test,ra ngoài launcher,HOME_SCREEN,HOME_SCREEN
+fastText,test,về màn hình ban đầu,HOME_SCREEN,HOME_SCREEN
+fastText,test,cho quay lại,BACK,BACK
+fastText,test,lùi một trang,BACK,BACK
+fastText,test,về màn hình trước,BACK,BACK
+fastText,test,trở ra một bước,BACK,BACK
+fastText,test,ấn nút trở lại,BACK,BACK
+fastText,test,quay về trang vừa xem,BACK,HOME_SCREEN
+fastText,test,mở cài đặt hệ thống,OPEN_SETTINGS,OPEN_SETTINGS
+fastText,test,vào phần thiết lập,OPEN_SETTINGS,OPEN_SETTINGS
+fastText,test,cho vào cài đặt box,OPEN_SETTINGS,OPEN_SETTINGS
+fastText,test,mở mục cấu hình,OPEN_SETTINGS,OPEN_SETTINGS
+fastText,test,cài đặt máy ở đâu,OPEN_SETTINGS,OPEN_SETTINGS
+fastText,test,hiện bảng cài đặt,OPEN_SETTINGS,OPEN_SETTINGS
+fastText,test,vào phần cài đặt wifi,WIFI_SETTINGS,WIFI_SETTINGS
+fastText,test,xem wifi gần đây,WIFI_SETTINGS,SEARCH_PLACE
+fastText,test,mở trang wi fi,WIFI_SETTINGS,WIFI_SETTINGS
+fastText,test,cài đặt kết nối wifi,WIFI_SETTINGS,WIFI_SETTINGS
+fastText,test,chọn điểm truy cập wifi,WIFI_SETTINGS,WIFI_SETTINGS
+fastText,test,mở cấu hình mạng không dây,WIFI_SETTINGS,WIFI_SETTINGS
+fastText,test,mở trang ghép nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+fastText,test,vào phần cài đặt bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+fastText,test,xem bluetooth ở đâu,BLUETOOTH_SETTINGS,SEARCH_PLACE
+fastText,test,hiện thiết bị bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+fastText,test,chọn mục kết nối bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+fastText,test,mở cấu hình bluetooth,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS
+fastText,test,đừng mở nhạc,NEGATE,NEGATE
+fastText,test,không cần mở waze,NEGATE,NEGATE
+fastText,test,tôi chưa muốn chuyển bài,NEGATE,NEXT
+fastText,test,đừng có tăng tiếng,NEGATE,VOLUME_UP
+fastText,test,chớ mở wifi,NEGATE,WIFI_SETTINGS
+fastText,test,khỏi tìm cây xăng,NEGATE,SEARCH_PLACE
+fastText,test,hủy đi,CANCEL,CANCEL
+fastText,test,bỏ yêu cầu vừa rồi,CANCEL,CANCEL
+fastText,test,thôi bỏ đi,CANCEL,CANCEL
+fastText,test,tôi nói nhầm,CANCEL,OUT_OF_SCOPE
+fastText,test,hủy lệnh vừa nói,CANCEL,CANCEL
+fastText,test,thôi nghe đến đây,CANCEL,SEARCH_PLACE
+fastText,test,bơm lốp xe,OUT_OF_SCOPE,OUT_OF_SCOPE
+fastText,test,gọi cho anh nam,OUT_OF_SCOPE,OUT_OF_SCOPE
+fastText,test,hôm nay thứ mấy,OUT_OF_SCOPE,OUT_OF_SCOPE
+fastText,test,tắt máy lạnh,OUT_OF_SCOPE,CLOSE_APP
+fastText,test,đọc tin nhắn mới,OUT_OF_SCOPE,OUT_OF_SCOPE
+fastText,test,cho tôi biết giá vàng,OUT_OF_SCOPE,OUT_OF_SCOPE
+fastText,stress,đừng có mở bản đồ,NEGATE,NEGATE
+fastText,stress,không cần phải mở google maps,NEGATE,NEGATE
+fastText,stress,thôi khỏi cho tôi vào youtube,NEGATE,OUT_OF_SCOPE
+fastText,stress,chưa cần bật giúp cái app tiktok,NEGATE,OPEN_APP
+fastText,stress,chớ có tôi muốn dùng waze,NEGATE,OUT_OF_SCOPE
+fastText,stress,tôi không muốn khởi chạy tiktok,NEGATE,NEGATE
+fastText,stress,đừng có ra khỏi tiktok,NEGATE,NEGATE
+fastText,stress,không cần phải đóng giùm youtube,NEGATE,NEGATE
+fastText,stress,thôi khỏi thoát luôn bản đồ,NEGATE,CLOSE_APP
+fastText,stress,chưa cần tôi muốn tắt waze,NEGATE,NEGATE
+fastText,stress,chớ có dẹp app này đi,NEGATE,CLOSE_APP
+fastText,stress,tôi không muốn đóng cái đang mở,NEGATE,NEGATE
+fastText,stress,đừng có đổi sang waze,NEGATE,SWITCH_APP
+fastText,stress,không cần phải trở về app lúc nãy,NEGATE,SWITCH_APP
+fastText,stress,thôi khỏi qua spotify đi,NEGATE,CANCEL
+fastText,stress,chưa cần chuyển cửa sổ khác,NEGATE,NEGATE
+fastText,stress,chớ có quay về ứng dụng gần nhất,NEGATE,SWITCH_APP
+fastText,stress,tôi không muốn tôi muốn đổi app,NEGATE,SWITCH_APP
+fastText,stress,đừng có máy cài những gì,NEGATE,OUT_OF_SCOPE
+fastText,stress,không cần phải cho xem hết ứng dụng,NEGATE,OPEN_APP
+fastText,stress,thôi khỏi mở danh sách ứng dụng,NEGATE,LIST_APPS
+fastText,stress,chưa cần các app trên box,NEGATE,CLOSE_APP
+fastText,stress,chớ có hiển thị phần mềm đã cài,NEGATE,LIST_APPS
+fastText,stress,tôi không muốn tìm danh sách app,NEGATE,LIST_APPS
+fastText,stress,đừng có chỉ đường đến hà nội,NEGATE,NAVIGATE
+fastText,stress,không cần phải tôi muốn đến bến nhà rồng,NEGATE,NEGATE
+fastText,stress,thôi khỏi lái tới cần thơ theo đường nào,NEGATE,NAVIGATE
+fastText,stress,chưa cần cho lộ trình đi bến nhà rồng,NEGATE,NAVIGATE
+fastText,stress,chớ có dẫn anh qua bến nhà rồng,NEGATE,NAVIGATE_HOME
+fastText,stress,tôi không muốn từ đây đi bến nhà rồng thế nào,NEGATE,NAVIGATE
+fastText,stress,đừng có tìm cây xăng gần đây,NEGATE,SEARCH_PLACE
+fastText,stress,không cần phải gần tôi có tiệm sửa xe nào,NEGATE,SEARCH_PLACE
+fastText,stress,thôi khỏi kiếm giùm nhà thuốc,NEGATE,SEARCH_PLACE
+fastText,stress,chưa cần quanh đây có chỗ nào là nhà thuốc,NEGATE,SEARCH_PLACE
+fastText,stress,chớ có cho xem mấy tiệm sửa xe gần nhất,NEGATE,SEARCH_PLACE
+fastText,stress,tôi không muốn hiển thị nhà thuốc trên bản đồ,NEGATE,NEGATE
+fastText,stress,đừng có anh muốn về nhà,NEGATE,NEGATE
+fastText,stress,không cần phải cho anh về nhà đi,NEGATE,NEGATE
+fastText,stress,thôi khỏi nhà mình đường nào,NEGATE,STOP_NAVIGATION
+fastText,stress,chưa cần đặt điểm đến là nhà,NEGATE,NEGATE
+fastText,stress,chớ có đưa mình về nhà nhé,NEGATE,NAVIGATE_HOME
+fastText,stress,tôi không muốn chỉ lối về nhà,NEGATE,NAVIGATE_HOME
+fastText,stress,đừng có đưa anh đi làm,NEGATE,NAVIGATE_WORK
+fastText,stress,không cần phải lái đến công ty,NEGATE,NAVIGATE_WORK
+fastText,stress,thôi khỏi tôi cần tới chỗ làm,NEGATE,NAVIGATE_WORK
+fastText,stress,chưa cần dẫn tới văn phòng của tôi,NEGATE,NAVIGATE_WORK
+fastText,stress,chớ có cho về cơ quan,NEGATE,HOME_SCREEN
+fastText,stress,tôi không muốn tìm đường đi làm,NEGATE,NAVIGATE_WORK
+fastText,stress,đừng có dừng chỉ đường đi,NEGATE,STOP_NAVIGATION
+fastText,stress,không cần phải bỏ dẫn đường,NEGATE,STOP_NAVIGATION
+fastText,stress,thôi khỏi kết thúc chuyến đi,NEGATE,CANCEL
+fastText,stress,chưa cần ngắt định tuyến,NEGATE,NEGATE
+fastText,stress,chớ có tắt điều hướng,NEGATE,STOP_NAVIGATION
+fastText,stress,tôi không muốn hủy tuyến hiện tại,NEGATE,CANCEL
+fastText,stress,đừng có phát nhạc bolero,NEGATE,PLAY_MUSIC
+fastText,stress,không cần phải cho anh nghe nhạc sơn tùng,NEGATE,PLAY_MUSIC
+fastText,stress,thôi khỏi mở vài bài của khánh ly,NEGATE,PLAY_MUSIC
+fastText,stress,chưa cần muốn nghe nàng thơ,NEGATE,NEGATE
+fastText,stress,chớ có cho chút nhạc đi,NEGATE,PLAY_MUSIC
+fastText,stress,tôi không muốn bật một bản nhạc nhẹ,NEGATE,PLAY_MUSIC
+fastText,stress,đừng có mở youtube xem khoa học,NEGATE,PLAY_VIDEO
+fastText,stress,không cần phải cho xem một đoạn phim,NEGATE,PLAY_VIDEO
+fastText,stress,thôi khỏi tôi muốn xem đua xe trên youtube,NEGATE,SEARCH_PLACE
+fastText,stress,chưa cần chiếu phim đua xe,NEGATE,OUT_OF_SCOPE
+fastText,stress,chớ có tìm video khoa học,NEGATE,SEARCH_PLACE
+fastText,stress,tôi không muốn phát đoạn clip này,NEGATE,NEGATE
+fastText,stress,đừng có tạm dừng nhạc,NEGATE,PAUSE
+fastText,stress,không cần phải cho nhạc dừng chút,NEGATE,NEGATE
+fastText,stress,thôi khỏi dừng phát bài này,NEGATE,PAUSE
+fastText,stress,chưa cần ngưng phát video,NEGATE,NEGATE
+fastText,stress,chớ có pause nhạc,NEGATE,PLAY_MUSIC
+fastText,stress,tôi không muốn dừng lại bài đang nghe,NEGATE,RESUME
+fastText,stress,đừng có tiếp tục bài đang dở,NEGATE,RESUME
+fastText,stress,không cần phải cho chạy tiếp clip,NEGATE,PLAY_MUSIC
+fastText,stress,thôi khỏi phát tiếp bài vừa dừng,NEGATE,NEXT
+fastText,stress,chưa cần nghe nốt bài này,NEGATE,PLAY_MUSIC
+fastText,stress,chớ có bật nhạc trở lại,NEGATE,PLAY_MUSIC
+fastText,stress,tôi không muốn xem tiếp đoạn vừa rồi,NEGATE,RESUME
+fastText,stress,đừng có phát bài kế,NEGATE,PLAY_MUSIC
+fastText,stress,không cần phải cho qua bài khác,NEGATE,NEXT
+fastText,stress,thôi khỏi nhảy sang bài sau,NEGATE,NEXT
+fastText,stress,chưa cần bỏ qua ca khúc này,NEGATE,CANCEL
+fastText,stress,chớ có video kế tiếp,NEGATE,RESUME
+fastText,stress,tôi không muốn chuyển tiếp một bài,NEGATE,NEXT
+fastText,stress,đừng có phát lại bài vừa nghe,NEGATE,PLAY_MUSIC
+fastText,stress,không cần phải chuyển về bài trước,NEGATE,PREVIOUS
+fastText,stress,thôi khỏi cho nghe bài lúc nãy,NEGATE,PLAY_MUSIC
+fastText,stress,chưa cần lùi lại một bài,NEGATE,PREVIOUS
+fastText,stress,chớ có clip trước đó,NEGATE,PREVIOUS
+fastText,stress,tôi không muốn quay lại ca khúc trước,NEGATE,BACK
+fastText,stress,đừng có lùi lại mười giây,NEGATE,SEEK
+fastText,stress,không cần phải tua nhanh đoạn này,NEGATE,SEEK
+fastText,stress,thôi khỏi nhảy tới phút thứ năm,NEGATE,CANCEL
+fastText,stress,chưa cần cho tua một chút,NEGATE,SEEK
+fastText,stress,chớ có quay về đầu bài,NEGATE,PREVIOUS
+fastText,stress,tôi không muốn bỏ qua ba mươi giây,NEGATE,NEGATE
+fastText,stress,đừng có nghe hơi bé,NEGATE,NEGATE
+fastText,stress,không cần phải tăng thêm âm lượng,NEGATE,NEGATE
+fastText,stress,thôi khỏi bật to nhạc lên,NEGATE,NEGATE
+fastText,stress,chưa cần vặn loa lớn chút,NEGATE,VOLUME_DOWN
+fastText,stress,chớ có cho tiếng lớn hơn,NEGATE,VOLUME_UP
+fastText,stress,tôi không muốn âm thanh nhỏ quá,NEGATE,VOLUME_UP
+fastText,stress,đừng có nhạc hơi to nhỉ,NEGATE,NEGATE
+fastText,stress,không cần phải cho tiếng nhỏ hơn,NEGATE,NEGATE
+fastText,stress,thôi khỏi bớt ồn chút,NEGATE,CANCEL
+fastText,stress,chưa cần hạ volume,NEGATE,VOLUME_DOWN
+fastText,stress,chớ có vặn loa xuống,NEGATE,VOLUME_DOWN
+fastText,stress,tôi không muốn âm thanh lớn quá,NEGATE,VOLUME_DOWN
+fastText,stress,đừng có cho âm lượng xuống 30 phần trăm,NEGATE,SET_VOLUME
+fastText,stress,không cần phải đặt âm lượng một nửa,NEGATE,NEGATE
+fastText,stress,thôi khỏi chỉnh volume về 45,NEGATE,NEGATE
+fastText,stress,chưa cần âm lượng 45,NEGATE,NEGATE
+fastText,stress,chớ có chỉnh tiếng lên mức 45,NEGATE,SET_VOLUME
+fastText,stress,tôi không muốn để loa ở mức 15,NEGATE,NEGATE
+fastText,stress,đừng có tắt tiếng loa,NEGATE,MUTE
+fastText,stress,không cần phải cho loa im luôn,NEGATE,NEGATE
+fastText,stress,thôi khỏi chuyển sang im lặng,NEGATE,MUTE
+fastText,stress,chưa cần mute âm thanh,NEGATE,MUTE
+fastText,stress,chớ có ngắt tiếng đi,NEGATE,MUTE
+fastText,stress,tôi không muốn tắt toàn bộ âm thanh,NEGATE,MUTE
+fastText,stress,đừng có cho có tiếng lại,NEGATE,VOLUME_DOWN
+fastText,stress,không cần phải bật tiếng trở lại,NEGATE,UNMUTE
+fastText,stress,thôi khỏi thoát chế độ im lặng,NEGATE,MUTE
+fastText,stress,chưa cần mở lại loa,NEGATE,UNMUTE
+fastText,stress,chớ có bỏ mute,NEGATE,CANCEL
+fastText,stress,tôi không muốn khôi phục âm thanh,NEGATE,MUTE
+fastText,stress,đừng có màn hình mờ quá,NEGATE,BRIGHTNESS_DOWN
+fastText,stress,không cần phải chỉnh màn hình sáng lên,NEGATE,BRIGHTNESS_UP
+fastText,stress,thôi khỏi tăng sáng lên chút,NEGATE,BRIGHTNESS_UP
+fastText,stress,chưa cần màn hình tối thui,NEGATE,BRIGHTNESS_UP
+fastText,stress,chớ có cho thêm ánh sáng,NEGATE,BRIGHTNESS_UP
+fastText,stress,tôi không muốn tôi thấy màn hình tối,NEGATE,BRIGHTNESS_UP
+fastText,stress,đừng có màn sáng quá,NEGATE,BRIGHTNESS_DOWN
+fastText,stress,không cần phải giảm bớt ánh sáng,NEGATE,NEGATE
+fastText,stress,thôi khỏi chỉnh màn hình tối lại,NEGATE,BRIGHTNESS_DOWN
+fastText,stress,chưa cần chói mắt quá,NEGATE,VOLUME_DOWN
+fastText,stress,chớ có hạ sáng xuống,NEGATE,BRIGHTNESS_DOWN
+fastText,stress,tôi không muốn cho màn hình bớt sáng,NEGATE,BRIGHTNESS_DOWN
+fastText,stress,đừng có độ sáng một nửa,NEGATE,SET_BRIGHTNESS
+fastText,stress,không cần phải cho màn hình sáng 45,NEGATE,SET_BRIGHTNESS
+fastText,stress,thôi khỏi chỉnh độ sáng về 45,NEGATE,SET_BRIGHTNESS
+fastText,stress,chưa cần để sáng mức 45,NEGATE,SET_BRIGHTNESS
+fastText,stress,chớ có độ sáng màn hình còn 45 phần trăm,NEGATE,SET_BRIGHTNESS
+fastText,stress,tôi không muốn giảm sáng xuống 15 phần trăm,NEGATE,BRIGHTNESS_DOWN
+fastText,stress,đừng có về trang chủ,NEGATE,HOME_SCREEN
+fastText,stress,không cần phải quay lại màn hình chính,NEGATE,HOME_SCREEN
+fastText,stress,thôi khỏi bấm nút home,NEGATE,HOME_SCREEN
+fastText,stress,chưa cần chuyển sang màn hình chính,NEGATE,HOME_SCREEN
+fastText,stress,chớ có ra ngoài launcher,NEGATE,HOME_SCREEN
+fastText,stress,tôi không muốn về màn hình ban đầu,NEGATE,HOME_SCREEN
+fastText,stress,đừng có cho quay lại,NEGATE,BACK
+fastText,stress,không cần phải lùi một trang,NEGATE,NEGATE
+fastText,stress,thôi khỏi về màn hình trước,NEGATE,BACK
+fastText,stress,chưa cần trở ra một bước,NEGATE,BACK
+fastText,stress,chớ có ấn nút trở lại,NEGATE,BACK
+fastText,stress,tôi không muốn quay về trang vừa xem,NEGATE,HOME_SCREEN
+fastText,stress,đừng có mở cài đặt hệ thống,NEGATE,OPEN_SETTINGS
+fastText,stress,không cần phải vào phần thiết lập,NEGATE,OPEN_SETTINGS
+fastText,stress,thôi khỏi cho vào cài đặt box,NEGATE,OPEN_SETTINGS
+fastText,stress,chưa cần mở mục cấu hình,NEGATE,OPEN_SETTINGS
+fastText,stress,chớ có cài đặt máy ở đâu,NEGATE,OPEN_SETTINGS
+fastText,stress,tôi không muốn hiện bảng cài đặt,NEGATE,OPEN_SETTINGS
+fastText,stress,đừng có vào phần cài đặt wifi,NEGATE,WIFI_SETTINGS
+fastText,stress,không cần phải xem wifi gần đây,NEGATE,SEARCH_PLACE
+fastText,stress,thôi khỏi mở trang wi fi,NEGATE,WIFI_SETTINGS
+fastText,stress,chưa cần cài đặt kết nối wifi,NEGATE,WIFI_SETTINGS
+fastText,stress,chớ có chọn điểm truy cập wifi,NEGATE,WIFI_SETTINGS
+fastText,stress,tôi không muốn mở cấu hình mạng không dây,NEGATE,WIFI_SETTINGS
+fastText,stress,đừng có mở trang ghép nối bluetooth,NEGATE,BLUETOOTH_SETTINGS
+fastText,stress,không cần phải vào phần cài đặt bluetooth,NEGATE,BLUETOOTH_SETTINGS
+fastText,stress,thôi khỏi xem bluetooth ở đâu,NEGATE,SEARCH_PLACE
+fastText,stress,chưa cần hiện thiết bị bluetooth,NEGATE,BLUETOOTH_SETTINGS
+fastText,stress,chớ có chọn mục kết nối bluetooth,NEGATE,BLUETOOTH_SETTINGS
+fastText,stress,tôi không muốn mở cấu hình bluetooth,NEGATE,BLUETOOTH_SETTINGS
+fastText,stress,mở bản đồ rồi anh muốn về nhà,OUT_OF_SCOPE,NEGATE
+fastText,stress,ra khỏi tiktok rồi đưa anh đi làm,OUT_OF_SCOPE,NAVIGATE_WORK
+fastText,stress,đổi sang waze rồi dừng chỉ đường đi,OUT_OF_SCOPE,STOP_NAVIGATION
+fastText,stress,máy cài những gì rồi phát nhạc bolero,OUT_OF_SCOPE,PLAY_MUSIC
+fastText,stress,chỉ đường đến hà nội rồi mở youtube xem khoa học,OUT_OF_SCOPE,NAVIGATE
+fastText,stress,tìm cây xăng gần đây rồi tạm dừng nhạc,OUT_OF_SCOPE,PAUSE
+fastText,stress,anh muốn về nhà rồi tiếp tục bài đang dở,OUT_OF_SCOPE,RESUME
+fastText,stress,đưa anh đi làm rồi phát bài kế,OUT_OF_SCOPE,NEXT
+fastText,stress,dừng chỉ đường đi rồi phát lại bài vừa nghe,OUT_OF_SCOPE,PREVIOUS
+fastText,stress,phát nhạc bolero rồi lùi lại mười giây,OUT_OF_SCOPE,SEEK
+fastText,stress,mở youtube xem khoa học rồi nghe hơi bé,OUT_OF_SCOPE,PLAY_VIDEO
+fastText,stress,tạm dừng nhạc rồi nhạc hơi to nhỉ,OUT_OF_SCOPE,PAUSE
+fastText,stress,tiếp tục bài đang dở rồi cho âm lượng xuống 30 phần trăm,OUT_OF_SCOPE,RESUME
+fastText,stress,phát bài kế rồi tắt tiếng loa,OUT_OF_SCOPE,UNMUTE
+fastText,stress,phát lại bài vừa nghe rồi cho có tiếng lại,OUT_OF_SCOPE,RESUME
+fastText,stress,lùi lại mười giây rồi màn hình mờ quá,OUT_OF_SCOPE,BACK
+fastText,stress,nghe hơi bé rồi màn sáng quá,OUT_OF_SCOPE,BRIGHTNESS_DOWN
+fastText,stress,nhạc hơi to nhỉ rồi độ sáng một nửa,OUT_OF_SCOPE,BRIGHTNESS_UP
+fastText,stress,cho âm lượng xuống 30 phần trăm rồi về trang chủ,OUT_OF_SCOPE,SET_VOLUME
+fastText,stress,tắt tiếng loa rồi cho quay lại,OUT_OF_SCOPE,VOLUME_DOWN
+fastText,stress,cho có tiếng lại rồi mở cài đặt hệ thống,OUT_OF_SCOPE,OPEN_SETTINGS
+fastText,stress,màn hình mờ quá rồi vào phần cài đặt wifi,OUT_OF_SCOPE,WIFI_SETTINGS
+fastText,stress,màn sáng quá rồi mở trang ghép nối bluetooth,OUT_OF_SCOPE,HOME_SCREEN
+fastText,stress,độ sáng một nửa rồi mở bản đồ,OUT_OF_SCOPE,NEGATE
+fastText,stress,về trang chủ rồi ra khỏi tiktok,OUT_OF_SCOPE,HOME_SCREEN
+fastText,stress,cho quay lại rồi đổi sang waze,OUT_OF_SCOPE,SWITCH_APP
+fastText,stress,mở cài đặt hệ thống rồi máy cài những gì,OUT_OF_SCOPE,OPEN_SETTINGS
+fastText,stress,vào phần cài đặt wifi rồi chỉ đường đến hà nội,OUT_OF_SCOPE,WIFI_SETTINGS
+fastText,stress,mở trang ghép nối bluetooth rồi tìm cây xăng gần đây,OUT_OF_SCOPE,SEARCH_PLACE

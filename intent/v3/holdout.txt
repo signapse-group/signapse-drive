@@ -1,0 +1,33 @@
+OPEN_APP|mở waze=waze|cho vô bản đồ coi|chạy youtube trên box|bật zalo cho mình xem
+CLOSE_APP|đóng telegram=telegram|thoát cái ứng dụng này giùm|cho ra khỏi youtube|tắt hẳn phần mềm đang chạy
+SWITCH_APP|chuyển qua telegram=telegram|quay sang ứng dụng vừa dùng|chuyển cửa sổ về chrome|đổi qua app lúc nãy đi em
+LIST_APPS|cho xin danh sách ứng dụng đang có|tôi cài phần mềm gì trên máy rồi|mở kho ứng dụng đã cài|xem thử có những app nào
+NAVIGATE|chỉ đường đến hải dương=hải dương|cho đi bến xe nước ngầm với|đến ngã tư sở bằng đường nào|tính tuyến từ đây tới đà lạt
+SEARCH_PLACE|tìm quán chay gần nhất=quán chay|chung quanh có trạm sạc nào|tra hộ địa điểm đổ xăng|chỗ rửa xe ở đâu nhỉ
+NAVIGATE_HOME|đưa xe trở về nhà đi|giờ muốn về nhà thì rẽ đâu|điểm cuối là nhà riêng|tìm đường từ đây về nhà mình
+NAVIGATE_WORK|tôi sắp trễ cho tới công ty đi|tính tuyến đến văn phòng|đưa mình đi làm với|đi cơ quan thì đi lối nào
+STOP_NAVIGATION|xin dừng định tuyến hiện tại|kết thúc hướng dẫn lái xe|hủy đường đi đang hiển thị|khép lại lộ trình này
+PLAY_MUSIC|mở bài mưa hồng=mưa hồng|cho bà xã nghe ít nhạc vàng|phát một ca khúc của mỹ linh|kiếm chút nhạc piano nghe
+PLAY_VIDEO|phát clip thể hình=thể hình|bật cho bé xem hoạt hình|cho coi đoạn video du lịch|xem phim ngắn trên youtube
+PAUSE|ngừng phát bài hát chút đi|dừng giúp video lại|để nhạc nghỉ một lát|tạm dừng cái đang nghe
+RESUME|tiếp tục phát đoạn dang dở|nghe tiếp từ khúc nãy|phim đang dừng mở lại đi|cho bài này chạy tiếp
+NEXT|đổi qua một ca khúc khác|sang clip tiếp theo giúp anh|bỏ qua bài nhạc hiện tại|chọn bài liền sau
+PREVIOUS|quay về bài ngay trước|phát lại ca khúc vừa rồi|video trước cái này cơ|chuyển lùi một bản nhạc
+SEEK|tua lùi 17 giây=-17s|tua lên 9 giây=+9s|nhảy qua hai phút|cho tua về đầu đoạn clip
+VOLUME_UP|loa nghe bé ghê|lớn thêm xíu nữa đi|tiếng nghe chưa đủ to|vặn âm lượng cao lên
+VOLUME_DOWN|hạ bớt tiếng nhạc|âm lượng to quá em ơi|vặn xuống một tí nghe ồn|giảm dùm độ lớn của loa
+SET_VOLUME|đặt âm lượng 23=23|chỉnh tiếng về năm mươi lăm=55|cho âm thanh mức 18=18|để volume ở 62=62
+MUTE|ngắt âm thanh giúp mình chút|cho im loa xíu|đưa máy vào chế độ im lặng|tôi cần tắt tiếng ngay
+UNMUTE|mở cho loa có tiếng lại|thoát im lặng cho tôi|gỡ chế độ mute|cho nghe tiếng trở lại
+BRIGHTNESS_UP|màn tối quá tăng thêm chút|nâng độ sáng cho dễ đọc|cho màn hình rõ hơn đang tối|tăng sáng đèn nền
+BRIGHTNESS_DOWN|đèn màn hình chói mắt quá|hạ ánh sáng một chút|giảm sáng giùm tôi|màn này sáng gắt quá
+SET_BRIGHTNESS|độ sáng 33=33|chỉnh đèn nền mức 59=59|cho sáng khoảng tám mươi lăm phần trăm=85|để độ sáng bốn mươi hai=42
+HOME_SCREEN|quay về màn hình gốc của box|về giao diện home đi|mở lại launcher chính|cho ra trang chủ android
+BACK|quay lại đúng một trang|nhấn back một lần|trở về bước vừa rồi|lùi về màn lúc nãy
+OPEN_SETTINGS|mở giùm trang cài đặt|muốn xem cấu hình android|cho truy cập thiết lập chung|vào mục tùy chỉnh hệ thống
+WIFI_SETTINGS|đưa tôi vào phần wifi|hiện các mạng wi fi đang có|xem cấu hình mạng không dây|cho chọn wifi khác
+BLUETOOTH_SETTINGS|xem mấy thiết bị bluetooth|cho vào phần ghép đôi bluetooth|truy cập cấu hình bluetooth|đưa tôi tới cài đặt bluetooth
+NEGATE|không cần chuyển bài nữa|đừng có mở youtube lên|chưa muốn đóng ứng dụng|chớ giảm tiếng của tôi
+CANCEL|hủy yêu cầu lúc nãy|tôi nói sai thôi bỏ qua|ngưng nghe lệnh của tôi|bỏ thao tác vừa chọn
+OUT_OF_SCOPE|gọi cho chị giúp em|trời trưa nay có nóng không|hạ cửa kính ghế trước|đọc thông báo điện thoại
+BLOCK|không cần bật lại nhạc|đừng có hạ âm lượng|khoan mở bản đồ|ngừng rồi bật lại loa|mở chrome và đóng zalo|tăng tiếng đồng thời giảm sáng|đặt âm lượng 250|chỉnh độ sáng 150 phần trăm|dung mo nhac|đừng cho xe về nhà|mở nắp bình xăng|nhạc hay đấy|tắt máy xe|mở nhạc hoặc mở youtube|tôi có nói mở nhạc đâu|làm ơn đừng dừng nhạc

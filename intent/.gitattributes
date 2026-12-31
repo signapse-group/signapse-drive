@@ -1,0 +1,4 @@
+*.csv text eol=lf
+*.bin binary
+*.f32 binary
+models/*.json -text

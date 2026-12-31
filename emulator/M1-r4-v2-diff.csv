@@ -1,0 +1,18 @@
+fixture,condition,group,cases,decoded,decodedWords,decodedErrors,exact,exactHeld,eligible,before,after,gained,lost,extraBefore,extraAfter,extraBeforePct,extraAfterPct,negativePromptsBefore,requiredPromptsBefore,negativePrompts,requiredPrompts,wrongAction,wrongSlot,falseActions,falseWake,bypass,lostIds,blockedIds,status
+vkyc-dev,original,negative,64,63,126,10,57,57,0,0,0,0,0,0,0,,,0,0,0,0,0,0,0,0,0,,,OK
+vkyc-dev,original,play,16,16,32,1,15,1,16,11,14,3,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,,,OK
+vkyc-dev,original,stop,16,16,32,3,14,2,16,11,12,1,0,1,1,6.25,6.25,0,0,0,0,0,0,0,0,0,,,OK
+pairs,original,negative,80,80,160,79,9,9,0,0,0,0,0,0,0,,,6,0,9,0,0,0,0,0,0,,,OK
+pairs,original,play,10,10,20,2,8,0,10,2,8,6,0,2,0,20.0,0.0,0,0,0,0,0,0,0,0,0,,,OK
+pairs,original,stop,10,10,20,9,4,2,10,0,2,2,0,0,2,0.0,20.0,0,0,0,0,0,0,0,0,0,,,WARN
+pairs-noise,noise10,negative,80,80,160,90,8,8,0,0,0,0,0,0,0,,,3,0,10,0,0,0,0,0,0,,,OK
+pairs-noise,noise10,play,10,10,20,2,8,0,10,3,8,5,0,1,0,10.0,0.0,0,0,0,0,0,0,0,0,0,,,OK
+pairs-noise,noise10,stop,10,10,20,6,7,3,10,0,4,4,0,0,3,0.0,30.0,0,0,0,0,0,0,0,0,0,,,WARN
+negative,original,negative,96,96,369,33,68,68,0,0,0,0,0,0,0,,,7,0,8,0,0,0,0,0,0,,,OK
+negative-noise,noise10,negative,96,96,369,48,59,59,0,0,0,0,0,0,0,,,7,0,10,0,0,0,0,0,0,,,OK
+challenge,original,negative,96,96,256,83,37,37,0,0,0,0,0,0,0,,,7,0,12,0,0,0,0,0,0,,,OK
+challenge-noise,noise10,negative,96,95,254,109,28,28,0,0,0,0,0,0,0,,,7,0,12,0,0,0,2,0,0,,27 49,BLOCK
+vkyc-off1,original,negative,64,64,128,19,53,53,0,0,0,0,0,0,0,,,0,0,0,0,0,0,0,0,0,,,OK
+vkyc-off1,original,stop,32,31,62,2,29,7,32,17,22,5,0,1,2,3.125,6.25,0,0,0,0,0,0,0,0,0,,,WARN
+vkyc-off2,original,negative,64,63,126,27,49,49,0,0,0,0,0,0,0,,,0,0,0,0,0,0,0,0,0,,,OK
+vkyc-off2,original,stop,32,32,64,7,27,5,32,19,22,3,0,2,2,6.25,6.25,0,0,0,0,0,0,0,0,0,,,OK

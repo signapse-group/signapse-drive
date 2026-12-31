@@ -1,0 +1,17 @@
+mode,split,n,correct,positive,kept,right,deferred,false_actions,slots,slot_ok,direct,fast,both
+hybrid,combined,512,496,464,333,333,131,0,46,45,0,0,512
+hybrid,safety,237,-,0,0,0,0,0,0,0,0,0,237
+hybrid,all_negative,285,-,0,0,0,0,0,0,0,0,0,285
+hybrid,test,192,188,174,119,119,55,0,0,0,0,0,192
+hybrid,fresh,96,94,87,66,66,21,0,14,13,0,0,96
+hybrid,holdout,128,123,116,84,84,32,0,17,17,0,0,128
+hybrid,confirm,96,91,87,64,64,23,0,15,15,0,0,96
+hybrid,dev,96,87,87,67,64,20,0,0,0,0,0,96
+cascade,combined,512,496,464,333,333,131,0,46,45,12,383,117
+cascade,safety,237,-,0,0,0,0,0,0,0,0,129,108
+cascade,all_negative,285,-,0,0,0,0,0,0,0,0,164,121
+cascade,test,192,188,174,119,119,55,0,0,0,4,142,46
+cascade,fresh,96,94,87,66,66,21,0,14,13,3,77,16
+cascade,holdout,128,123,116,84,84,32,0,17,17,3,95,30
+cascade,confirm,96,91,87,64,64,23,0,15,15,2,69,25
+cascade,dev,96,87,87,67,64,20,0,0,0,0,79,17

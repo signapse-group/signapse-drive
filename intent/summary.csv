@@ -1,0 +1,5 @@
+model,split,correct,total,macro_f1,non_action,false_actions,p50_us,p95_us
+SVM,test,146,192,0.7588,18,7,62.2,119.5
+SVM,stress,84,203,0.3256,203,108,90.55,173.41
+fastText,test,136,192,0.7078,18,6,10.6,17.5
+fastText,stress,31,203,0.1498,203,159,14.3,24.4

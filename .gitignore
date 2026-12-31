@@ -7,8 +7,15 @@ local.properties
 *.apk
 *.aab
 *.onnx
+*.ort
+music-veto*.f32
+wake-prefix*.f32
 *.wav
 *.pcm
+*.flac
+*.mp3
+*.m4a
+*.parquet
 *.ref
 *.tsv
 *.zip
@@ -17,3 +24,8 @@ local.properties
 *.keystore
 *.log
 __pycache__/
+# Local Intent experiments. Keep the four v3 runtime files used by the app and CI.
+/intent/models/
+/intent/v2/models/
+/intent/v3/export/v2/
+/intent/v3/models/fasttext.bin

@@ -1,0 +1,32 @@
+OPEN_APP|mở grab=grab|cho mình sử dụng telegram|khởi động giùm cái zalo
+CLOSE_APP|đóng viber=viber|tắt trình duyệt chrome đi|giúp thoát cái đang chạy
+SWITCH_APP|chuyển sang grab=grab|đổi về app mới dùng|qua lại bên bản đồ
+LIST_APPS|box này có phần mềm nào|hiện toàn bộ ứng dụng lên xem|coi thử đã cài app nào rồi
+NAVIGATE|dẫn đường đến vũng tàu=vũng tàu|muốn đi về phía cầu giấy thì đi đường nào|cho địa chỉ đích là sân vận động mỹ đình
+SEARCH_PLACE|tìm tiệm bánh gần đây=tiệm bánh|ở gần đây có bãi đậu ô tô nào|kiếm cho anh quán cơm gần một chút
+NAVIGATE_HOME|về nhà mình thôi em|đi đường nào về tới nhà|cho anh lộ trình về nhà riêng
+NAVIGATE_WORK|đi từ đây đến cơ quan|tìm tuyến tới chỗ làm của anh|giờ mình đến công ty nhé
+STOP_NAVIGATION|bỏ tuyến này giùm anh|ngừng hướng dẫn đường đi|cho kết thúc chế độ điều hướng
+PLAY_MUSIC|phát nhạc hồng nhung=hồng nhung|muốn nghe ít nhạc không lời|cho xin một bản tình ca
+PLAY_VIDEO|mở video thể dục=thể dục|cho anh xem một clip vui|chiếu thử đoạn phim mới nhất
+PAUSE|ngừng bài hát đang phát|đợi chút dừng phim đã|dừng nhạc một lát thôi
+RESUME|mở tiếp bài khi nãy|cho phát tiếp phần còn lại|xem nốt video này
+NEXT|qua bài mới đi em|chọn ca khúc kế bên|cho mình nghe bài sau nhé
+PREVIOUS|nghe lại ca khúc lúc nãy|trở về bài trước bài này|mở lại clip trước nhé
+SEEK|tua lên 12 giây=+12s|cho qua nhanh hai mươi giây|kéo về đầu phim đi
+VOLUME_UP|tiếng loa lí nhí quá|âm lượng hơi bé đấy|vặn âm thanh to hơn xíu
+VOLUME_DOWN|giảm bớt tiếng loa đi|tiếng nhạc lớn quá rồi|cho bé tiếng xíu nha
+SET_VOLUME|âm lượng 37 phần trăm=37|chỉnh loa lên bốn mươi phần trăm=40|đặt tiếng ở mức 65=65
+MUTE|ngắt hết tiếng một lát|đưa về chế độ im lặng|cho loa câm tạm thời
+UNMUTE|cho tiếng quay trở lại|bật lại âm thanh đi em|bỏ chế độ im tiếng
+BRIGHTNESS_UP|tăng ánh sáng màn hình đi|tối quá cho sáng hơn tí|màn này thiếu sáng
+BRIGHTNESS_DOWN|ánh sáng chói quá em|cho màn dịu xuống|hạ độ sáng một tí nha
+SET_BRIGHTNESS|đặt độ sáng 42 phần trăm=42|chỉnh sáng màn hình bảy mươi lăm=75|mức sáng cho về 55=55
+HOME_SCREEN|đưa tôi ra màn hình chính|về trang đầu của box|nhấn giùm phím home
+BACK|lùi lại một màn|ấn phím back giúp với|quay ra trang ngay trước đó
+OPEN_SETTINGS|cho xem thiết lập của máy|vào trang cài đặt android|mở phần tùy chọn của box
+WIFI_SETTINGS|cài đặt wi fi ở đâu|vào danh sách wifi khả dụng|hiện trang cấu hình wifi xem
+BLUETOOTH_SETTINGS|vào trang bluetooth cho mình|cho xem thiết bị đã ghép bluetooth|mở phần thiết lập bluetooth
+NEGATE|đừng cho nhạc lớn lên|tôi đâu có muốn nghe nhạc|chưa cần vào ứng dụng nào cả
+CANCEL|thôi bỏ lệnh đó nha|xin hủy thao tác vừa rồi|tôi lỡ gọi nhầm
+OUT_OF_SCOPE|tắt quạt gió|mở cửa cốp sau|mấy giờ thì trời mưa

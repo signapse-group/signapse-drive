@@ -1,0 +1,5 @@
+split,actions,right_label,wrong_label,deferred,negative,false_action,slot_total,correct_label_and_slot,accepted_label_and_slot
+test,174,104,10,60,18,0,0,0,0
+fresh,87,53,3,31,9,0,14,10,10
+stress,0,0,0,0,203,0,0,0,0
+risk,0,0,0,0,18,0,0,0,0

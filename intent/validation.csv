@@ -1,0 +1,7 @@
+model,config,dev_accuracy
+SVM,C=0.25,0.78125
+SVM,C=1,0.78125
+SVM,C=4,0.78125
+fastText,epoch=10,0.8333333333333334
+fastText,epoch=30,0.8333333333333334
+fastText,epoch=60,0.8333333333333334

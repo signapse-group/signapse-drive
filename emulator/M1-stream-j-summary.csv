@@ -1,0 +1,2 @@
+apk,model,keepSeconds,seconds,candidates,filtered,loads,speechWakes,cpuMs,coldMs,normalizedCpuPct,medianBlockCpuPct,peakBlockCpuPct,residentPct,standbyMedianKiB,activeMaxKiB,releaseMedianKiB,maxColdMs,nearWakes,musicBedWakes,playbackWakes,duplicateWakes,quiet,noisy,music,clean2,noise2,self
+597CA331E7EB0DE3F4D2EF895FFB4CF5B8D460C3C05D0FF08B92F4A7B71791A6,vi-opt,5,28800,263,0,248,0,623227,453160,2.164,1.827,4.84,4.43,37502.0,204706,114613.0,7869,0,0,0,0,98,98,97,99,99,48

@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <queries>
+        <package android:name="com.signapse.mock.maps" />
+        <package android:name="com.signapse.mock.music" />
+    </queries>
+    <instrumentation android:name="com.signapse.drive.lab.M3Probe" android:targetPackage="${applicationId}" />
+    <instrumentation android:name="com.signapse.drive.lab.M4Probe" android:targetPackage="${applicationId}" />
+    <application android:label="Signapse Drive BS12" tools:replace="android:label">
+        <activity android:name=".LabActivity" tools:node="remove" />
+        <activity android:name=".DriveActivity" android:exported="false" tools:replace="android:exported">
+            <intent-filter tools:node="removeAll" />
+        </activity>
+        <activity android:name=".TrialActivity" android:exported="true" android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+    <instrumentation android:name="com.signapse.drive.lab.TrialProbe" android:targetPackage="${applicationId}" />
+</manifest>

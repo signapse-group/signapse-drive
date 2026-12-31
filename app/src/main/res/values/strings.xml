@@ -1,3 +1,12 @@
 <resources>
-    <string name="lab_title">Signapse Drive / M1   •   BS12 / ARM64</string>
+    <string name="lab_title">Signapse Drive / M1 • API %1$d / %2$s</string>
+    <string name="lab_mic">Đo tín hiệu micro trong 2 giây · không lưu âm</string>
+    <string name="lab_trial">Thử lệnh 4 giây · chỉ mô phỏng, không lưu âm</string>
+    <string name="lab_recording">Nói lệnh trong 4 giây. Rời màn hình để hủy.</string>
+    <string name="lab_cancelled">Đã hủy thử micro.</string>
+    <string name="lab_missing">Cần chạy bộ thử Pipeline để chuẩn bị model trước.</string>
+    <string name="lab_ready">Sẵn sàng thử phím trợ lý. Chỉ đo trong ứng dụng.</string>
+    <string name="lab_busy">Đang đo…</string>
+    <string name="lab_key">Phím trợ lý · %1$d</string>
+    <string name="lab_result">Lệnh đúng %1$d/%2$d · Hành động sai %3$d · Đánh thức nhầm %4$d\nChỉ mô phỏng, chưa gửi lệnh.</string>
 </resources>

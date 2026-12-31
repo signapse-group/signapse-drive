@@ -1,0 +1,19 @@
+text,label,parameter,reason,supports
+Chỉ đường đến Hồ Tây,NAVIGATE,hồ tây,candidate,true
+Dẫn đường tới sân bay Nội Bài.,NAVIGATE,sân bay nội bài,candidate,true
+Đưa tôi đến sân bay Tân Sơn Nhất,NAVIGATE,sân bay tân sơn nhất,candidate,true
+Đi tới hồ Hoàn Kiếm,NAVIGATE,hồ hoàn kiếm,candidate,true
+Chỉ đường đến Hồ Tây,NAVIGATE,hồ tây,low_margin,false
+Chỉ đường đến Hồ Tây,,,missing_slot,false
+Chỉ đường đến Hồ Tây,SEARCH_PLACE,hồ tây,candidate,false
+Tìm Hồ Tây,SEARCH_PLACE,hồ tây,candidate,false
+Chỉ đường đến Hồ Tây,NAVIGATE,hồ hoàn kiếm,candidate,false
+Chỉ đường đến Hồ Tây,NAVIGATE,,candidate,false
+Chỉ đường đến Ho Tay,NAVIGATE,hồ tây,candidate,false
+Dẫn đường đến sân bay Nội Bài,NAVIGATE,sân bay,candidate,false
+Dẫn đường đến sân bay Nội Bài,NAVIGATE,nội bài,candidate,false
+Dẫn đường đến sân bay Nội,NAVIGATE,sân bay nội,candidate,false
+Dẫn đường đến sân bay Nội Bài rồi mở nhạc,NAVIGATE,sân bay nội bài,candidate,false
+Đừng chỉ đường đến Hồ Tây,NAVIGATE,hồ tây,candidate,false
+Chỉ đường đến Hồ Tây được không?,NAVIGATE,hồ tây,candidate,false
+Dừng phát nhạc,,,conflict,false

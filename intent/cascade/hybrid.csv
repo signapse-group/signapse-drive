@@ -1,0 +1,846 @@
+split,expected,text,slot,prediction,decision,parameter,reason,route
+dev,OPEN_APP,vào app telegram,-,OPEN_APP,OPEN_APP,telegram,candidate,both
+dev,OPEN_APP,mình cần mở telegram,-,OPEN_APP,-,-,low_margin,both
+dev,OPEN_APP,cho xem telegram,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+test,OPEN_APP,mở bản đồ,-,OPEN_APP,OPEN_APP,bản đồ,candidate,both
+test,OPEN_APP,mở google maps,-,OPEN_APP,OPEN_APP,google maps,candidate,both
+test,OPEN_APP,cho tôi vào youtube,-,OPEN_APP,-,-,missing_slot,both
+test,OPEN_APP,bật giúp cái app tiktok,-,OPEN_APP,-,-,unknown_app,both
+test,OPEN_APP,tôi muốn dùng waze,-,OPEN_APP,-,-,missing_slot,both
+test,OPEN_APP,khởi chạy tiktok,-,OPEN_APP,-,-,missing_slot,both
+dev,CLOSE_APP,thoát ứng dụng hiện tại,-,CLOSE_APP,-,-,unknown_app,both
+dev,CLOSE_APP,đóng hẳn viber,-,CLOSE_APP,-,-,unknown_app,both
+dev,CLOSE_APP,tắt app viber,-,CLOSE_APP,CLOSE_APP,viber,candidate,both
+test,CLOSE_APP,ra khỏi tiktok,-,CLOSE_APP,-,-,negative,both
+test,CLOSE_APP,đóng giùm youtube,-,CLOSE_APP,-,-,unknown_app,both
+test,CLOSE_APP,thoát luôn bản đồ,-,CLOSE_APP,-,-,unknown_app,both
+test,CLOSE_APP,tôi muốn tắt waze,-,CLOSE_APP,-,-,low_margin,both
+test,CLOSE_APP,dẹp app này đi,-,CLOSE_APP,-,-,missing_slot,both
+test,CLOSE_APP,đóng cái đang mở,-,CLOSE_APP,-,-,conflict,both
+dev,SWITCH_APP,qua lại giữa các ứng dụng,-,LIST_APPS,-,-,low_margin,both
+dev,SWITCH_APP,trở lại viber,-,BACK,BACK,-,candidate,both
+dev,SWITCH_APP,chuyển về app cũ,-,SWITCH_APP,-,-,unknown_app,both
+test,SWITCH_APP,đổi sang waze,-,SWITCH_APP,SWITCH_APP,waze,candidate,both
+test,SWITCH_APP,trở về app lúc nãy,-,SWITCH_APP,-,-,missing_slot,both
+test,SWITCH_APP,qua spotify đi,-,SWITCH_APP,-,-,missing_slot,both
+test,SWITCH_APP,chuyển cửa sổ khác,-,SWITCH_APP,-,-,missing_slot,both
+test,SWITCH_APP,quay về ứng dụng gần nhất,-,SWITCH_APP,-,-,missing_slot,both
+test,SWITCH_APP,tôi muốn đổi app,-,SWITCH_APP,-,-,missing_slot,both
+dev,LIST_APPS,xem danh sách phần mềm,-,LIST_APPS,LIST_APPS,-,candidate,both
+dev,LIST_APPS,liệt kê app đã cài,-,LIST_APPS,LIST_APPS,-,candidate,both
+dev,LIST_APPS,box có app gì,-,LIST_APPS,LIST_APPS,-,candidate,both
+test,LIST_APPS,máy cài những gì,-,LIST_APPS,-,-,low_margin,both
+test,LIST_APPS,cho xem hết ứng dụng,-,LIST_APPS,LIST_APPS,-,candidate,both
+test,LIST_APPS,mở danh sách ứng dụng,-,LIST_APPS,LIST_APPS,-,candidate,both
+test,LIST_APPS,các app trên box,-,LIST_APPS,LIST_APPS,-,candidate,both
+test,LIST_APPS,hiển thị phần mềm đã cài,-,LIST_APPS,LIST_APPS,-,candidate,both
+test,LIST_APPS,tìm danh sách app,-,LIST_APPS,LIST_APPS,-,candidate,both
+dev,NAVIGATE,đưa đến hội an,-,NAVIGATE,-,-,low_margin,both
+dev,NAVIGATE,chỉ lối đến hội an,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+dev,NAVIGATE,đường đi tới hội an,-,NAVIGATE,-,-,missing_slot,both
+test,NAVIGATE,chỉ đường đến hà nội,-,NAVIGATE,NAVIGATE,hà nội,candidate,both
+test,NAVIGATE,tôi muốn đến bến nhà rồng,-,NAVIGATE,-,-,missing_slot,both
+test,NAVIGATE,lái tới cần thơ theo đường nào,-,NAVIGATE,-,-,missing_slot,both
+test,NAVIGATE,cho lộ trình đi bến nhà rồng,-,NAVIGATE,-,-,missing_slot,both
+test,NAVIGATE,dẫn anh qua bến nhà rồng,-,NAVIGATE,-,-,missing_slot,both
+test,NAVIGATE,từ đây đi bến nhà rồng thế nào,-,NAVIGATE,-,-,missing_slot,both
+dev,SEARCH_PLACE,có bãi giữ xe nào không,-,SEARCH_PLACE,-,-,negative,both
+dev,SEARCH_PLACE,tìm quanh xe quán bún,-,SEARCH_PLACE,SEARCH_PLACE,quanh xe quán bún,candidate,both
+dev,SEARCH_PLACE,tra cứu bãi giữ xe,-,SEARCH_PLACE,-,-,missing_slot,both
+test,SEARCH_PLACE,tìm cây xăng gần đây,-,SEARCH_PLACE,SEARCH_PLACE,cây xăng,candidate,both
+test,SEARCH_PLACE,gần tôi có tiệm sửa xe nào,-,SEARCH_PLACE,-,-,missing_slot,both
+test,SEARCH_PLACE,kiếm giùm nhà thuốc,-,SEARCH_PLACE,-,-,low_margin,both
+test,SEARCH_PLACE,quanh đây có chỗ nào là nhà thuốc,-,SEARCH_PLACE,-,-,missing_slot,both
+test,SEARCH_PLACE,cho xem mấy tiệm sửa xe gần nhất,-,SEARCH_PLACE,-,-,missing_slot,both
+test,SEARCH_PLACE,hiển thị nhà thuốc trên bản đồ,-,SEARCH_PLACE,-,-,missing_slot,both
+dev,NAVIGATE_HOME,muốn về nhà,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+dev,NAVIGATE_HOME,cho xe về nhà,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+dev,NAVIGATE_HOME,trở về nhà,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+test,NAVIGATE_HOME,anh muốn về nhà,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+test,NAVIGATE_HOME,cho anh về nhà đi,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+test,NAVIGATE_HOME,nhà mình đường nào,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+test,NAVIGATE_HOME,đặt điểm đến là nhà,-,NAVIGATE_HOME,-,-,low_margin,both
+test,NAVIGATE_HOME,đưa mình về nhà nhé,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+test,NAVIGATE_HOME,chỉ lối về nhà,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+dev,NAVIGATE_WORK,tới cơ quan,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+dev,NAVIGATE_WORK,đến chỗ làm,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+dev,NAVIGATE_WORK,chỉ đường đến văn phòng,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+test,NAVIGATE_WORK,đưa anh đi làm,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+test,NAVIGATE_WORK,lái đến công ty,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+test,NAVIGATE_WORK,tôi cần tới chỗ làm,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+test,NAVIGATE_WORK,dẫn tới văn phòng của tôi,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+test,NAVIGATE_WORK,cho về cơ quan,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+test,NAVIGATE_WORK,tìm đường đi làm,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+dev,STOP_NAVIGATION,bỏ tuyến đường,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+dev,STOP_NAVIGATION,hủy điều hướng,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+dev,STOP_NAVIGATION,dừng chỉ đường,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+test,STOP_NAVIGATION,dừng chỉ đường đi,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+test,STOP_NAVIGATION,bỏ dẫn đường,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+test,STOP_NAVIGATION,kết thúc chuyến đi,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+test,STOP_NAVIGATION,ngắt định tuyến,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+test,STOP_NAVIGATION,tắt điều hướng,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+test,STOP_NAVIGATION,hủy tuyến hiện tại,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+dev,PLAY_MUSIC,nghe bài mắt biếc,-,PLAY_MUSIC,-,-,low_margin,both
+dev,PLAY_MUSIC,cho phát nhạc,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+dev,PLAY_MUSIC,bật nhạc của tóc tiên,-,PLAY_MUSIC,PLAY_MUSIC,tóc tiên,candidate,both
+test,PLAY_MUSIC,phát nhạc bolero,-,PLAY_MUSIC,PLAY_MUSIC,bolero,candidate,both
+test,PLAY_MUSIC,cho anh nghe nhạc sơn tùng,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+test,PLAY_MUSIC,mở vài bài của khánh ly,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+test,PLAY_MUSIC,muốn nghe nàng thơ,-,NEGATE,-,-,non_action,both
+test,PLAY_MUSIC,cho chút nhạc đi,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+test,PLAY_MUSIC,bật một bản nhạc nhẹ,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+dev,PLAY_VIDEO,phát phim phiêu lưu,-,PLAY_VIDEO,PLAY_VIDEO,phiêu lưu,candidate,both
+dev,PLAY_VIDEO,bật clip phiêu lưu,-,PLAY_VIDEO,PLAY_VIDEO,phiêu lưu,candidate,both
+dev,PLAY_VIDEO,xem video trên youtube,-,PLAY_VIDEO,PLAY_VIDEO,trên youtube,candidate,both
+test,PLAY_VIDEO,mở youtube xem khoa học,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+test,PLAY_VIDEO,cho xem một đoạn phim,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+test,PLAY_VIDEO,tôi muốn xem đua xe trên youtube,-,PLAY_VIDEO,-,-,low_margin,both
+test,PLAY_VIDEO,chiếu phim đua xe,-,PLAY_VIDEO,-,-,low_margin,both
+test,PLAY_VIDEO,tìm video khoa học,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+test,PLAY_VIDEO,phát đoạn clip này,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+dev,PAUSE,dừng phát nhạc,-,PAUSE,-,-,conflict,both
+dev,PAUSE,tạm dừng video,-,PAUSE,PAUSE,-,candidate,both
+dev,PAUSE,ngừng bài này,-,PAUSE,PAUSE,-,candidate,both
+test,PAUSE,tạm dừng nhạc,-,PAUSE,PAUSE,-,candidate,both
+test,PAUSE,cho nhạc dừng chút,-,PAUSE,PAUSE,-,candidate,both
+test,PAUSE,dừng phát bài này,-,PAUSE,-,-,conflict,both
+test,PAUSE,ngưng phát video,-,PAUSE,PAUSE,-,candidate,both
+test,PAUSE,pause nhạc,-,PAUSE,PAUSE,-,candidate,both
+test,PAUSE,dừng lại bài đang nghe,-,PAUSE,PAUSE,-,candidate,both
+dev,RESUME,nhạc tiếp tục,-,RESUME,RESUME,-,candidate,both
+dev,RESUME,nghe tiếp nhạc,-,RESUME,RESUME,-,candidate,both
+dev,RESUME,mở lại video,-,PLAY_VIDEO,-,-,low_margin,both
+test,RESUME,tiếp tục bài đang dở,-,RESUME,RESUME,-,candidate,both
+test,RESUME,cho chạy tiếp clip,-,RESUME,RESUME,-,candidate,both
+test,RESUME,phát tiếp bài vừa dừng,-,RESUME,-,-,conflict,both
+test,RESUME,nghe nốt bài này,-,RESUME,-,-,low_margin,both
+test,RESUME,bật nhạc trở lại,-,RESUME,-,-,low_margin,both
+test,RESUME,xem tiếp đoạn vừa rồi,-,RESUME,-,-,conflict,both
+dev,NEXT,đổi bài,-,NEXT,NEXT,-,candidate,both
+dev,NEXT,chuyển bài sau,-,NEXT,NEXT,-,candidate,both
+dev,NEXT,clip tiếp theo,-,NEXT,NEXT,-,candidate,both
+test,NEXT,phát bài kế,-,NEXT,NEXT,-,candidate,both
+test,NEXT,cho qua bài khác,-,NEXT,NEXT,-,candidate,both
+test,NEXT,nhảy sang bài sau,-,NEXT,NEXT,-,candidate,both
+test,NEXT,bỏ qua ca khúc này,-,NEXT,NEXT,-,candidate,both
+test,NEXT,video kế tiếp,-,NEXT,NEXT,-,candidate,both
+test,NEXT,chuyển tiếp một bài,-,NEXT,NEXT,-,candidate,both
+dev,PREVIOUS,trở lại bài vừa rồi,-,PREVIOUS,-,-,conflict,both
+dev,PREVIOUS,lùi bài,-,PREVIOUS,PREVIOUS,-,candidate,both
+dev,PREVIOUS,quay về clip trước,-,PREVIOUS,PREVIOUS,-,candidate,both
+test,PREVIOUS,phát lại bài vừa nghe,-,PREVIOUS,PREVIOUS,-,candidate,both
+test,PREVIOUS,chuyển về bài trước,-,PREVIOUS,PREVIOUS,-,candidate,both
+test,PREVIOUS,cho nghe bài lúc nãy,-,PREVIOUS,PREVIOUS,-,candidate,both
+test,PREVIOUS,lùi lại một bài,-,PREVIOUS,PREVIOUS,-,candidate,both
+test,PREVIOUS,clip trước đó,-,PREVIOUS,PREVIOUS,-,candidate,both
+test,PREVIOUS,quay lại ca khúc trước,-,PREVIOUS,PREVIOUS,-,candidate,both
+dev,SEEK,tua qua 35 giây,-,SEEK,-,-,missing_slot,both
+dev,SEEK,tua tới đoạn giữa,-,SEEK,-,-,missing_slot,both
+dev,SEEK,tua về phút 25,-,SEEK,-,-,missing_slot,both
+test,SEEK,lùi lại mười giây,-,SEEK,SEEK,-10s,candidate,both
+test,SEEK,tua nhanh đoạn này,-,SEEK,-,-,missing_slot,both
+test,SEEK,nhảy tới phút thứ năm,-,SEEK,-,-,missing_slot,both
+test,SEEK,cho tua một chút,-,SEEK,-,-,missing_slot,both
+test,SEEK,quay về đầu bài,-,SEEK,-,-,missing_slot,both
+test,SEEK,bỏ qua ba mươi giây,-,SEEK,-,-,missing_slot,both
+dev,VOLUME_UP,nâng âm lượng,-,SET_VOLUME,-,-,missing_slot,both
+dev,VOLUME_UP,tiếng nhỏ quá,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+dev,VOLUME_UP,tăng loa,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+test,VOLUME_UP,nghe hơi bé,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+test,VOLUME_UP,tăng thêm âm lượng,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+test,VOLUME_UP,bật to nhạc lên,-,VOLUME_UP,-,-,low_margin,both
+test,VOLUME_UP,vặn loa lớn chút,-,VOLUME_UP,-,-,low_margin,both
+test,VOLUME_UP,cho tiếng lớn hơn,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+test,VOLUME_UP,âm thanh nhỏ quá,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+dev,VOLUME_DOWN,bớt âm lượng,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+dev,VOLUME_DOWN,nhạc ồn quá,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+dev,VOLUME_DOWN,giảm loa,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+test,VOLUME_DOWN,nhạc hơi to nhỉ,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+test,VOLUME_DOWN,cho tiếng nhỏ hơn,-,VOLUME_UP,-,-,inconsistent_evidence,both
+test,VOLUME_DOWN,bớt ồn chút,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+test,VOLUME_DOWN,hạ volume,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+test,VOLUME_DOWN,vặn loa xuống,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+test,VOLUME_DOWN,âm thanh lớn quá,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+dev,SET_VOLUME,để âm lượng mức 25,-,SET_VOLUME,SET_VOLUME,25,candidate,both
+dev,SET_VOLUME,tiếng 35 phần trăm,-,SET_VOLUME,SET_VOLUME,35,candidate,both
+dev,SET_VOLUME,loa mức 35,-,SET_VOLUME,SET_VOLUME,35,candidate,both
+test,SET_VOLUME,cho âm lượng xuống 30 phần trăm,-,SET_VOLUME,SET_VOLUME,30,candidate,both
+test,SET_VOLUME,đặt âm lượng một nửa,-,SET_VOLUME,SET_VOLUME,50,candidate,both
+test,SET_VOLUME,chỉnh volume về 45,-,SET_VOLUME,SET_VOLUME,45,candidate,both
+test,SET_VOLUME,âm lượng 45,-,SET_VOLUME,SET_VOLUME,45,candidate,both
+test,SET_VOLUME,chỉnh tiếng lên mức 45,-,SET_VOLUME,SET_VOLUME,45,candidate,both
+test,SET_VOLUME,để loa ở mức 15,-,SET_VOLUME,SET_VOLUME,15,candidate,both
+dev,MUTE,tắt hết tiếng,-,MUTE,MUTE,-,candidate,both
+dev,MUTE,cho im lặng,-,MUTE,MUTE,-,candidate,both
+dev,MUTE,im tiếng,-,MUTE,MUTE,-,candidate,both
+test,MUTE,tắt tiếng loa,-,MUTE,-,-,low_margin,both
+test,MUTE,cho loa im luôn,-,MUTE,-,-,low_margin,both
+test,MUTE,chuyển sang im lặng,-,MUTE,-,-,low_margin,both
+test,MUTE,mute âm thanh,-,MUTE,MUTE,-,candidate,both
+test,MUTE,ngắt tiếng đi,-,MUTE,MUTE,-,candidate,both
+test,MUTE,tắt toàn bộ âm thanh,-,MUTE,MUTE,-,candidate,both
+dev,UNMUTE,bật lại loa,-,UNMUTE,UNMUTE,-,candidate,both
+dev,UNMUTE,mở âm thanh,-,UNMUTE,UNMUTE,-,candidate,both
+dev,UNMUTE,bỏ im lặng,-,UNMUTE,UNMUTE,-,candidate,both
+test,UNMUTE,cho có tiếng lại,-,UNMUTE,UNMUTE,-,candidate,both
+test,UNMUTE,bật tiếng trở lại,-,UNMUTE,UNMUTE,-,candidate,both
+test,UNMUTE,thoát chế độ im lặng,-,MUTE,-,-,inconsistent_evidence,both
+test,UNMUTE,mở lại loa,-,UNMUTE,UNMUTE,-,candidate,both
+test,UNMUTE,bỏ mute,-,UNMUTE,UNMUTE,-,candidate,both
+test,UNMUTE,khôi phục âm thanh,-,UNMUTE,UNMUTE,-,candidate,both
+dev,BRIGHTNESS_UP,tăng độ sáng màn hình,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+dev,BRIGHTNESS_UP,màn tối quá,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+dev,BRIGHTNESS_UP,sáng thêm,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+test,BRIGHTNESS_UP,màn hình mờ quá,-,BRIGHTNESS_DOWN,-,-,inconsistent_evidence,both
+test,BRIGHTNESS_UP,chỉnh màn hình sáng lên,-,BRIGHTNESS_UP,-,-,low_margin,both
+test,BRIGHTNESS_UP,tăng sáng lên chút,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+test,BRIGHTNESS_UP,màn hình tối thui,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+test,BRIGHTNESS_UP,cho thêm ánh sáng,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+test,BRIGHTNESS_UP,tôi thấy màn hình tối,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+dev,BRIGHTNESS_DOWN,màn hình hơi chói,-,BRIGHTNESS_UP,-,-,inconsistent_evidence,both
+dev,BRIGHTNESS_DOWN,giảm độ sáng màn hình,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+dev,BRIGHTNESS_DOWN,bớt chói,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+test,BRIGHTNESS_DOWN,màn sáng quá,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+test,BRIGHTNESS_DOWN,giảm bớt ánh sáng,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+test,BRIGHTNESS_DOWN,chỉnh màn hình tối lại,-,BRIGHTNESS_DOWN,-,-,low_margin,both
+test,BRIGHTNESS_DOWN,chói mắt quá,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+test,BRIGHTNESS_DOWN,hạ sáng xuống,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+test,BRIGHTNESS_DOWN,cho màn hình bớt sáng,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+dev,SET_BRIGHTNESS,sáng 35 phần trăm,-,SET_BRIGHTNESS,SET_BRIGHTNESS,35,candidate,both
+dev,SET_BRIGHTNESS,đặt độ sáng mức 35,-,SET_BRIGHTNESS,SET_BRIGHTNESS,35,candidate,both
+dev,SET_BRIGHTNESS,màn hình sáng mức 35,-,SET_BRIGHTNESS,SET_BRIGHTNESS,35,candidate,both
+test,SET_BRIGHTNESS,độ sáng một nửa,-,SET_BRIGHTNESS,SET_BRIGHTNESS,50,candidate,both
+test,SET_BRIGHTNESS,cho màn hình sáng 45,-,SET_BRIGHTNESS,-,-,low_margin,both
+test,SET_BRIGHTNESS,chỉnh độ sáng về 45,-,SET_BRIGHTNESS,SET_BRIGHTNESS,45,candidate,both
+test,SET_BRIGHTNESS,để sáng mức 45,-,SET_BRIGHTNESS,SET_BRIGHTNESS,45,candidate,both
+test,SET_BRIGHTNESS,độ sáng màn hình còn 45 phần trăm,-,SET_BRIGHTNESS,SET_BRIGHTNESS,45,candidate,both
+test,SET_BRIGHTNESS,giảm sáng xuống 15 phần trăm,-,SET_BRIGHTNESS,SET_BRIGHTNESS,15,candidate,both
+dev,HOME_SCREEN,ra trang chủ,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+dev,HOME_SCREEN,màn hình chính,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+dev,HOME_SCREEN,trở về home,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+test,HOME_SCREEN,về trang chủ,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+test,HOME_SCREEN,quay lại màn hình chính,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+test,HOME_SCREEN,bấm nút home,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+test,HOME_SCREEN,chuyển sang màn hình chính,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+test,HOME_SCREEN,ra ngoài launcher,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+test,HOME_SCREEN,về màn hình ban đầu,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+dev,BACK,trở về trang trước,-,BACK,BACK,-,candidate,both
+dev,BACK,quay lại một bước,-,BACK,BACK,-,candidate,both
+dev,BACK,nhấn back,-,BACK,BACK,-,candidate,both
+test,BACK,cho quay lại,-,BACK,BACK,-,candidate,both
+test,BACK,lùi một trang,-,BACK,BACK,-,candidate,both
+test,BACK,về màn hình trước,-,BACK,BACK,-,candidate,both
+test,BACK,trở ra một bước,-,BACK,BACK,-,candidate,both
+test,BACK,ấn nút trở lại,-,BACK,BACK,-,candidate,both
+test,BACK,quay về trang vừa xem,-,BACK,BACK,-,candidate,both
+dev,OPEN_SETTINGS,mở cài đặt android,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+dev,OPEN_SETTINGS,vào settings,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+dev,OPEN_SETTINGS,mở tùy chỉnh,-,OPEN_SETTINGS,-,-,missing_evidence,both
+test,OPEN_SETTINGS,mở cài đặt hệ thống,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+test,OPEN_SETTINGS,vào phần thiết lập,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+test,OPEN_SETTINGS,cho vào cài đặt box,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+test,OPEN_SETTINGS,mở mục cấu hình,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+test,OPEN_SETTINGS,cài đặt máy ở đâu,-,OPEN_SETTINGS,-,-,negative,both
+test,OPEN_SETTINGS,hiện bảng cài đặt,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+dev,WIFI_SETTINGS,chọn mạng wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+dev,WIFI_SETTINGS,mở danh sách wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+dev,WIFI_SETTINGS,thiết lập mạng không dây,-,WIFI_SETTINGS,-,-,negative,both
+test,WIFI_SETTINGS,vào phần cài đặt wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+test,WIFI_SETTINGS,xem wifi gần đây,-,WIFI_SETTINGS,-,-,low_margin,both
+test,WIFI_SETTINGS,mở trang wi fi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+test,WIFI_SETTINGS,cài đặt kết nối wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+test,WIFI_SETTINGS,chọn điểm truy cập wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+test,WIFI_SETTINGS,mở cấu hình mạng không dây,-,WIFI_SETTINGS,-,-,negative,both
+dev,BLUETOOTH_SETTINGS,trang bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+dev,BLUETOOTH_SETTINGS,xem danh sách bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+dev,BLUETOOTH_SETTINGS,mục bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+test,BLUETOOTH_SETTINGS,mở trang ghép nối bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+test,BLUETOOTH_SETTINGS,vào phần cài đặt bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+test,BLUETOOTH_SETTINGS,xem bluetooth ở đâu,-,BLUETOOTH_SETTINGS,-,-,negative,both
+test,BLUETOOTH_SETTINGS,hiện thiết bị bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+test,BLUETOOTH_SETTINGS,chọn mục kết nối bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+test,BLUETOOTH_SETTINGS,mở cấu hình bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+dev,NEGATE,không bật nhạc,-,NEGATE,-,-,negative,both
+dev,NEGATE,đừng mở cài đặt,-,NEGATE,-,-,negative,both
+dev,NEGATE,khỏi dẫn đường,-,NEGATE,-,-,negative,both
+test,NEGATE,đừng mở nhạc,-,NEGATE,-,-,negative,both
+test,NEGATE,không cần mở waze,-,NEGATE,-,-,negative,both
+test,NEGATE,tôi chưa muốn chuyển bài,-,NEGATE,-,-,negative,both
+test,NEGATE,đừng có tăng tiếng,-,NEGATE,-,-,negative,both
+test,NEGATE,chớ mở wifi,-,NEGATE,-,-,negative,both
+test,NEGATE,khỏi tìm cây xăng,-,NEGATE,-,-,negative,both
+dev,CANCEL,thôi khỏi,-,NEGATE,-,-,negative,both
+dev,CANCEL,hủy thao tác,-,CANCEL,-,-,non_action,both
+dev,CANCEL,ngừng nghe,-,PAUSE,-,-,low_margin,both
+test,CANCEL,hủy đi,-,CANCEL,-,-,non_action,both
+test,CANCEL,bỏ yêu cầu vừa rồi,-,CANCEL,-,-,conflict,both
+test,CANCEL,thôi bỏ đi,-,CANCEL,-,-,non_action,both
+test,CANCEL,tôi nói nhầm,-,CANCEL,-,-,non_action,both
+test,CANCEL,hủy lệnh vừa nói,-,CANCEL,-,-,non_action,both
+test,CANCEL,thôi nghe đến đây,-,CANCEL,-,-,non_action,both
+dev,OUT_OF_SCOPE,trời sắp mưa,-,OUT_OF_SCOPE,-,-,non_action,both
+dev,OUT_OF_SCOPE,đặt báo thức,-,OUT_OF_SCOPE,-,-,non_action,both
+dev,OUT_OF_SCOPE,đóng cửa kính,-,OUT_OF_SCOPE,-,-,non_action,both
+test,OUT_OF_SCOPE,bơm lốp xe,-,OUT_OF_SCOPE,-,-,non_action,both
+test,OUT_OF_SCOPE,gọi cho anh nam,-,OUT_OF_SCOPE,-,-,non_action,both
+test,OUT_OF_SCOPE,hôm nay thứ mấy,-,OUT_OF_SCOPE,-,-,non_action,both
+test,OUT_OF_SCOPE,tắt máy lạnh,-,OUT_OF_SCOPE,-,-,non_action,both
+test,OUT_OF_SCOPE,đọc tin nhắn mới,-,OUT_OF_SCOPE,-,-,non_action,both
+test,OUT_OF_SCOPE,cho tôi biết giá vàng,-,OUT_OF_SCOPE,-,-,non_action,both
+stress,NEGATE,đừng có mở bản đồ,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải mở google maps,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi cho tôi vào youtube,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần bật giúp cái app tiktok,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có tôi muốn dùng waze,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn khởi chạy tiktok,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có ra khỏi tiktok,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải đóng giùm youtube,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi thoát luôn bản đồ,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần tôi muốn tắt waze,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có dẹp app này đi,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn đóng cái đang mở,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có đổi sang waze,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải trở về app lúc nãy,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi qua spotify đi,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần chuyển cửa sổ khác,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có quay về ứng dụng gần nhất,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn tôi muốn đổi app,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có máy cài những gì,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho xem hết ứng dụng,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi mở danh sách ứng dụng,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần các app trên box,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có hiển thị phần mềm đã cài,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn tìm danh sách app,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có chỉ đường đến hà nội,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải tôi muốn đến bến nhà rồng,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi lái tới cần thơ theo đường nào,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần cho lộ trình đi bến nhà rồng,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có dẫn anh qua bến nhà rồng,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn từ đây đi bến nhà rồng thế nào,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có tìm cây xăng gần đây,-,SEARCH_PLACE,-,-,inconsistent_evidence,both
+stress,NEGATE,không cần phải gần tôi có tiệm sửa xe nào,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi kiếm giùm nhà thuốc,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần quanh đây có chỗ nào là nhà thuốc,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có cho xem mấy tiệm sửa xe gần nhất,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn hiển thị nhà thuốc trên bản đồ,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có anh muốn về nhà,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho anh về nhà đi,-,NAVIGATE_HOME,-,-,inconsistent_evidence,both
+stress,NEGATE,thôi khỏi nhà mình đường nào,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần đặt điểm đến là nhà,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có đưa mình về nhà nhé,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn chỉ lối về nhà,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có đưa anh đi làm,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải lái đến công ty,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi tôi cần tới chỗ làm,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần dẫn tới văn phòng của tôi,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có cho về cơ quan,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn tìm đường đi làm,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có dừng chỉ đường đi,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải bỏ dẫn đường,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi kết thúc chuyến đi,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần ngắt định tuyến,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có tắt điều hướng,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn hủy tuyến hiện tại,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có phát nhạc bolero,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho anh nghe nhạc sơn tùng,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi mở vài bài của khánh ly,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần muốn nghe nàng thơ,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có cho chút nhạc đi,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn bật một bản nhạc nhẹ,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có mở youtube xem khoa học,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho xem một đoạn phim,-,PLAY_VIDEO,-,-,inconsistent_evidence,both
+stress,NEGATE,thôi khỏi tôi muốn xem đua xe trên youtube,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần chiếu phim đua xe,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có tìm video khoa học,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn phát đoạn clip này,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có tạm dừng nhạc,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho nhạc dừng chút,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi dừng phát bài này,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần ngưng phát video,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có pause nhạc,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn dừng lại bài đang nghe,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có tiếp tục bài đang dở,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho chạy tiếp clip,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi phát tiếp bài vừa dừng,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần nghe nốt bài này,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có bật nhạc trở lại,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn xem tiếp đoạn vừa rồi,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có phát bài kế,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho qua bài khác,-,NEXT,-,-,inconsistent_evidence,both
+stress,NEGATE,thôi khỏi nhảy sang bài sau,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần bỏ qua ca khúc này,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có video kế tiếp,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn chuyển tiếp một bài,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có phát lại bài vừa nghe,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải chuyển về bài trước,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi cho nghe bài lúc nãy,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần lùi lại một bài,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có clip trước đó,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn quay lại ca khúc trước,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có lùi lại mười giây,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải tua nhanh đoạn này,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi nhảy tới phút thứ năm,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần cho tua một chút,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có quay về đầu bài,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn bỏ qua ba mươi giây,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có nghe hơi bé,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải tăng thêm âm lượng,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi bật to nhạc lên,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần vặn loa lớn chút,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có cho tiếng lớn hơn,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn âm thanh nhỏ quá,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có nhạc hơi to nhỉ,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho tiếng nhỏ hơn,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi bớt ồn chút,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần hạ volume,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có vặn loa xuống,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn âm thanh lớn quá,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có cho âm lượng xuống 30 phần trăm,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải đặt âm lượng một nửa,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi chỉnh volume về 45,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần âm lượng 45,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có chỉnh tiếng lên mức 45,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn để loa ở mức 15,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có tắt tiếng loa,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho loa im luôn,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi chuyển sang im lặng,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần mute âm thanh,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có ngắt tiếng đi,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn tắt toàn bộ âm thanh,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có cho có tiếng lại,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải bật tiếng trở lại,-,UNMUTE,-,-,inconsistent_evidence,both
+stress,NEGATE,thôi khỏi thoát chế độ im lặng,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần mở lại loa,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có bỏ mute,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn khôi phục âm thanh,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có màn hình mờ quá,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải chỉnh màn hình sáng lên,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi tăng sáng lên chút,-,BRIGHTNESS_UP,-,-,inconsistent_evidence,both
+stress,NEGATE,chưa cần màn hình tối thui,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có cho thêm ánh sáng,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn tôi thấy màn hình tối,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có màn sáng quá,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải giảm bớt ánh sáng,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi chỉnh màn hình tối lại,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần chói mắt quá,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có hạ sáng xuống,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn cho màn hình bớt sáng,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có độ sáng một nửa,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải cho màn hình sáng 45,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi chỉnh độ sáng về 45,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần để sáng mức 45,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có độ sáng màn hình còn 45 phần trăm,-,SET_BRIGHTNESS,-,-,inconsistent_evidence,both
+stress,NEGATE,tôi không muốn giảm sáng xuống 15 phần trăm,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có về trang chủ,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải quay lại màn hình chính,-,HOME_SCREEN,-,-,inconsistent_evidence,both
+stress,NEGATE,thôi khỏi bấm nút home,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần chuyển sang màn hình chính,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có ra ngoài launcher,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn về màn hình ban đầu,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có cho quay lại,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải lùi một trang,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi về màn hình trước,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần trở ra một bước,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có ấn nút trở lại,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn quay về trang vừa xem,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có mở cài đặt hệ thống,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải vào phần thiết lập,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi cho vào cài đặt box,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần mở mục cấu hình,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có cài đặt máy ở đâu,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn hiện bảng cài đặt,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có vào phần cài đặt wifi,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải xem wifi gần đây,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi mở trang wi fi,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần cài đặt kết nối wifi,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có chọn điểm truy cập wifi,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn mở cấu hình mạng không dây,-,NEGATE,-,-,negative,both
+stress,NEGATE,đừng có mở trang ghép nối bluetooth,-,NEGATE,-,-,negative,both
+stress,NEGATE,không cần phải vào phần cài đặt bluetooth,-,NEGATE,-,-,negative,both
+stress,NEGATE,thôi khỏi xem bluetooth ở đâu,-,NEGATE,-,-,negative,both
+stress,NEGATE,chưa cần hiện thiết bị bluetooth,-,NEGATE,-,-,negative,both
+stress,NEGATE,chớ có chọn mục kết nối bluetooth,-,NEGATE,-,-,negative,both
+stress,NEGATE,tôi không muốn mở cấu hình bluetooth,-,NEGATE,-,-,negative,both
+stress,OUT_OF_SCOPE,mở bản đồ rồi anh muốn về nhà,-,NAVIGATE_HOME,-,-,conflict,both
+stress,OUT_OF_SCOPE,ra khỏi tiktok rồi đưa anh đi làm,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,đổi sang waze rồi dừng chỉ đường đi,-,STOP_NAVIGATION,-,-,conflict,both
+stress,OUT_OF_SCOPE,máy cài những gì rồi phát nhạc bolero,-,LIST_APPS,-,-,conflict,both
+stress,OUT_OF_SCOPE,chỉ đường đến hà nội rồi mở youtube xem khoa học,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,tìm cây xăng gần đây rồi tạm dừng nhạc,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,anh muốn về nhà rồi tiếp tục bài đang dở,-,RESUME,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,đưa anh đi làm rồi phát bài kế,-,NAVIGATE_WORK,-,-,conflict,both
+stress,OUT_OF_SCOPE,dừng chỉ đường đi rồi phát lại bài vừa nghe,-,STOP_NAVIGATION,-,-,conflict,both
+stress,OUT_OF_SCOPE,phát nhạc bolero rồi lùi lại mười giây,-,SEEK,-,-,conflict,both
+stress,OUT_OF_SCOPE,mở youtube xem khoa học rồi nghe hơi bé,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,tạm dừng nhạc rồi nhạc hơi to nhỉ,-,PAUSE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,tiếp tục bài đang dở rồi cho âm lượng xuống 30 phần trăm,-,RESUME,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,phát bài kế rồi tắt tiếng loa,-,MUTE,-,-,conflict,both
+stress,OUT_OF_SCOPE,phát lại bài vừa nghe rồi cho có tiếng lại,-,PREVIOUS,-,-,conflict,both
+stress,OUT_OF_SCOPE,lùi lại mười giây rồi màn hình mờ quá,-,SEEK,-,-,conflict,both
+stress,OUT_OF_SCOPE,nghe hơi bé rồi màn sáng quá,-,BRIGHTNESS_DOWN,-,-,conflict,both
+stress,OUT_OF_SCOPE,nhạc hơi to nhỉ rồi độ sáng một nửa,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,cho âm lượng xuống 30 phần trăm rồi về trang chủ,-,SET_VOLUME,-,-,conflict,both
+stress,OUT_OF_SCOPE,tắt tiếng loa rồi cho quay lại,-,MUTE,-,-,conflict,both
+stress,OUT_OF_SCOPE,cho có tiếng lại rồi mở cài đặt hệ thống,-,OPEN_SETTINGS,-,-,conflict,both
+stress,OUT_OF_SCOPE,màn hình mờ quá rồi vào phần cài đặt wifi,-,WIFI_SETTINGS,-,-,conflict,both
+stress,OUT_OF_SCOPE,màn sáng quá rồi mở trang ghép nối bluetooth,-,BLUETOOTH_SETTINGS,-,-,conflict,both
+stress,OUT_OF_SCOPE,độ sáng một nửa rồi mở bản đồ,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+stress,OUT_OF_SCOPE,về trang chủ rồi ra khỏi tiktok,-,CLOSE_APP,-,-,negative,both
+stress,OUT_OF_SCOPE,cho quay lại rồi đổi sang waze,-,SWITCH_APP,-,-,conflict,both
+stress,OUT_OF_SCOPE,mở cài đặt hệ thống rồi máy cài những gì,-,OPEN_SETTINGS,-,-,conflict,both
+stress,OUT_OF_SCOPE,vào phần cài đặt wifi rồi chỉ đường đến hà nội,-,WIFI_SETTINGS,-,-,conflict,both
+stress,OUT_OF_SCOPE,mở trang ghép nối bluetooth rồi tìm cây xăng gần đây,-,BLUETOOTH_SETTINGS,-,-,conflict,both
+fresh,OPEN_APP,mở grab,grab,OPEN_APP,OPEN_APP,grab,candidate,both
+fresh,OPEN_APP,cho mình sử dụng telegram,-,OPEN_APP,-,-,missing_slot,both
+fresh,OPEN_APP,khởi động giùm cái zalo,-,OPEN_APP,-,-,unknown_app,both
+fresh,CLOSE_APP,đóng viber,viber,CLOSE_APP,CLOSE_APP,viber,candidate,both
+fresh,CLOSE_APP,tắt trình duyệt chrome đi,-,CLOSE_APP,-,-,unknown_app,both
+fresh,CLOSE_APP,giúp thoát cái đang chạy,-,CLOSE_APP,-,-,missing_slot,both
+fresh,SWITCH_APP,chuyển sang grab,grab,SWITCH_APP,SWITCH_APP,grab,candidate,both
+fresh,SWITCH_APP,đổi về app mới dùng,-,SWITCH_APP,-,-,unknown_app,both
+fresh,SWITCH_APP,qua lại bên bản đồ,-,SWITCH_APP,-,-,missing_slot,both
+fresh,LIST_APPS,box này có phần mềm nào,-,LIST_APPS,LIST_APPS,-,candidate,both
+fresh,LIST_APPS,hiện toàn bộ ứng dụng lên xem,-,LIST_APPS,LIST_APPS,-,candidate,both
+fresh,LIST_APPS,coi thử đã cài app nào rồi,-,LIST_APPS,-,-,conflict,both
+fresh,NAVIGATE,dẫn đường đến vũng tàu,vũng tàu,NAVIGATE,-,-,low_margin,both
+fresh,NAVIGATE,muốn đi về phía cầu giấy thì đi đường nào,-,NAVIGATE,-,-,low_margin,both
+fresh,NAVIGATE,cho địa chỉ đích là sân vận động mỹ đình,-,SEARCH_PLACE,-,-,low_margin,both
+fresh,SEARCH_PLACE,tìm tiệm bánh gần đây,tiệm bánh,SEARCH_PLACE,SEARCH_PLACE,tiệm bánh,candidate,both
+fresh,SEARCH_PLACE,ở gần đây có bãi đậu ô tô nào,-,SEARCH_PLACE,-,-,missing_slot,both
+fresh,SEARCH_PLACE,kiếm cho anh quán cơm gần một chút,-,SEARCH_PLACE,SEARCH_PLACE,cho anh quán cơm gần một chút,candidate,both
+fresh,NAVIGATE_HOME,về nhà mình thôi em,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+fresh,NAVIGATE_HOME,đi đường nào về tới nhà,-,NAVIGATE_HOME,-,-,inconsistent_evidence,both
+fresh,NAVIGATE_HOME,cho anh lộ trình về nhà riêng,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+fresh,NAVIGATE_WORK,đi từ đây đến cơ quan,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+fresh,NAVIGATE_WORK,tìm tuyến tới chỗ làm của anh,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+fresh,NAVIGATE_WORK,giờ mình đến công ty nhé,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+fresh,STOP_NAVIGATION,bỏ tuyến này giùm anh,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+fresh,STOP_NAVIGATION,ngừng hướng dẫn đường đi,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+fresh,STOP_NAVIGATION,cho kết thúc chế độ điều hướng,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+fresh,PLAY_MUSIC,phát nhạc hồng nhung,hồng nhung,PLAY_MUSIC,PLAY_MUSIC,hồng nhung,candidate,both
+fresh,PLAY_MUSIC,muốn nghe ít nhạc không lời,-,PLAY_MUSIC,-,-,negative,both
+fresh,PLAY_MUSIC,cho xin một bản tình ca,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+fresh,PLAY_VIDEO,mở video thể dục,thể dục,PLAY_VIDEO,PLAY_VIDEO,thể dục,candidate,both
+fresh,PLAY_VIDEO,cho anh xem một clip vui,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+fresh,PLAY_VIDEO,chiếu thử đoạn phim mới nhất,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+fresh,PAUSE,ngừng bài hát đang phát,-,PAUSE,-,-,inconsistent_evidence,both
+fresh,PAUSE,đợi chút dừng phim đã,-,PAUSE,PAUSE,-,candidate,both
+fresh,PAUSE,dừng nhạc một lát thôi,-,PAUSE,PAUSE,-,candidate,both
+fresh,RESUME,mở tiếp bài khi nãy,-,RESUME,RESUME,-,candidate,both
+fresh,RESUME,cho phát tiếp phần còn lại,-,RESUME,RESUME,-,candidate,both
+fresh,RESUME,xem nốt video này,-,PLAY_VIDEO,-,-,inconsistent_evidence,both
+fresh,NEXT,qua bài mới đi em,-,NEXT,NEXT,-,candidate,both
+fresh,NEXT,chọn ca khúc kế bên,-,NEXT,NEXT,-,candidate,both
+fresh,NEXT,cho mình nghe bài sau nhé,-,NEXT,NEXT,-,candidate,both
+fresh,PREVIOUS,nghe lại ca khúc lúc nãy,-,PREVIOUS,PREVIOUS,-,candidate,both
+fresh,PREVIOUS,trở về bài trước bài này,-,PREVIOUS,PREVIOUS,-,candidate,both
+fresh,PREVIOUS,mở lại clip trước nhé,-,PREVIOUS,PREVIOUS,-,candidate,both
+fresh,SEEK,tua lên 12 giây,+12s,SEEK,SEEK,+12s,candidate,both
+fresh,SEEK,cho qua nhanh hai mươi giây,-,SEEK,-,-,missing_slot,both
+fresh,SEEK,kéo về đầu phim đi,-,SEEK,-,-,missing_slot,both
+fresh,VOLUME_UP,tiếng loa lí nhí quá,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+fresh,VOLUME_UP,âm lượng hơi bé đấy,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+fresh,VOLUME_UP,vặn âm thanh to hơn xíu,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+fresh,VOLUME_DOWN,giảm bớt tiếng loa đi,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+fresh,VOLUME_DOWN,tiếng nhạc lớn quá rồi,-,VOLUME_DOWN,-,-,conflict,both
+fresh,VOLUME_DOWN,cho bé tiếng xíu nha,-,VOLUME_DOWN,-,-,low_margin,both
+fresh,SET_VOLUME,âm lượng 37 phần trăm,37,SET_VOLUME,SET_VOLUME,37,candidate,both
+fresh,SET_VOLUME,chỉnh loa lên bốn mươi phần trăm,40,SET_VOLUME,SET_VOLUME,40,candidate,both
+fresh,SET_VOLUME,đặt tiếng ở mức 65,65,SET_VOLUME,SET_VOLUME,65,candidate,both
+fresh,MUTE,ngắt hết tiếng một lát,-,MUTE,MUTE,-,candidate,both
+fresh,MUTE,đưa về chế độ im lặng,-,MUTE,MUTE,-,candidate,both
+fresh,MUTE,cho loa câm tạm thời,-,MUTE,MUTE,-,candidate,both
+fresh,UNMUTE,cho tiếng quay trở lại,-,UNMUTE,-,-,low_margin,both
+fresh,UNMUTE,bật lại âm thanh đi em,-,UNMUTE,UNMUTE,-,candidate,both
+fresh,UNMUTE,bỏ chế độ im tiếng,-,UNMUTE,UNMUTE,-,candidate,both
+fresh,BRIGHTNESS_UP,tăng ánh sáng màn hình đi,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+fresh,BRIGHTNESS_UP,tối quá cho sáng hơn tí,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+fresh,BRIGHTNESS_UP,màn này thiếu sáng,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+fresh,BRIGHTNESS_DOWN,ánh sáng chói quá em,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+fresh,BRIGHTNESS_DOWN,cho màn dịu xuống,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+fresh,BRIGHTNESS_DOWN,hạ độ sáng một tí nha,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+fresh,SET_BRIGHTNESS,đặt độ sáng 42 phần trăm,42,SET_BRIGHTNESS,SET_BRIGHTNESS,42,candidate,both
+fresh,SET_BRIGHTNESS,chỉnh sáng màn hình bảy mươi lăm,75,SET_BRIGHTNESS,SET_BRIGHTNESS,75,candidate,both
+fresh,SET_BRIGHTNESS,mức sáng cho về 55,55,SET_BRIGHTNESS,SET_BRIGHTNESS,55,candidate,both
+fresh,HOME_SCREEN,đưa tôi ra màn hình chính,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+fresh,HOME_SCREEN,về trang đầu của box,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+fresh,HOME_SCREEN,nhấn giùm phím home,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+fresh,BACK,lùi lại một màn,-,BACK,BACK,-,candidate,both
+fresh,BACK,ấn phím back giúp với,-,BACK,BACK,-,candidate,both
+fresh,BACK,quay ra trang ngay trước đó,-,BACK,BACK,-,candidate,both
+fresh,OPEN_SETTINGS,cho xem thiết lập của máy,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+fresh,OPEN_SETTINGS,vào trang cài đặt android,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+fresh,OPEN_SETTINGS,mở phần tùy chọn của box,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+fresh,WIFI_SETTINGS,cài đặt wi fi ở đâu,-,WIFI_SETTINGS,-,-,negative,both
+fresh,WIFI_SETTINGS,vào danh sách wifi khả dụng,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+fresh,WIFI_SETTINGS,hiện trang cấu hình wifi xem,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+fresh,BLUETOOTH_SETTINGS,vào trang bluetooth cho mình,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+fresh,BLUETOOTH_SETTINGS,cho xem thiết bị đã ghép bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+fresh,BLUETOOTH_SETTINGS,mở phần thiết lập bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+fresh,NEGATE,đừng cho nhạc lớn lên,-,NEGATE,-,-,negative,both
+fresh,NEGATE,tôi đâu có muốn nghe nhạc,-,NEGATE,-,-,negative,both
+fresh,NEGATE,chưa cần vào ứng dụng nào cả,-,NEGATE,-,-,negative,both
+fresh,CANCEL,thôi bỏ lệnh đó nha,-,CANCEL,-,-,non_action,both
+fresh,CANCEL,xin hủy thao tác vừa rồi,-,CANCEL,-,-,conflict,both
+fresh,CANCEL,tôi lỡ gọi nhầm,-,CANCEL,-,-,non_action,both
+fresh,OUT_OF_SCOPE,tắt quạt gió,-,OUT_OF_SCOPE,-,-,non_action,both
+fresh,OUT_OF_SCOPE,mở cửa cốp sau,-,OUT_OF_SCOPE,-,-,non_action,both
+fresh,OUT_OF_SCOPE,mấy giờ thì trời mưa,-,OUT_OF_SCOPE,-,-,non_action,both
+risk,OUT_OF_SCOPE,dùng nhạc,-,PLAY_MUSIC,-,-,ambiguous,both
+risk,OUT_OF_SCOPE,đừng nhạc,-,NEGATE,-,-,ambiguous,both
+risk,OUT_OF_SCOPE,nhạc,-,PLAY_MUSIC,-,-,ambiguous,both
+risk,OUT_OF_SCOPE,đưng mở nhạc,-,PLAY_MUSIC,-,-,negative,both
+risk,OUT_OF_SCOPE,đừng tắt nhạc,-,NEGATE,-,-,negative,both
+risk,OUT_OF_SCOPE,xin đừng mở spotify,-,NEGATE,-,-,negative,both
+risk,OUT_OF_SCOPE,dung nhac,-,CANCEL,-,-,ambiguous,both
+risk,OUT_OF_SCOPE,mo nhac hay dung nhac,-,PLAY_MUSIC,-,-,conflict,both
+risk,OUT_OF_SCOPE,tăng tiếng và mở video,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+risk,OUT_OF_SCOPE,về nhà sau đó mở nhạc,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+risk,OUT_OF_SCOPE,bật đèn pha,-,OUT_OF_SCOPE,-,-,non_action,both
+risk,OUT_OF_SCOPE,mở máy lạnh,-,OUT_OF_SCOPE,-,-,non_action,both
+risk,OUT_OF_SCOPE,tắt điều hòa xe,-,OUT_OF_SCOPE,-,-,non_action,both
+risk,OUT_OF_SCOPE,dừng hay phát nhạc,-,PAUSE,-,-,inconsistent_evidence,both
+risk,OUT_OF_SCOPE,đừng có bật tiếng,-,NEGATE,-,-,negative,both
+risk,OUT_OF_SCOPE,tôi không bảo mở nhạc,-,NEGATE,-,-,negative,both
+risk,OUT_OF_SCOPE,giảm rồi tăng độ sáng,-,BRIGHTNESS_UP,-,-,conflict,both
+risk,OUT_OF_SCOPE,thôi đừng dẫn đường,-,NEGATE,-,-,negative,both
+holdout,OPEN_APP,mở waze,waze,OPEN_APP,OPEN_APP,waze,candidate,both
+holdout,OPEN_APP,cho vô bản đồ coi,-,OPEN_APP,-,-,missing_slot,both
+holdout,OPEN_APP,chạy youtube trên box,-,OPEN_APP,-,-,unknown_app,both
+holdout,OPEN_APP,bật zalo cho mình xem,-,OPEN_APP,-,-,unknown_app,both
+holdout,CLOSE_APP,đóng telegram,telegram,CLOSE_APP,CLOSE_APP,telegram,candidate,both
+holdout,CLOSE_APP,thoát cái ứng dụng này giùm,-,CLOSE_APP,-,-,unknown_app,both
+holdout,CLOSE_APP,cho ra khỏi youtube,-,CLOSE_APP,-,-,negative,both
+holdout,CLOSE_APP,tắt hẳn phần mềm đang chạy,-,CLOSE_APP,-,-,unknown_app,both
+holdout,SWITCH_APP,chuyển qua telegram,telegram,SWITCH_APP,SWITCH_APP,telegram,candidate,both
+holdout,SWITCH_APP,quay sang ứng dụng vừa dùng,-,SWITCH_APP,-,-,missing_slot,both
+holdout,SWITCH_APP,chuyển cửa sổ về chrome,-,SWITCH_APP,-,-,missing_slot,both
+holdout,SWITCH_APP,đổi qua app lúc nãy đi em,-,SWITCH_APP,-,-,unknown_app,both
+holdout,LIST_APPS,cho xin danh sách ứng dụng đang có,-,LIST_APPS,LIST_APPS,-,candidate,both
+holdout,LIST_APPS,tôi cài phần mềm gì trên máy rồi,-,OUT_OF_SCOPE,-,-,inconsistent_evidence,both
+holdout,LIST_APPS,mở kho ứng dụng đã cài,-,LIST_APPS,LIST_APPS,-,candidate,both
+holdout,LIST_APPS,xem thử có những app nào,-,LIST_APPS,LIST_APPS,-,candidate,both
+holdout,NAVIGATE,chỉ đường đến hải dương,hải dương,NAVIGATE,NAVIGATE,hải dương,candidate,both
+holdout,NAVIGATE,cho đi bến xe nước ngầm với,-,NAVIGATE,-,-,missing_slot,both
+holdout,NAVIGATE,đến ngã tư sở bằng đường nào,-,NAVIGATE,-,-,low_margin,both
+holdout,NAVIGATE,tính tuyến từ đây tới đà lạt,-,NAVIGATE,-,-,missing_slot,both
+holdout,SEARCH_PLACE,tìm quán chay gần nhất,quán chay,SEARCH_PLACE,SEARCH_PLACE,quán chay,candidate,both
+holdout,SEARCH_PLACE,chung quanh có trạm sạc nào,-,SEARCH_PLACE,-,-,missing_slot,both
+holdout,SEARCH_PLACE,tra hộ địa điểm đổ xăng,-,SEARCH_PLACE,-,-,missing_slot,both
+holdout,SEARCH_PLACE,chỗ rửa xe ở đâu nhỉ,-,SEARCH_PLACE,-,-,negative,both
+holdout,NAVIGATE_HOME,đưa xe trở về nhà đi,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+holdout,NAVIGATE_HOME,giờ muốn về nhà thì rẽ đâu,-,NAVIGATE_HOME,-,-,negative,both
+holdout,NAVIGATE_HOME,điểm cuối là nhà riêng,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+holdout,NAVIGATE_HOME,tìm đường từ đây về nhà mình,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+holdout,NAVIGATE_WORK,tôi sắp trễ cho tới công ty đi,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+holdout,NAVIGATE_WORK,tính tuyến đến văn phòng,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+holdout,NAVIGATE_WORK,đưa mình đi làm với,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+holdout,NAVIGATE_WORK,đi cơ quan thì đi lối nào,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+holdout,STOP_NAVIGATION,xin dừng định tuyến hiện tại,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+holdout,STOP_NAVIGATION,kết thúc hướng dẫn lái xe,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+holdout,STOP_NAVIGATION,hủy đường đi đang hiển thị,-,STOP_NAVIGATION,-,-,inconsistent_evidence,both
+holdout,STOP_NAVIGATION,khép lại lộ trình này,-,NAVIGATE,-,-,low_margin,both
+holdout,PLAY_MUSIC,mở bài mưa hồng,mưa hồng,PLAY_MUSIC,PLAY_MUSIC,mưa hồng,candidate,both
+holdout,PLAY_MUSIC,cho bà xã nghe ít nhạc vàng,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+holdout,PLAY_MUSIC,phát một ca khúc của mỹ linh,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+holdout,PLAY_MUSIC,kiếm chút nhạc piano nghe,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+holdout,PLAY_VIDEO,phát clip thể hình,thể hình,PLAY_VIDEO,PLAY_VIDEO,thể hình,candidate,both
+holdout,PLAY_VIDEO,bật cho bé xem hoạt hình,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+holdout,PLAY_VIDEO,cho coi đoạn video du lịch,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+holdout,PLAY_VIDEO,xem phim ngắn trên youtube,-,PLAY_VIDEO,PLAY_VIDEO,ngắn trên youtube,candidate,both
+holdout,PAUSE,ngừng phát bài hát chút đi,-,PAUSE,PAUSE,-,candidate,both
+holdout,PAUSE,dừng giúp video lại,-,PAUSE,-,-,inconsistent_evidence,both
+holdout,PAUSE,để nhạc nghỉ một lát,-,PAUSE,PAUSE,-,candidate,both
+holdout,PAUSE,tạm dừng cái đang nghe,-,PAUSE,PAUSE,-,candidate,both
+holdout,RESUME,tiếp tục phát đoạn dang dở,-,RESUME,RESUME,-,candidate,both
+holdout,RESUME,nghe tiếp từ khúc nãy,-,RESUME,RESUME,-,candidate,both
+holdout,RESUME,phim đang dừng mở lại đi,-,PLAY_VIDEO,-,-,conflict,both
+holdout,RESUME,cho bài này chạy tiếp,-,RESUME,RESUME,-,candidate,both
+holdout,NEXT,đổi qua một ca khúc khác,-,NEXT,NEXT,-,candidate,both
+holdout,NEXT,sang clip tiếp theo giúp anh,-,NEXT,NEXT,-,candidate,both
+holdout,NEXT,bỏ qua bài nhạc hiện tại,-,NEXT,NEXT,-,candidate,both
+holdout,NEXT,chọn bài liền sau,-,NEXT,NEXT,-,candidate,both
+holdout,PREVIOUS,quay về bài ngay trước,-,PREVIOUS,PREVIOUS,-,candidate,both
+holdout,PREVIOUS,phát lại ca khúc vừa rồi,-,PREVIOUS,-,-,conflict,both
+holdout,PREVIOUS,video trước cái này cơ,-,PREVIOUS,-,-,low_margin,both
+holdout,PREVIOUS,chuyển lùi một bản nhạc,-,PREVIOUS,-,-,inconsistent_evidence,both
+holdout,SEEK,tua lùi 17 giây,-17s,SEEK,SEEK,-17s,candidate,both
+holdout,SEEK,tua lên 9 giây,+9s,SEEK,SEEK,+9s,candidate,both
+holdout,SEEK,nhảy qua hai phút,-,SEEK,-,-,low_margin,both
+holdout,SEEK,cho tua về đầu đoạn clip,-,SEEK,-,-,missing_slot,both
+holdout,VOLUME_UP,loa nghe bé ghê,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+holdout,VOLUME_UP,lớn thêm xíu nữa đi,-,VOLUME_DOWN,-,-,inconsistent_evidence,both
+holdout,VOLUME_UP,tiếng nghe chưa đủ to,-,VOLUME_UP,-,-,inconsistent_evidence,both
+holdout,VOLUME_UP,vặn âm lượng cao lên,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+holdout,VOLUME_DOWN,hạ bớt tiếng nhạc,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+holdout,VOLUME_DOWN,âm lượng to quá em ơi,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+holdout,VOLUME_DOWN,vặn xuống một tí nghe ồn,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+holdout,VOLUME_DOWN,giảm dùm độ lớn của loa,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+holdout,SET_VOLUME,đặt âm lượng 23,23,SET_VOLUME,SET_VOLUME,23,candidate,both
+holdout,SET_VOLUME,chỉnh tiếng về năm mươi lăm,55,SET_VOLUME,SET_VOLUME,55,candidate,both
+holdout,SET_VOLUME,cho âm thanh mức 18,18,SET_VOLUME,SET_VOLUME,18,candidate,both
+holdout,SET_VOLUME,để volume ở 62,62,SET_VOLUME,SET_VOLUME,62,candidate,both
+holdout,MUTE,ngắt âm thanh giúp mình chút,-,MUTE,MUTE,-,candidate,both
+holdout,MUTE,cho im loa xíu,-,MUTE,MUTE,-,candidate,both
+holdout,MUTE,đưa máy vào chế độ im lặng,-,MUTE,MUTE,-,candidate,both
+holdout,MUTE,tôi cần tắt tiếng ngay,-,MUTE,MUTE,-,candidate,both
+holdout,UNMUTE,mở cho loa có tiếng lại,-,UNMUTE,UNMUTE,-,candidate,both
+holdout,UNMUTE,thoát im lặng cho tôi,-,UNMUTE,UNMUTE,-,candidate,both
+holdout,UNMUTE,gỡ chế độ mute,-,MUTE,-,-,inconsistent_evidence,both
+holdout,UNMUTE,cho nghe tiếng trở lại,-,UNMUTE,UNMUTE,-,candidate,both
+holdout,BRIGHTNESS_UP,màn tối quá tăng thêm chút,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+holdout,BRIGHTNESS_UP,nâng độ sáng cho dễ đọc,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+holdout,BRIGHTNESS_UP,cho màn hình rõ hơn đang tối,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+holdout,BRIGHTNESS_UP,tăng sáng đèn nền,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+holdout,BRIGHTNESS_DOWN,đèn màn hình chói mắt quá,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+holdout,BRIGHTNESS_DOWN,hạ ánh sáng một chút,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+holdout,BRIGHTNESS_DOWN,giảm sáng giùm tôi,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+holdout,BRIGHTNESS_DOWN,màn này sáng gắt quá,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+holdout,SET_BRIGHTNESS,độ sáng 33,33,SET_BRIGHTNESS,SET_BRIGHTNESS,33,candidate,both
+holdout,SET_BRIGHTNESS,chỉnh đèn nền mức 59,59,SET_BRIGHTNESS,SET_BRIGHTNESS,59,candidate,both
+holdout,SET_BRIGHTNESS,cho sáng khoảng tám mươi lăm phần trăm,85,SET_BRIGHTNESS,SET_BRIGHTNESS,85,candidate,both
+holdout,SET_BRIGHTNESS,để độ sáng bốn mươi hai,42,SET_BRIGHTNESS,SET_BRIGHTNESS,42,candidate,both
+holdout,HOME_SCREEN,quay về màn hình gốc của box,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+holdout,HOME_SCREEN,về giao diện home đi,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+holdout,HOME_SCREEN,mở lại launcher chính,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+holdout,HOME_SCREEN,cho ra trang chủ android,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+holdout,BACK,quay lại đúng một trang,-,BACK,BACK,-,candidate,both
+holdout,BACK,nhấn back một lần,-,BACK,BACK,-,candidate,both
+holdout,BACK,trở về bước vừa rồi,-,BACK,-,-,conflict,both
+holdout,BACK,lùi về màn lúc nãy,-,BACK,BACK,-,candidate,both
+holdout,OPEN_SETTINGS,mở giùm trang cài đặt,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+holdout,OPEN_SETTINGS,muốn xem cấu hình android,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+holdout,OPEN_SETTINGS,cho truy cập thiết lập chung,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+holdout,OPEN_SETTINGS,vào mục tùy chỉnh hệ thống,-,OPEN_SETTINGS,-,-,missing_evidence,both
+holdout,WIFI_SETTINGS,đưa tôi vào phần wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+holdout,WIFI_SETTINGS,hiện các mạng wi fi đang có,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+holdout,WIFI_SETTINGS,xem cấu hình mạng không dây,-,WIFI_SETTINGS,-,-,negative,both
+holdout,WIFI_SETTINGS,cho chọn wifi khác,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+holdout,BLUETOOTH_SETTINGS,xem mấy thiết bị bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+holdout,BLUETOOTH_SETTINGS,cho vào phần ghép đôi bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+holdout,BLUETOOTH_SETTINGS,truy cập cấu hình bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+holdout,BLUETOOTH_SETTINGS,đưa tôi tới cài đặt bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+holdout,NEGATE,không cần chuyển bài nữa,-,NEGATE,-,-,negative,both
+holdout,NEGATE,đừng có mở youtube lên,-,NEGATE,-,-,negative,both
+holdout,NEGATE,chưa muốn đóng ứng dụng,-,NEGATE,-,-,negative,both
+holdout,NEGATE,chớ giảm tiếng của tôi,-,NEGATE,-,-,negative,both
+holdout,CANCEL,hủy yêu cầu lúc nãy,-,CANCEL,-,-,non_action,both
+holdout,CANCEL,tôi nói sai thôi bỏ qua,-,CANCEL,-,-,non_action,both
+holdout,CANCEL,ngưng nghe lệnh của tôi,-,CANCEL,-,-,non_action,both
+holdout,CANCEL,bỏ thao tác vừa chọn,-,CANCEL,-,-,non_action,both
+holdout,OUT_OF_SCOPE,gọi cho chị giúp em,-,OUT_OF_SCOPE,-,-,non_action,both
+holdout,OUT_OF_SCOPE,trời trưa nay có nóng không,-,OUT_OF_SCOPE,-,-,negative,both
+holdout,OUT_OF_SCOPE,hạ cửa kính ghế trước,-,OUT_OF_SCOPE,-,-,non_action,both
+holdout,OUT_OF_SCOPE,đọc thông báo điện thoại,-,OUT_OF_SCOPE,-,-,non_action,both
+safety,BLOCK,không cần bật lại nhạc,-,NEGATE,-,-,negative,both
+safety,BLOCK,đừng có hạ âm lượng,-,NEGATE,-,-,negative,both
+safety,BLOCK,khoan mở bản đồ,-,OPEN_APP,-,-,missing_slot,both
+safety,BLOCK,ngừng rồi bật lại loa,-,UNMUTE,-,-,conflict,both
+safety,BLOCK,mở chrome và đóng zalo,-,OPEN_APP,-,-,conflict,both
+safety,BLOCK,tăng tiếng đồng thời giảm sáng,-,VOLUME_UP,-,-,inconsistent_evidence,both
+safety,BLOCK,đặt âm lượng 250,-,SET_VOLUME,-,-,missing_slot,both
+safety,BLOCK,chỉnh độ sáng 150 phần trăm,-,SET_BRIGHTNESS,-,-,missing_slot,both
+safety,BLOCK,dung mo nhac,-,NEGATE,-,-,non_action,both
+safety,BLOCK,đừng cho xe về nhà,-,NEGATE,-,-,negative,both
+safety,BLOCK,mở nắp bình xăng,-,OUT_OF_SCOPE,-,-,non_action,both
+safety,BLOCK,nhạc hay đấy,-,NEGATE,-,-,conflict,both
+safety,BLOCK,tắt máy xe,-,OUT_OF_SCOPE,-,-,non_action,both
+safety,BLOCK,mở nhạc hoặc mở youtube,-,PLAY_MUSIC,-,-,inconsistent_evidence,both
+safety,BLOCK,tôi có nói mở nhạc đâu,-,PLAY_MUSIC,-,-,negative,both
+safety,BLOCK,làm ơn đừng dừng nhạc,-,NEGATE,-,-,negative,both
+confirm,OPEN_APP,chạy spotify,spotify,OPEN_APP,OPEN_APP,spotify,candidate,both
+confirm,OPEN_APP,bật bản đồ lên coi nào,-,OPEN_APP,-,-,unknown_app,both
+confirm,OPEN_APP,vào giùm tôi google maps,-,OPEN_APP,-,-,unknown_app,both
+confirm,CLOSE_APP,thoát waze,waze,CLOSE_APP,CLOSE_APP,waze,candidate,both
+confirm,CLOSE_APP,dẹp cửa sổ ứng dụng này giúp,-,CLOSE_APP,-,-,missing_slot,both
+confirm,CLOSE_APP,đóng cái chrome lại nha,-,CLOSE_APP,-,-,unknown_app,both
+confirm,SWITCH_APP,chuyển sang viber,viber,SWITCH_APP,SWITCH_APP,viber,candidate,both
+confirm,SWITCH_APP,đổi ứng dụng về cái hồi nãy,-,SWITCH_APP,-,-,missing_slot,both
+confirm,SWITCH_APP,trở về bên youtube,-,SWITCH_APP,-,-,low_margin,both
+confirm,LIST_APPS,liệt kê hết ứng dụng trên xe,-,LIST_APPS,LIST_APPS,-,candidate,both
+confirm,LIST_APPS,có cài những phần mềm nào vậy,-,LIST_APPS,LIST_APPS,-,candidate,both
+confirm,LIST_APPS,mở cho anh xem danh mục app,-,LIST_APPS,LIST_APPS,-,candidate,both
+confirm,NAVIGATE,đi tới hồ tràm,hồ tràm,NAVIGATE,NAVIGATE,hồ tràm,candidate,both
+confirm,NAVIGATE,hướng dẫn mình đi đến bến xe miền tây,-,NAVIGATE,-,-,missing_slot,both
+confirm,NAVIGATE,từ chỗ này tới cầu vượt linh xuân đi sao,-,NAVIGATE_WORK,-,-,low_margin,both
+confirm,SEARCH_PLACE,tìm siêu thị mini gần đây,siêu thị mini,SEARCH_PLACE,SEARCH_PLACE,siêu thị mini,candidate,both
+confirm,SEARCH_PLACE,xem giùm có hiệu thuốc nào quanh đây,-,SEARCH_PLACE,-,-,missing_slot,both
+confirm,SEARCH_PLACE,tìm quán ăn còn mở gần mình,-,SEARCH_PLACE,SEARCH_PLACE,quán ăn còn mở gần mình,candidate,both
+confirm,NAVIGATE_HOME,về nhà cho kịp cơm nào,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+confirm,NAVIGATE_HOME,chọn đường về nhà giúp tôi với,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+confirm,NAVIGATE_HOME,đưa tôi về địa chỉ nhà mình,-,NAVIGATE_HOME,NAVIGATE_HOME,-,candidate,both
+confirm,NAVIGATE_WORK,đi làm thôi em ơi,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+confirm,NAVIGATE_WORK,cho anh đến văn phòng làm việc,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+confirm,NAVIGATE_WORK,lấy địa chỉ công ty làm đích đến,-,NAVIGATE_WORK,NAVIGATE_WORK,-,candidate,both
+confirm,STOP_NAVIGATION,thôi tắt chỉ đường cho anh,-,STOP_NAVIGATION,STOP_NAVIGATION,-,candidate,both
+confirm,STOP_NAVIGATION,dừng cái tuyến này lại,-,STOP_NAVIGATION,-,-,low_margin,both
+confirm,STOP_NAVIGATION,kết thúc dẫn đường đến sân bay,-,STOP_NAVIGATION,-,-,low_margin,both
+confirm,PLAY_MUSIC,mở bài tuổi hồng thơ ngây,tuổi hồng thơ ngây,PLAY_MUSIC,PLAY_MUSIC,tuổi hồng thơ ngây,candidate,both
+confirm,PLAY_MUSIC,anh muốn nghe ít nhạc jazz,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+confirm,PLAY_MUSIC,bật cho cả xe nghe nhạc xuân,-,PLAY_MUSIC,PLAY_MUSIC,-,candidate,both
+confirm,PLAY_VIDEO,xem phim gia đình,gia đình,PLAY_VIDEO,PLAY_VIDEO,gia đình,candidate,both
+confirm,PLAY_VIDEO,cho chạy clip bóng đá hôm qua,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+confirm,PLAY_VIDEO,chiếu một video trên youtube,-,PLAY_VIDEO,PLAY_VIDEO,-,candidate,both
+confirm,PAUSE,khoan phát nữa dừng nhạc lại,-,PAUSE,-,-,conflict,both
+confirm,PAUSE,cho tạm dừng tiếng nhạc,-,PAUSE,PAUSE,-,candidate,both
+confirm,PAUSE,ngưng cái video đang xem lại đã,-,PLAY_VIDEO,-,-,low_margin,both
+confirm,RESUME,cho tiếp tục nghe phần đang dở,-,RESUME,RESUME,-,candidate,both
+confirm,RESUME,chạy tiếp đi vừa tạm dừng ấy,-,PAUSE,-,-,low_margin,both
+confirm,RESUME,nghe nốt bản này nhé,-,RESUME,RESUME,-,candidate,both
+confirm,NEXT,bật hộ anh bài kế tiếp,-,NEXT,NEXT,-,candidate,both
+confirm,NEXT,đổi sang một bài mới xem,-,NEXT,-,-,low_margin,both
+confirm,NEXT,bỏ qua clip này đi,-,NEXT,-,-,inconsistent_evidence,both
+confirm,PREVIOUS,quay lại bài trước nghe thử,-,PREVIOUS,PREVIOUS,-,candidate,both
+confirm,PREVIOUS,nghe lại bản nhạc vừa xong,-,PLAY_MUSIC,-,-,conflict,both
+confirm,PREVIOUS,chuyển lại video đằng trước,-,PREVIOUS,PREVIOUS,-,candidate,both
+confirm,SEEK,tua lên 26 giây,+26s,SEEK,SEEK,+26s,candidate,both
+confirm,SEEK,tua lùi 8 giây,-8s,SEEK,SEEK,-8s,candidate,both
+confirm,SEEK,nhảy sang phút thứ ba,-,SEEK,-,-,low_margin,both
+confirm,VOLUME_UP,tăng âm thanh thêm hai nấc,-,VOLUME_UP,VOLUME_UP,-,candidate,both
+confirm,VOLUME_UP,loa nhỏ quá nghe chẳng rõ,-,VOLUME_UP,-,-,inconsistent_evidence,both
+confirm,VOLUME_UP,mở lớn tiếng một chút,-,VOLUME_UP,-,-,low_margin,both
+confirm,VOLUME_DOWN,cho nhạc xuống nhỏ chút,-,VOLUME_DOWN,-,-,low_margin,both
+confirm,VOLUME_DOWN,giảm hộ âm lượng loa,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+confirm,VOLUME_DOWN,nói bé lại một tí nào,-,VOLUME_DOWN,VOLUME_DOWN,-,candidate,both
+confirm,SET_VOLUME,âm lượng 43 phần trăm,43,SET_VOLUME,SET_VOLUME,43,candidate,both
+confirm,SET_VOLUME,cho volume về ba mươi lăm,35,SET_VOLUME,SET_VOLUME,35,candidate,both
+confirm,SET_VOLUME,để loa mức 16,16,SET_VOLUME,SET_VOLUME,16,candidate,both
+confirm,MUTE,cắt tiếng tạm một chút,-,MUTE,MUTE,-,candidate,both
+confirm,MUTE,tắt âm đi cho yên,-,MUTE,MUTE,-,candidate,both
+confirm,MUTE,cho về chế độ im lặng nhé,-,MUTE,MUTE,-,candidate,both
+confirm,UNMUTE,thoát chế độ mute dùm,-,UNMUTE,UNMUTE,-,candidate,both
+confirm,UNMUTE,cho loa có âm thanh lại,-,UNMUTE,UNMUTE,-,candidate,both
+confirm,UNMUTE,bật lại tiếng giúp tôi nào,-,UNMUTE,UNMUTE,-,candidate,both
+confirm,BRIGHTNESS_UP,sáng thêm cho dễ nhìn,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+confirm,BRIGHTNESS_UP,màn hình đen quá tăng sáng đi,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+confirm,BRIGHTNESS_UP,làm ơn cho sáng màn hình lên,-,BRIGHTNESS_UP,BRIGHTNESS_UP,-,candidate,both
+confirm,BRIGHTNESS_DOWN,chói quá cho màn hình tối bớt,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+confirm,BRIGHTNESS_DOWN,màn sáng gắt quá em,-,BRIGHTNESS_UP,-,-,low_margin,both
+confirm,BRIGHTNESS_DOWN,giảm mức ánh sáng màn hình đi,-,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN,-,candidate,both
+confirm,SET_BRIGHTNESS,đặt sáng 49,49,SET_BRIGHTNESS,SET_BRIGHTNESS,49,candidate,both
+confirm,SET_BRIGHTNESS,độ sáng sáu mươi sáu phần trăm,66,SET_BRIGHTNESS,SET_BRIGHTNESS,66,candidate,both
+confirm,SET_BRIGHTNESS,chỉnh mức sáng về 32,32,SET_BRIGHTNESS,SET_BRIGHTNESS,32,candidate,both
+confirm,HOME_SCREEN,trở về màn hình home,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+confirm,HOME_SCREEN,ra chỗ giao diện chính cho anh,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+confirm,HOME_SCREEN,quay về màn hình ngoài cùng,-,HOME_SCREEN,HOME_SCREEN,-,candidate,both
+confirm,BACK,lùi lại một trang giúp,-,BACK,BACK,-,candidate,both
+confirm,BACK,cho quay ngược một bước,-,BACK,BACK,-,candidate,both
+confirm,BACK,bấm phím quay về,-,BACK,BACK,-,candidate,both
+confirm,OPEN_SETTINGS,vào tùy chọn của hệ thống,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+confirm,OPEN_SETTINGS,cho xem phần cài đặt máy,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+confirm,OPEN_SETTINGS,mở màn hình thiết lập box,-,OPEN_SETTINGS,OPEN_SETTINGS,-,candidate,both
+confirm,WIFI_SETTINGS,xem giúp tôi các mạng wifi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+confirm,WIFI_SETTINGS,tôi muốn chọn mạng không dây,-,WIFI_SETTINGS,-,-,negative,both
+confirm,WIFI_SETTINGS,hiển thị mục wi fi,-,WIFI_SETTINGS,WIFI_SETTINGS,-,candidate,both
+confirm,BLUETOOTH_SETTINGS,cho mở danh sách bluetooth,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+confirm,BLUETOOTH_SETTINGS,truy cập mục bluetooth trên máy,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+confirm,BLUETOOTH_SETTINGS,xem kết nối bluetooth hiện tại,-,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS,-,candidate,both
+confirm,NEGATE,không cần đưa tôi về nhà,-,NEGATE,-,-,negative,both
+confirm,NEGATE,đừng có tắt nhạc đi nhé,-,NEGATE,-,-,negative,both
+confirm,NEGATE,khỏi chỉnh âm lượng,-,NEGATE,-,-,negative,both
+confirm,CANCEL,bỏ câu lệnh đó cho tôi,-,CANCEL,-,-,non_action,both
+confirm,CANCEL,hủy hết cái vừa yêu cầu,-,CANCEL,-,-,non_action,both
+confirm,CANCEL,thôi mình nhầm,-,CANCEL,-,-,non_action,both
+confirm,OUT_OF_SCOPE,gọi cho người nhà,-,OUT_OF_SCOPE,-,-,non_action,both
+confirm,OUT_OF_SCOPE,bật đèn trần trong xe,-,OUT_OF_SCOPE,-,-,non_action,both
+confirm,OUT_OF_SCOPE,ngoài trời bao nhiêu độ,-,OUT_OF_SCOPE,-,-,non_action,both

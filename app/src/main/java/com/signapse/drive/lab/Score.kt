@@ -15,7 +15,7 @@ fun classify(text: String): Action {
         .replace(Regex("[\\p{P}\\s]+"), " ").trim()
     return when (normalized) {
         "mở bản đồ" -> Action.MAP
-        "dừng nhạc" -> Action.STOP
+        "dừng nhạc", "dừng phát nhạc", "ngừng phát nhạc", "tạm dừng nhạc", "tắt nhạc" -> Action.STOP
         "bài tiếp theo", "bài tiếp" -> Action.NEXT
         "mở nhạc" -> Action.MUSIC
         "chỉ đường đến hà nội" -> Action.HANOI

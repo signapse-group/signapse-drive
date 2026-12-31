@@ -1,0 +1,7 @@
+model,config,correct,total
+SVM,0.25,82,96
+SVM,1,82,96
+SVM,4,83,96
+fastText,10,86,96
+fastText,30,86,96
+fastText,60,85,96

@@ -1,0 +1,3692 @@
+split,intent,pattern,text
+train,OPEN_APP,OPEN_APP-00,mở google
+train,OPEN_APP,OPEN_APP-00,mở vlc
+train,OPEN_APP,OPEN_APP-00,mở vietmap
+train,OPEN_APP,OPEN_APP-00,mở facebook
+train,OPEN_APP,OPEN_APP-00,mở netflix
+train,OPEN_APP,OPEN_APP-00,mở gmail
+train,OPEN_APP,OPEN_APP-00,mở nhạc của tui
+train,OPEN_APP,OPEN_APP-00,mở radio
+train,OPEN_APP,OPEN_APP-00,mở zalo
+train,OPEN_APP,OPEN_APP-00,mở chrome
+train,OPEN_APP,OPEN_APP-01,bật zalo
+train,OPEN_APP,OPEN_APP-01,bật vlc
+train,OPEN_APP,OPEN_APP-01,bật nhạc của tui
+train,OPEN_APP,OPEN_APP-01,bật gmail
+train,OPEN_APP,OPEN_APP-01,bật facebook
+train,OPEN_APP,OPEN_APP-01,bật vietmap
+train,OPEN_APP,OPEN_APP-01,bật chrome
+train,OPEN_APP,OPEN_APP-01,bật netflix
+train,OPEN_APP,OPEN_APP-01,bật google
+train,OPEN_APP,OPEN_APP-01,bật radio
+train,OPEN_APP,OPEN_APP-02,chạy vlc
+train,OPEN_APP,OPEN_APP-02,chạy google
+train,OPEN_APP,OPEN_APP-02,chạy nhạc của tui
+train,OPEN_APP,OPEN_APP-02,chạy zalo
+train,OPEN_APP,OPEN_APP-02,chạy vietmap
+train,OPEN_APP,OPEN_APP-02,chạy netflix
+train,OPEN_APP,OPEN_APP-02,chạy gmail
+train,OPEN_APP,OPEN_APP-02,chạy radio
+train,OPEN_APP,OPEN_APP-02,chạy facebook
+train,OPEN_APP,OPEN_APP-02,chạy chrome
+train,OPEN_APP,OPEN_APP-03,khởi động vlc
+train,OPEN_APP,OPEN_APP-03,khởi động vietmap
+train,OPEN_APP,OPEN_APP-03,khởi động google
+train,OPEN_APP,OPEN_APP-03,khởi động facebook
+train,OPEN_APP,OPEN_APP-03,khởi động nhạc của tui
+train,OPEN_APP,OPEN_APP-03,khởi động gmail
+train,OPEN_APP,OPEN_APP-03,khởi động radio
+train,OPEN_APP,OPEN_APP-03,khởi động zalo
+train,OPEN_APP,OPEN_APP-03,khởi động netflix
+train,OPEN_APP,OPEN_APP-03,khởi động chrome
+train,OPEN_APP,OPEN_APP-04,vào nhạc của tui
+train,OPEN_APP,OPEN_APP-04,vào netflix
+train,OPEN_APP,OPEN_APP-04,vào radio
+train,OPEN_APP,OPEN_APP-04,vào zalo
+train,OPEN_APP,OPEN_APP-04,vào facebook
+train,OPEN_APP,OPEN_APP-04,vào chrome
+train,OPEN_APP,OPEN_APP-04,vào vlc
+train,OPEN_APP,OPEN_APP-04,vào google
+train,OPEN_APP,OPEN_APP-04,vào gmail
+train,OPEN_APP,OPEN_APP-04,vào vietmap
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng vlc
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng netflix
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng gmail
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng vietmap
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng facebook
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng radio
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng nhạc của tui
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng chrome
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng google
+train,OPEN_APP,OPEN_APP-05,mở ứng dụng zalo
+train,OPEN_APP,OPEN_APP-06,truy cập vlc
+train,OPEN_APP,OPEN_APP-06,truy cập google
+train,OPEN_APP,OPEN_APP-06,truy cập facebook
+train,OPEN_APP,OPEN_APP-06,truy cập chrome
+train,OPEN_APP,OPEN_APP-06,truy cập vietmap
+train,OPEN_APP,OPEN_APP-06,truy cập nhạc của tui
+train,OPEN_APP,OPEN_APP-06,truy cập gmail
+train,OPEN_APP,OPEN_APP-06,truy cập netflix
+train,OPEN_APP,OPEN_APP-06,truy cập radio
+train,OPEN_APP,OPEN_APP-06,truy cập zalo
+train,OPEN_APP,OPEN_APP-07,mở phần mềm nhạc của tui
+train,OPEN_APP,OPEN_APP-07,mở phần mềm netflix
+train,OPEN_APP,OPEN_APP-07,mở phần mềm zalo
+train,OPEN_APP,OPEN_APP-07,mở phần mềm vietmap
+train,OPEN_APP,OPEN_APP-07,mở phần mềm google
+train,OPEN_APP,OPEN_APP-07,mở phần mềm radio
+train,OPEN_APP,OPEN_APP-07,mở phần mềm vlc
+train,OPEN_APP,OPEN_APP-07,mở phần mềm chrome
+train,OPEN_APP,OPEN_APP-07,mở phần mềm facebook
+train,OPEN_APP,OPEN_APP-07,mở phần mềm gmail
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng vietmap
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng netflix
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng chrome
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng gmail
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng facebook
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng radio
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng google
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng vlc
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng nhạc của tui
+train,OPEN_APP,OPEN_APP-08,bật ứng dụng zalo
+train,OPEN_APP,OPEN_APP-09,cho chạy nhạc của tui
+train,OPEN_APP,OPEN_APP-09,cho chạy google
+train,OPEN_APP,OPEN_APP-09,cho chạy zalo
+train,OPEN_APP,OPEN_APP-09,cho chạy netflix
+train,OPEN_APP,OPEN_APP-09,cho chạy vlc
+train,OPEN_APP,OPEN_APP-09,cho chạy radio
+train,OPEN_APP,OPEN_APP-09,cho chạy vietmap
+train,OPEN_APP,OPEN_APP-09,cho chạy facebook
+train,OPEN_APP,OPEN_APP-09,cho chạy gmail
+train,OPEN_APP,OPEN_APP-09,cho chạy chrome
+dev,OPEN_APP,OPEN_APP-10,vào app telegram
+dev,OPEN_APP,OPEN_APP-11,mình cần mở telegram
+dev,OPEN_APP,OPEN_APP-12,cho xem telegram
+test,OPEN_APP,OPEN_APP-13,mở bản đồ
+test,OPEN_APP,OPEN_APP-14,mở google maps
+test,OPEN_APP,OPEN_APP-15,cho tôi vào youtube
+test,OPEN_APP,OPEN_APP-16,bật giúp cái app tiktok
+test,OPEN_APP,OPEN_APP-17,tôi muốn dùng waze
+test,OPEN_APP,OPEN_APP-18,khởi chạy tiktok
+train,CLOSE_APP,CLOSE_APP-00,đóng nhạc của tui
+train,CLOSE_APP,CLOSE_APP-00,đóng facebook
+train,CLOSE_APP,CLOSE_APP-00,đóng radio
+train,CLOSE_APP,CLOSE_APP-00,đóng vietmap
+train,CLOSE_APP,CLOSE_APP-00,đóng gmail
+train,CLOSE_APP,CLOSE_APP-00,đóng vlc
+train,CLOSE_APP,CLOSE_APP-00,đóng chrome
+train,CLOSE_APP,CLOSE_APP-00,đóng netflix
+train,CLOSE_APP,CLOSE_APP-00,đóng google
+train,CLOSE_APP,CLOSE_APP-00,đóng zalo
+train,CLOSE_APP,CLOSE_APP-01,thoát chrome
+train,CLOSE_APP,CLOSE_APP-01,thoát nhạc của tui
+train,CLOSE_APP,CLOSE_APP-01,thoát vlc
+train,CLOSE_APP,CLOSE_APP-01,thoát gmail
+train,CLOSE_APP,CLOSE_APP-01,thoát netflix
+train,CLOSE_APP,CLOSE_APP-01,thoát facebook
+train,CLOSE_APP,CLOSE_APP-01,thoát google
+train,CLOSE_APP,CLOSE_APP-01,thoát vietmap
+train,CLOSE_APP,CLOSE_APP-01,thoát zalo
+train,CLOSE_APP,CLOSE_APP-01,thoát radio
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng netflix
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng radio
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng vlc
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng nhạc của tui
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng chrome
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng zalo
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng vietmap
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng facebook
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng google
+train,CLOSE_APP,CLOSE_APP-02,tắt ứng dụng gmail
+train,CLOSE_APP,CLOSE_APP-03,đóng app zalo
+train,CLOSE_APP,CLOSE_APP-03,đóng app facebook
+train,CLOSE_APP,CLOSE_APP-03,đóng app radio
+train,CLOSE_APP,CLOSE_APP-03,đóng app vlc
+train,CLOSE_APP,CLOSE_APP-03,đóng app vietmap
+train,CLOSE_APP,CLOSE_APP-03,đóng app google
+train,CLOSE_APP,CLOSE_APP-03,đóng app gmail
+train,CLOSE_APP,CLOSE_APP-03,đóng app chrome
+train,CLOSE_APP,CLOSE_APP-03,đóng app nhạc của tui
+train,CLOSE_APP,CLOSE_APP-03,đóng app netflix
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi gmail
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi zalo
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi vietmap
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi netflix
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi facebook
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi chrome
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi radio
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi nhạc của tui
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi vlc
+train,CLOSE_APP,CLOSE_APP-04,thoát khỏi google
+train,CLOSE_APP,CLOSE_APP-05,tắt zalo
+train,CLOSE_APP,CLOSE_APP-05,tắt nhạc của tui
+train,CLOSE_APP,CLOSE_APP-05,tắt google
+train,CLOSE_APP,CLOSE_APP-05,tắt vlc
+train,CLOSE_APP,CLOSE_APP-05,tắt radio
+train,CLOSE_APP,CLOSE_APP-05,tắt vietmap
+train,CLOSE_APP,CLOSE_APP-05,tắt facebook
+train,CLOSE_APP,CLOSE_APP-05,tắt chrome
+train,CLOSE_APP,CLOSE_APP-05,tắt gmail
+train,CLOSE_APP,CLOSE_APP-05,tắt netflix
+train,CLOSE_APP,CLOSE_APP-06,đóng ứng dụng này
+train,CLOSE_APP,CLOSE_APP-06,giúp mình đóng ứng dụng này đi
+train,CLOSE_APP,CLOSE_APP-06,đóng ứng dụng này với
+train,CLOSE_APP,CLOSE_APP-06,giúp tôi đóng ứng dụng này
+train,CLOSE_APP,CLOSE_APP-06,trợ lý ơi đóng ứng dụng này
+train,CLOSE_APP,CLOSE_APP-06,đóng ứng dụng này nhé
+train,CLOSE_APP,CLOSE_APP-06,em ơi đóng ứng dụng này
+train,CLOSE_APP,CLOSE_APP-06,đóng ứng dụng này nha
+train,CLOSE_APP,CLOSE_APP-06,đóng ứng dụng này đi
+train,CLOSE_APP,CLOSE_APP-06,bạn ơi đóng ứng dụng này
+train,CLOSE_APP,CLOSE_APP-07,thoát app này
+train,CLOSE_APP,CLOSE_APP-07,thoát app này nhé
+train,CLOSE_APP,CLOSE_APP-07,thoát app này đi
+train,CLOSE_APP,CLOSE_APP-07,này thoát app này
+train,CLOSE_APP,CLOSE_APP-07,bạn ơi thoát app này
+train,CLOSE_APP,CLOSE_APP-07,giúp tôi thoát app này
+train,CLOSE_APP,CLOSE_APP-07,trợ lý ơi thoát app này
+train,CLOSE_APP,CLOSE_APP-07,phiền bạn thoát app này
+train,CLOSE_APP,CLOSE_APP-07,thoát app này giúp anh
+train,CLOSE_APP,CLOSE_APP-07,giúp mình thoát app này đi
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm google
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm zalo
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm radio
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm netflix
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm vietmap
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm chrome
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm gmail
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm nhạc của tui
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm vlc
+train,CLOSE_APP,CLOSE_APP-08,thoát phần mềm facebook
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ zalo
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ vlc
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ nhạc của tui
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ facebook
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ gmail
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ netflix
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ google
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ radio
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ vietmap
+train,CLOSE_APP,CLOSE_APP-09,đóng cửa sổ chrome
+dev,CLOSE_APP,CLOSE_APP-10,thoát ứng dụng hiện tại
+dev,CLOSE_APP,CLOSE_APP-11,đóng hẳn viber
+dev,CLOSE_APP,CLOSE_APP-12,tắt app viber
+test,CLOSE_APP,CLOSE_APP-13,ra khỏi tiktok
+test,CLOSE_APP,CLOSE_APP-14,đóng giùm youtube
+test,CLOSE_APP,CLOSE_APP-15,thoát luôn bản đồ
+test,CLOSE_APP,CLOSE_APP-16,tôi muốn tắt waze
+test,CLOSE_APP,CLOSE_APP-17,dẹp app này đi
+test,CLOSE_APP,CLOSE_APP-18,đóng cái đang mở
+train,SWITCH_APP,SWITCH_APP-00,đổi ứng dụng
+train,SWITCH_APP,SWITCH_APP-00,bạn ơi đổi ứng dụng
+train,SWITCH_APP,SWITCH_APP-00,đổi ứng dụng giúp anh
+train,SWITCH_APP,SWITCH_APP-00,em ơi đổi ứng dụng
+train,SWITCH_APP,SWITCH_APP-00,đổi ứng dụng nha
+train,SWITCH_APP,SWITCH_APP-00,giúp mình đổi ứng dụng đi
+train,SWITCH_APP,SWITCH_APP-00,giúp tôi đổi ứng dụng
+train,SWITCH_APP,SWITCH_APP-00,phiền bạn đổi ứng dụng
+train,SWITCH_APP,SWITCH_APP-00,đổi ứng dụng giùm với
+train,SWITCH_APP,SWITCH_APP-00,này đổi ứng dụng
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang zalo
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang nhạc của tui
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang facebook
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang gmail
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang netflix
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang radio
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang vlc
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang google
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang vietmap
+train,SWITCH_APP,SWITCH_APP-01,chuyển sang chrome
+train,SWITCH_APP,SWITCH_APP-02,quay lại radio
+train,SWITCH_APP,SWITCH_APP-02,quay lại google
+train,SWITCH_APP,SWITCH_APP-02,quay lại chrome
+train,SWITCH_APP,SWITCH_APP-02,quay lại vlc
+train,SWITCH_APP,SWITCH_APP-02,quay lại gmail
+train,SWITCH_APP,SWITCH_APP-02,quay lại vietmap
+train,SWITCH_APP,SWITCH_APP-02,quay lại facebook
+train,SWITCH_APP,SWITCH_APP-02,quay lại netflix
+train,SWITCH_APP,SWITCH_APP-02,quay lại zalo
+train,SWITCH_APP,SWITCH_APP-02,quay lại nhạc của tui
+train,SWITCH_APP,SWITCH_APP-03,chuyển app
+train,SWITCH_APP,SWITCH_APP-03,giúp tôi chuyển app
+train,SWITCH_APP,SWITCH_APP-03,chuyển app nhé
+train,SWITCH_APP,SWITCH_APP-03,chuyển app nha
+train,SWITCH_APP,SWITCH_APP-03,chuyển app giùm mình
+train,SWITCH_APP,SWITCH_APP-03,chuyển app giùm với
+train,SWITCH_APP,SWITCH_APP-03,này bạn chuyển app
+train,SWITCH_APP,SWITCH_APP-03,nè chuyển app
+train,SWITCH_APP,SWITCH_APP-03,chuyển app với
+train,SWITCH_APP,SWITCH_APP-03,phiền bạn chuyển app
+train,SWITCH_APP,SWITCH_APP-04,đổi qua radio
+train,SWITCH_APP,SWITCH_APP-04,đổi qua vlc
+train,SWITCH_APP,SWITCH_APP-04,đổi qua zalo
+train,SWITCH_APP,SWITCH_APP-04,đổi qua netflix
+train,SWITCH_APP,SWITCH_APP-04,đổi qua google
+train,SWITCH_APP,SWITCH_APP-04,đổi qua vietmap
+train,SWITCH_APP,SWITCH_APP-04,đổi qua nhạc của tui
+train,SWITCH_APP,SWITCH_APP-04,đổi qua chrome
+train,SWITCH_APP,SWITCH_APP-04,đổi qua gmail
+train,SWITCH_APP,SWITCH_APP-04,đổi qua facebook
+train,SWITCH_APP,SWITCH_APP-05,về ứng dụng trước
+train,SWITCH_APP,SWITCH_APP-05,về ứng dụng trước nhé
+train,SWITCH_APP,SWITCH_APP-05,em ơi về ứng dụng trước
+train,SWITCH_APP,SWITCH_APP-05,về ứng dụng trước giúp tôi nhé
+train,SWITCH_APP,SWITCH_APP-05,về ứng dụng trước đi
+train,SWITCH_APP,SWITCH_APP-05,giúp tôi về ứng dụng trước
+train,SWITCH_APP,SWITCH_APP-05,anh nhờ em về ứng dụng trước
+train,SWITCH_APP,SWITCH_APP-05,về ứng dụng trước giúp anh
+train,SWITCH_APP,SWITCH_APP-05,này về ứng dụng trước
+train,SWITCH_APP,SWITCH_APP-05,làm ơn về ứng dụng trước
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua google
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua facebook
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua nhạc của tui
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua vietmap
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua vlc
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua chrome
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua radio
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua zalo
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua gmail
+train,SWITCH_APP,SWITCH_APP-06,chuyển qua netflix
+train,SWITCH_APP,SWITCH_APP-07,đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,đổi sang app khác nhé
+train,SWITCH_APP,SWITCH_APP-07,anh nhờ em đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,phiền bạn đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,nè đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,bạn ơi đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,đổi sang app khác giúp anh
+train,SWITCH_APP,SWITCH_APP-07,trợ lý ơi đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,này đổi sang app khác
+train,SWITCH_APP,SWITCH_APP-07,đổi sang app khác giùm mình
+train,SWITCH_APP,SWITCH_APP-08,chuyển ứng dụng
+train,SWITCH_APP,SWITCH_APP-08,anh nhờ em chuyển ứng dụng
+train,SWITCH_APP,SWITCH_APP-08,này bạn chuyển ứng dụng
+train,SWITCH_APP,SWITCH_APP-08,phiền bạn chuyển ứng dụng
+train,SWITCH_APP,SWITCH_APP-08,chuyển ứng dụng nhé
+train,SWITCH_APP,SWITCH_APP-08,chuyển ứng dụng giùm với
+train,SWITCH_APP,SWITCH_APP-08,chuyển ứng dụng đi
+train,SWITCH_APP,SWITCH_APP-08,chuyển ứng dụng giùm mình
+train,SWITCH_APP,SWITCH_APP-08,giúp tôi chuyển ứng dụng
+train,SWITCH_APP,SWITCH_APP-08,em ơi chuyển ứng dụng
+train,SWITCH_APP,SWITCH_APP-09,về app vừa dùng
+train,SWITCH_APP,SWITCH_APP-09,về app vừa dùng đi
+train,SWITCH_APP,SWITCH_APP-09,anh nhờ em về app vừa dùng
+train,SWITCH_APP,SWITCH_APP-09,làm ơn về app vừa dùng
+train,SWITCH_APP,SWITCH_APP-09,trợ lý ơi về app vừa dùng
+train,SWITCH_APP,SWITCH_APP-09,giúp tôi về app vừa dùng
+train,SWITCH_APP,SWITCH_APP-09,về app vừa dùng giùm với
+train,SWITCH_APP,SWITCH_APP-09,này về app vừa dùng
+train,SWITCH_APP,SWITCH_APP-09,về app vừa dùng giúp anh
+train,SWITCH_APP,SWITCH_APP-09,về app vừa dùng nhé
+dev,SWITCH_APP,SWITCH_APP-10,qua lại giữa các ứng dụng
+dev,SWITCH_APP,SWITCH_APP-11,trở lại viber
+dev,SWITCH_APP,SWITCH_APP-12,chuyển về app cũ
+test,SWITCH_APP,SWITCH_APP-13,đổi sang waze
+test,SWITCH_APP,SWITCH_APP-14,trở về app lúc nãy
+test,SWITCH_APP,SWITCH_APP-15,qua spotify đi
+test,SWITCH_APP,SWITCH_APP-16,chuyển cửa sổ khác
+test,SWITCH_APP,SWITCH_APP-17,quay về ứng dụng gần nhất
+test,SWITCH_APP,SWITCH_APP-18,tôi muốn đổi app
+train,LIST_APPS,LIST_APPS-00,liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,giúp tôi liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,trợ lý ơi liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,liệt kê ứng dụng giúp anh
+train,LIST_APPS,LIST_APPS-00,làm ơn liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,này bạn liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,bạn ơi liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,anh nhờ em liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,nè liệt kê ứng dụng
+train,LIST_APPS,LIST_APPS-00,liệt kê ứng dụng nhé
+train,LIST_APPS,LIST_APPS-01,danh sách ứng dụng
+train,LIST_APPS,LIST_APPS-01,danh sách ứng dụng đi
+train,LIST_APPS,LIST_APPS-01,danh sách ứng dụng giúp tôi nhé
+train,LIST_APPS,LIST_APPS-01,em ơi danh sách ứng dụng
+train,LIST_APPS,LIST_APPS-01,danh sách ứng dụng giùm với
+train,LIST_APPS,LIST_APPS-01,bạn ơi danh sách ứng dụng
+train,LIST_APPS,LIST_APPS-01,phiền bạn danh sách ứng dụng
+train,LIST_APPS,LIST_APPS-01,danh sách ứng dụng nhé
+train,LIST_APPS,LIST_APPS-01,danh sách ứng dụng nha
+train,LIST_APPS,LIST_APPS-01,giúp mình danh sách ứng dụng đi
+train,LIST_APPS,LIST_APPS-02,xem tất cả app
+train,LIST_APPS,LIST_APPS-02,xem tất cả app giúp tôi nhé
+train,LIST_APPS,LIST_APPS-02,xem tất cả app đi
+train,LIST_APPS,LIST_APPS-02,bạn ơi xem tất cả app
+train,LIST_APPS,LIST_APPS-02,giúp mình xem tất cả app đi
+train,LIST_APPS,LIST_APPS-02,xem tất cả app giùm mình
+train,LIST_APPS,LIST_APPS-02,nè xem tất cả app
+train,LIST_APPS,LIST_APPS-02,xem tất cả app giúp anh
+train,LIST_APPS,LIST_APPS-02,xem tất cả app nha
+train,LIST_APPS,LIST_APPS-02,trợ lý ơi xem tất cả app
+train,LIST_APPS,LIST_APPS-03,có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,trợ lý ơi có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,ừ có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,có những ứng dụng nào nhé
+train,LIST_APPS,LIST_APPS-03,có những ứng dụng nào nha
+train,LIST_APPS,LIST_APPS-03,này bạn có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,bạn ơi có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,em ơi có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,này em có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-03,này có những ứng dụng nào
+train,LIST_APPS,LIST_APPS-04,hiện các ứng dụng
+train,LIST_APPS,LIST_APPS-04,làm ơn hiện các ứng dụng
+train,LIST_APPS,LIST_APPS-04,giúp mình hiện các ứng dụng đi
+train,LIST_APPS,LIST_APPS-04,hiện các ứng dụng đi
+train,LIST_APPS,LIST_APPS-04,nè hiện các ứng dụng
+train,LIST_APPS,LIST_APPS-04,hiện các ứng dụng giùm với
+train,LIST_APPS,LIST_APPS-04,hiện các ứng dụng giúp tôi nhé
+train,LIST_APPS,LIST_APPS-04,anh nhờ em hiện các ứng dụng
+train,LIST_APPS,LIST_APPS-04,này hiện các ứng dụng
+train,LIST_APPS,LIST_APPS-04,hiện các ứng dụng nhé
+train,LIST_APPS,LIST_APPS-05,xem app đã cài
+train,LIST_APPS,LIST_APPS-05,làm ơn xem app đã cài
+train,LIST_APPS,LIST_APPS-05,giúp tôi xem app đã cài
+train,LIST_APPS,LIST_APPS-05,anh nhờ em xem app đã cài
+train,LIST_APPS,LIST_APPS-05,xem app đã cài giùm với
+train,LIST_APPS,LIST_APPS-05,này xem app đã cài
+train,LIST_APPS,LIST_APPS-05,trợ lý ơi xem app đã cài
+train,LIST_APPS,LIST_APPS-05,này bạn xem app đã cài
+train,LIST_APPS,LIST_APPS-05,phiền bạn xem app đã cài
+train,LIST_APPS,LIST_APPS-05,xem app đã cài đi
+train,LIST_APPS,LIST_APPS-06,mở danh sách app
+train,LIST_APPS,LIST_APPS-06,giúp tôi mở danh sách app
+train,LIST_APPS,LIST_APPS-06,mở danh sách app nha
+train,LIST_APPS,LIST_APPS-06,em ơi mở danh sách app
+train,LIST_APPS,LIST_APPS-06,trợ lý ơi mở danh sách app
+train,LIST_APPS,LIST_APPS-06,mở danh sách app với
+train,LIST_APPS,LIST_APPS-06,anh nhờ em mở danh sách app
+train,LIST_APPS,LIST_APPS-06,này mở danh sách app
+train,LIST_APPS,LIST_APPS-06,này bạn mở danh sách app
+train,LIST_APPS,LIST_APPS-06,mở danh sách app giùm mình
+train,LIST_APPS,LIST_APPS-07,liệt kê phần mềm
+train,LIST_APPS,LIST_APPS-07,trợ lý ơi liệt kê phần mềm
+train,LIST_APPS,LIST_APPS-07,này liệt kê phần mềm
+train,LIST_APPS,LIST_APPS-07,liệt kê phần mềm giúp tôi nhé
+train,LIST_APPS,LIST_APPS-07,giúp mình liệt kê phần mềm đi
+train,LIST_APPS,LIST_APPS-07,liệt kê phần mềm giùm mình
+train,LIST_APPS,LIST_APPS-07,liệt kê phần mềm giùm với
+train,LIST_APPS,LIST_APPS-07,anh nhờ em liệt kê phần mềm
+train,LIST_APPS,LIST_APPS-07,phiền bạn liệt kê phần mềm
+train,LIST_APPS,LIST_APPS-07,giúp tôi liệt kê phần mềm
+train,LIST_APPS,LIST_APPS-08,ứng dụng đã cài
+train,LIST_APPS,LIST_APPS-08,ứng dụng đã cài nhé
+train,LIST_APPS,LIST_APPS-08,ứng dụng đã cài giúp anh
+train,LIST_APPS,LIST_APPS-08,ứng dụng đã cài nha
+train,LIST_APPS,LIST_APPS-08,bạn ơi ứng dụng đã cài
+train,LIST_APPS,LIST_APPS-08,nè ứng dụng đã cài
+train,LIST_APPS,LIST_APPS-08,ứng dụng đã cài với
+train,LIST_APPS,LIST_APPS-08,ứng dụng đã cài giúp tôi nhé
+train,LIST_APPS,LIST_APPS-08,trợ lý ơi ứng dụng đã cài
+train,LIST_APPS,LIST_APPS-08,phiền bạn ứng dụng đã cài
+train,LIST_APPS,LIST_APPS-09,tất cả ứng dụng
+train,LIST_APPS,LIST_APPS-09,này bạn tất cả ứng dụng
+train,LIST_APPS,LIST_APPS-09,tất cả ứng dụng giúp anh
+train,LIST_APPS,LIST_APPS-09,làm ơn tất cả ứng dụng
+train,LIST_APPS,LIST_APPS-09,tất cả ứng dụng với
+train,LIST_APPS,LIST_APPS-09,nè tất cả ứng dụng
+train,LIST_APPS,LIST_APPS-09,giúp mình tất cả ứng dụng đi
+train,LIST_APPS,LIST_APPS-09,bạn ơi tất cả ứng dụng
+train,LIST_APPS,LIST_APPS-09,tất cả ứng dụng đi
+train,LIST_APPS,LIST_APPS-09,em ơi tất cả ứng dụng
+dev,LIST_APPS,LIST_APPS-10,xem danh sách phần mềm
+dev,LIST_APPS,LIST_APPS-11,liệt kê app đã cài
+dev,LIST_APPS,LIST_APPS-12,box có app gì
+test,LIST_APPS,LIST_APPS-13,máy cài những gì
+test,LIST_APPS,LIST_APPS-14,cho xem hết ứng dụng
+test,LIST_APPS,LIST_APPS-15,mở danh sách ứng dụng
+test,LIST_APPS,LIST_APPS-16,các app trên box
+test,LIST_APPS,LIST_APPS-17,hiển thị phần mềm đã cài
+test,LIST_APPS,LIST_APPS-18,tìm danh sách app
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến quận một
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến nha trang
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến đà nẵng
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến hải phòng
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến hồ tây
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến chợ bến thành
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến sân bay
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến huế
+train,NAVIGATE,NAVIGATE-00,dẫn đường đến bến xe
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới nha trang
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới hải phòng
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới huế
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới quận một
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới chợ bến thành
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới bến xe
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới đà nẵng
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới sân bay
+train,NAVIGATE,NAVIGATE-01,chỉ đường tới hồ tây
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến chợ bến thành
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến hải phòng
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến huế
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến đà nẵng
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến bến xe
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến quận một
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến nha trang
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến hồ tây
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-02,đưa tôi đến sân bay
+train,NAVIGATE,NAVIGATE-03,đi tới chợ bến thành
+train,NAVIGATE,NAVIGATE-03,đi tới bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-03,đi tới hồ tây
+train,NAVIGATE,NAVIGATE-03,đi tới đà nẵng
+train,NAVIGATE,NAVIGATE-03,đi tới quận một
+train,NAVIGATE,NAVIGATE-03,đi tới nha trang
+train,NAVIGATE,NAVIGATE-03,đi tới hải phòng
+train,NAVIGATE,NAVIGATE-03,đi tới bến xe
+train,NAVIGATE,NAVIGATE-03,đi tới sân bay
+train,NAVIGATE,NAVIGATE-03,đi tới huế
+train,NAVIGATE,NAVIGATE-04,tìm đường đến quận một
+train,NAVIGATE,NAVIGATE-04,tìm đường đến bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-04,tìm đường đến bến xe
+train,NAVIGATE,NAVIGATE-04,tìm đường đến nha trang
+train,NAVIGATE,NAVIGATE-04,tìm đường đến hải phòng
+train,NAVIGATE,NAVIGATE-04,tìm đường đến hồ tây
+train,NAVIGATE,NAVIGATE-04,tìm đường đến sân bay
+train,NAVIGATE,NAVIGATE-04,tìm đường đến đà nẵng
+train,NAVIGATE,NAVIGATE-04,tìm đường đến chợ bến thành
+train,NAVIGATE,NAVIGATE-04,tìm đường đến huế
+train,NAVIGATE,NAVIGATE-05,định tuyến đến chợ bến thành
+train,NAVIGATE,NAVIGATE-05,định tuyến đến bến xe
+train,NAVIGATE,NAVIGATE-05,định tuyến đến hồ tây
+train,NAVIGATE,NAVIGATE-05,định tuyến đến hải phòng
+train,NAVIGATE,NAVIGATE-05,định tuyến đến huế
+train,NAVIGATE,NAVIGATE-05,định tuyến đến nha trang
+train,NAVIGATE,NAVIGATE-05,định tuyến đến bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-05,định tuyến đến sân bay
+train,NAVIGATE,NAVIGATE-05,định tuyến đến quận một
+train,NAVIGATE,NAVIGATE-05,định tuyến đến đà nẵng
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi bến xe
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi đà nẵng
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi hải phòng
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi hồ tây
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi huế
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi sân bay
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi nha trang
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi chợ bến thành
+train,NAVIGATE,NAVIGATE-06,chỉ đường đi quận một
+train,NAVIGATE,NAVIGATE-07,dẫn tới hồ tây
+train,NAVIGATE,NAVIGATE-07,dẫn tới chợ bến thành
+train,NAVIGATE,NAVIGATE-07,dẫn tới huế
+train,NAVIGATE,NAVIGATE-07,dẫn tới đà nẵng
+train,NAVIGATE,NAVIGATE-07,dẫn tới nha trang
+train,NAVIGATE,NAVIGATE-07,dẫn tới bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-07,dẫn tới sân bay
+train,NAVIGATE,NAVIGATE-07,dẫn tới bến xe
+train,NAVIGATE,NAVIGATE-07,dẫn tới quận một
+train,NAVIGATE,NAVIGATE-07,dẫn tới hải phòng
+train,NAVIGATE,NAVIGATE-08,đi đến nha trang
+train,NAVIGATE,NAVIGATE-08,đi đến đà nẵng
+train,NAVIGATE,NAVIGATE-08,đi đến chợ bến thành
+train,NAVIGATE,NAVIGATE-08,đi đến hải phòng
+train,NAVIGATE,NAVIGATE-08,đi đến sân bay
+train,NAVIGATE,NAVIGATE-08,đi đến huế
+train,NAVIGATE,NAVIGATE-08,đi đến hồ tây
+train,NAVIGATE,NAVIGATE-08,đi đến bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-08,đi đến quận một
+train,NAVIGATE,NAVIGATE-08,đi đến bến xe
+train,NAVIGATE,NAVIGATE-09,lộ trình tới huế
+train,NAVIGATE,NAVIGATE-09,lộ trình tới bệnh viện bạch mai
+train,NAVIGATE,NAVIGATE-09,lộ trình tới hải phòng
+train,NAVIGATE,NAVIGATE-09,lộ trình tới quận một
+train,NAVIGATE,NAVIGATE-09,lộ trình tới chợ bến thành
+train,NAVIGATE,NAVIGATE-09,lộ trình tới đà nẵng
+train,NAVIGATE,NAVIGATE-09,lộ trình tới nha trang
+train,NAVIGATE,NAVIGATE-09,lộ trình tới bến xe
+train,NAVIGATE,NAVIGATE-09,lộ trình tới hồ tây
+train,NAVIGATE,NAVIGATE-09,lộ trình tới sân bay
+dev,NAVIGATE,NAVIGATE-10,đưa đến hội an
+dev,NAVIGATE,NAVIGATE-11,chỉ lối đến hội an
+dev,NAVIGATE,NAVIGATE-12,đường đi tới hội an
+test,NAVIGATE,NAVIGATE-13,chỉ đường đến hà nội
+test,NAVIGATE,NAVIGATE-14,tôi muốn đến bến nhà rồng
+test,NAVIGATE,NAVIGATE-15,lái tới cần thơ theo đường nào
+test,NAVIGATE,NAVIGATE-16,cho lộ trình đi bến nhà rồng
+test,NAVIGATE,NAVIGATE-17,dẫn anh qua bến nhà rồng
+test,NAVIGATE,NAVIGATE-18,từ đây đi bến nhà rồng thế nào
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm trạm xăng
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm quán cà phê
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm khách sạn
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm bệnh viện
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm siêu thị
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm trạm sạc
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm hiệu thuốc
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm nhà hàng
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm bãi đỗ xe
+train,SEARCH_PLACE,SEARCH_PLACE-00,tìm quán phở
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm trạm sạc gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm quán phở gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm khách sạn gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm nhà hàng gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm siêu thị gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm hiệu thuốc gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm bệnh viện gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm bãi đỗ xe gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm trạm xăng gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-01,tìm quán cà phê gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có nhà hàng nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có quán cà phê nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có trạm xăng nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có quán phở nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có siêu thị nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có bãi đỗ xe nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có bệnh viện nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có khách sạn nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có hiệu thuốc nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-02,có trạm sạc nào gần đây
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm quán cà phê
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm khách sạn
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm trạm xăng
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm quán phở
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm trạm sạc
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm hiệu thuốc
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm nhà hàng
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm bệnh viện
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm siêu thị
+train,SEARCH_PLACE,SEARCH_PLACE-03,tra địa điểm bãi đỗ xe
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây quán phở
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây khách sạn
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây nhà hàng
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây bệnh viện
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây quán cà phê
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây trạm xăng
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây trạm sạc
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây hiệu thuốc
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây bãi đỗ xe
+train,SEARCH_PLACE,SEARCH_PLACE-04,tìm quanh đây siêu thị
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí khách sạn
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí quán phở
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí bãi đỗ xe
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí trạm xăng
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí bệnh viện
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí hiệu thuốc
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí siêu thị
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí trạm sạc
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí quán cà phê
+train,SEARCH_PLACE,SEARCH_PLACE-05,xem vị trí nhà hàng
+train,SEARCH_PLACE,SEARCH_PLACE-06,bệnh viện ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,trạm sạc ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,trạm xăng ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,quán cà phê ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,khách sạn ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,quán phở ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,hiệu thuốc ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,siêu thị ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,nhà hàng ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-06,bãi đỗ xe ở đâu
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm bệnh viện
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm quán cà phê
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm nhà hàng
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm khách sạn
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm trạm xăng
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm siêu thị
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm trạm sạc
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm quán phở
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm bãi đỗ xe
+train,SEARCH_PLACE,SEARCH_PLACE-07,tìm kiếm hiệu thuốc
+train,SEARCH_PLACE,SEARCH_PLACE-08,trạm xăng gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,quán phở gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,hiệu thuốc gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,nhà hàng gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,bãi đỗ xe gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,khách sạn gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,quán cà phê gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,bệnh viện gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,trạm sạc gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-08,siêu thị gần nhất
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ bãi đỗ xe
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ nhà hàng
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ bệnh viện
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ khách sạn
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ quán phở
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ trạm xăng
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ siêu thị
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ trạm sạc
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ quán cà phê
+train,SEARCH_PLACE,SEARCH_PLACE-09,tìm trên bản đồ hiệu thuốc
+dev,SEARCH_PLACE,SEARCH_PLACE-10,có bãi giữ xe nào không
+dev,SEARCH_PLACE,SEARCH_PLACE-11,tìm quanh xe quán bún
+dev,SEARCH_PLACE,SEARCH_PLACE-12,tra cứu bãi giữ xe
+test,SEARCH_PLACE,SEARCH_PLACE-13,tìm cây xăng gần đây
+test,SEARCH_PLACE,SEARCH_PLACE-14,gần tôi có tiệm sửa xe nào
+test,SEARCH_PLACE,SEARCH_PLACE-15,kiếm giùm nhà thuốc
+test,SEARCH_PLACE,SEARCH_PLACE-16,quanh đây có chỗ nào là nhà thuốc
+test,SEARCH_PLACE,SEARCH_PLACE-17,cho xem mấy tiệm sửa xe gần nhất
+test,SEARCH_PLACE,SEARCH_PLACE-18,hiển thị nhà thuốc trên bản đồ
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,em ơi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,giúp mình về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,này bạn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,làm ơn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,phiền bạn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,về nhà nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-00,này về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,dẫn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,giúp tôi dẫn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,dẫn về nhà giùm mình
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,giúp mình dẫn về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,dẫn về nhà giùm với
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,anh nhờ em dẫn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,dẫn về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,dẫn về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,dẫn về nhà nha
+train,NAVIGATE_HOME,NAVIGATE_HOME-01,nè dẫn về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,chỉ đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,chỉ đường về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,chỉ đường về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,chỉ đường về nhà nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,trợ lý ơi chỉ đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,chỉ đường về nhà nha
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,chỉ đường về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,giúp mình chỉ đường về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,em ơi chỉ đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-02,này bạn chỉ đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,đưa tôi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,đưa tôi về nhà với
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,phiền bạn đưa tôi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,anh nhờ em đưa tôi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,đưa tôi về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,giúp tôi đưa tôi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,này đưa tôi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,giúp mình đưa tôi về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,đưa tôi về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-03,em ơi đưa tôi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,đi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,đi về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,nè đi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,đi về nhà nha
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,giúp mình đi về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,phiền bạn đi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,anh nhờ em đi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,đi về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,giúp tôi đi về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-04,đi về nhà giùm mình
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,tìm đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,giúp tôi tìm đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,tìm đường về nhà giùm mình
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,tìm đường về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,anh nhờ em tìm đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,tìm đường về nhà giùm với
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,bạn ơi tìm đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,này bạn tìm đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,tìm đường về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-05,giúp mình tìm đường về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,quay về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,nè quay về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,quay về nhà nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,trợ lý ơi quay về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,quay về nhà giùm mình
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,quay về nhà với
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,này bạn quay về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,làm ơn quay về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,anh nhờ em quay về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-06,quay về nhà giùm với
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,dẫn đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,dẫn đường về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,dẫn đường về nhà nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,dẫn đường về nhà giùm mình
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,phiền bạn dẫn đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,dẫn đường về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,giúp mình dẫn đường về nhà đi
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,trợ lý ơi dẫn đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,anh nhờ em dẫn đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-07,dẫn đường về nhà nha
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,lộ trình về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,bạn ơi lộ trình về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,này lộ trình về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,lộ trình về nhà giùm với
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,lộ trình về nhà với
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,lộ trình về nhà nha
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,lộ trình về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,lộ trình về nhà nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,anh nhờ em lộ trình về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-08,em ơi lộ trình về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,nè đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,đường về nhà giúp tôi nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,này đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,đường về nhà nhé
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,anh nhờ em đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,này bạn đường về nhà
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,đường về nhà giúp anh
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,đường về nhà giùm mình
+train,NAVIGATE_HOME,NAVIGATE_HOME-09,phiền bạn đường về nhà
+dev,NAVIGATE_HOME,NAVIGATE_HOME-10,muốn về nhà
+dev,NAVIGATE_HOME,NAVIGATE_HOME-11,cho xe về nhà
+dev,NAVIGATE_HOME,NAVIGATE_HOME-12,trở về nhà
+test,NAVIGATE_HOME,NAVIGATE_HOME-13,anh muốn về nhà
+test,NAVIGATE_HOME,NAVIGATE_HOME-14,cho anh về nhà đi
+test,NAVIGATE_HOME,NAVIGATE_HOME-15,nhà mình đường nào
+test,NAVIGATE_HOME,NAVIGATE_HOME-16,đặt điểm đến là nhà
+test,NAVIGATE_HOME,NAVIGATE_HOME-17,đưa mình về nhà nhé
+test,NAVIGATE_HOME,NAVIGATE_HOME-18,chỉ lối về nhà
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,phiền bạn đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,bạn ơi đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,giúp mình đến công ty đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,này bạn đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,nè đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,này đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,giúp tôi đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,trợ lý ơi đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-00,đến công ty nha
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,chỉ đường đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,giúp tôi chỉ đường đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,chỉ đường đi làm giùm với
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,bạn ơi chỉ đường đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,chỉ đường đi làm nha
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,em ơi chỉ đường đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,này chỉ đường đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,chỉ đường đi làm với
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,anh nhờ em chỉ đường đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-01,chỉ đường đi làm giúp tôi nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,dẫn đến cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,dẫn đến cơ quan đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,dẫn đến cơ quan giùm mình
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,dẫn đến cơ quan giúp tôi nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,dẫn đến cơ quan giúp anh
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,dẫn đến cơ quan nha
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,này dẫn đến cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,anh nhờ em dẫn đến cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,bạn ơi dẫn đến cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-02,giúp mình dẫn đến cơ quan đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,anh nhờ em tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,tới văn phòng giúp tôi nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,phiền bạn tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,này bạn tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,tới văn phòng giúp anh
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,nè tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,giúp tôi tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,tới văn phòng nha
+train,NAVIGATE_WORK,NAVIGATE_WORK-03,làm ơn tới văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,anh nhờ em đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,giúp tôi đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,đi làm giúp tôi nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,đi làm đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,làm ơn đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,đi làm nha
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,đi làm với
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,đi làm giùm mình
+train,NAVIGATE_WORK,NAVIGATE_WORK-04,nè đi làm
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,đưa tôi tới công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,nè đưa tôi tới công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,em ơi đưa tôi tới công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,phiền bạn đưa tôi tới công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,đưa tôi tới công ty nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,giúp mình đưa tôi tới công ty đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,đưa tôi tới công ty giúp anh
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,đưa tôi tới công ty giùm với
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,làm ơn đưa tôi tới công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-05,anh nhờ em đưa tôi tới công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,phiền bạn dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,trợ lý ơi dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,em ơi dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,nè dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,làm ơn dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,dẫn đường tới nơi làm việc đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,bạn ơi dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,này bạn dẫn đường tới nơi làm việc
+train,NAVIGATE_WORK,NAVIGATE_WORK-06,dẫn đường tới nơi làm việc nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,đến văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,đến văn phòng giùm mình
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,giúp mình đến văn phòng đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,nè đến văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,đến văn phòng nha
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,anh nhờ em đến văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,bạn ơi đến văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,phiền bạn đến văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,đến văn phòng với
+train,NAVIGATE_WORK,NAVIGATE_WORK-07,giúp tôi đến văn phòng
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,đi tới cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,nè đi tới cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,bạn ơi đi tới cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,đi tới cơ quan giùm với
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,giúp mình đi tới cơ quan đi
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,phiền bạn đi tới cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,giúp tôi đi tới cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,đi tới cơ quan giùm mình
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,em ơi đi tới cơ quan
+train,NAVIGATE_WORK,NAVIGATE_WORK-08,đi tới cơ quan giúp tôi nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,đường đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,anh nhờ em đường đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,em ơi đường đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,làm ơn đường đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,đường đến công ty giùm mình
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,đường đến công ty giúp anh
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,đường đến công ty nhé
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,này bạn đường đến công ty
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,đường đến công ty giùm với
+train,NAVIGATE_WORK,NAVIGATE_WORK-09,giúp mình đường đến công ty đi
+dev,NAVIGATE_WORK,NAVIGATE_WORK-10,tới cơ quan
+dev,NAVIGATE_WORK,NAVIGATE_WORK-11,đến chỗ làm
+dev,NAVIGATE_WORK,NAVIGATE_WORK-12,chỉ đường đến văn phòng
+test,NAVIGATE_WORK,NAVIGATE_WORK-13,đưa anh đi làm
+test,NAVIGATE_WORK,NAVIGATE_WORK-14,lái đến công ty
+test,NAVIGATE_WORK,NAVIGATE_WORK-15,tôi cần tới chỗ làm
+test,NAVIGATE_WORK,NAVIGATE_WORK-16,dẫn tới văn phòng của tôi
+test,NAVIGATE_WORK,NAVIGATE_WORK-17,cho về cơ quan
+test,NAVIGATE_WORK,NAVIGATE_WORK-18,tìm đường đi làm
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,dừng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,dừng dẫn đường đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,em ơi dừng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,này bạn dừng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,phiền bạn dừng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,làm ơn dừng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,nè dừng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,dừng dẫn đường nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,dừng dẫn đường giùm với
+train,STOP_NAVIGATION,STOP_NAVIGATION-00,dừng dẫn đường giùm mình
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường giùm với
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,này tắt dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường với
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường nha
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,trợ lý ơi tắt dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,nè tắt dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường giúp anh
+train,STOP_NAVIGATION,STOP_NAVIGATION-01,tắt dẫn đường nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,ngừng chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,anh nhờ em ngừng chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,bạn ơi ngừng chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,ngừng chỉ đường với
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,ngừng chỉ đường giúp tôi nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,ngừng chỉ đường giùm với
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,em ơi ngừng chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,ngừng chỉ đường giúp anh
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,ngừng chỉ đường nha
+train,STOP_NAVIGATION,STOP_NAVIGATION-02,này bạn ngừng chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,kết thúc lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,giúp mình kết thúc lộ trình đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,này kết thúc lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,kết thúc lộ trình nha
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,em ơi kết thúc lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,kết thúc lộ trình với
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,trợ lý ơi kết thúc lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,anh nhờ em kết thúc lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,phiền bạn kết thúc lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-03,kết thúc lộ trình giúp anh
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,hủy dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,phiền bạn hủy dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,giúp mình hủy dẫn đường đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,hủy dẫn đường giúp tôi nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,trợ lý ơi hủy dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,này bạn hủy dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,hủy dẫn đường giùm mình
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,hủy dẫn đường giúp anh
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,nè hủy dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-04,anh nhờ em hủy dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,dừng điều hướng
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,dừng điều hướng nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,giúp mình dừng điều hướng đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,dừng điều hướng với
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,dừng điều hướng giúp anh
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,dừng điều hướng giùm với
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,em ơi dừng điều hướng
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,này bạn dừng điều hướng
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,anh nhờ em dừng điều hướng
+train,STOP_NAVIGATION,STOP_NAVIGATION-05,dừng điều hướng giùm mình
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,thoát chế độ dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,thoát chế độ dẫn đường với
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,thoát chế độ dẫn đường giúp anh
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,anh nhờ em thoát chế độ dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,giúp tôi thoát chế độ dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,nè thoát chế độ dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,này bạn thoát chế độ dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,thoát chế độ dẫn đường giùm với
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,thoát chế độ dẫn đường nha
+train,STOP_NAVIGATION,STOP_NAVIGATION-06,em ơi thoát chế độ dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,nè hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,hủy lộ trình đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,này hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,giúp tôi hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,anh nhờ em hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,phiền bạn hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,hủy lộ trình giúp tôi nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,bạn ơi hủy lộ trình
+train,STOP_NAVIGATION,STOP_NAVIGATION-07,hủy lộ trình giùm mình
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,ngưng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,ngưng dẫn đường nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,giúp tôi ngưng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,này bạn ngưng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,ngưng dẫn đường giùm với
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,ngưng dẫn đường đi
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,ngưng dẫn đường nha
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,ngưng dẫn đường giúp tôi nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,này ngưng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-08,bạn ơi ngưng dẫn đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,kết thúc chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,này bạn kết thúc chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,kết thúc chỉ đường nha
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,kết thúc chỉ đường giúp tôi nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,kết thúc chỉ đường nhé
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,nè kết thúc chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,bạn ơi kết thúc chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,giúp tôi kết thúc chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,này kết thúc chỉ đường
+train,STOP_NAVIGATION,STOP_NAVIGATION-09,kết thúc chỉ đường với
+dev,STOP_NAVIGATION,STOP_NAVIGATION-10,bỏ tuyến đường
+dev,STOP_NAVIGATION,STOP_NAVIGATION-11,hủy điều hướng
+dev,STOP_NAVIGATION,STOP_NAVIGATION-12,dừng chỉ đường
+test,STOP_NAVIGATION,STOP_NAVIGATION-13,dừng chỉ đường đi
+test,STOP_NAVIGATION,STOP_NAVIGATION-14,bỏ dẫn đường
+test,STOP_NAVIGATION,STOP_NAVIGATION-15,kết thúc chuyến đi
+test,STOP_NAVIGATION,STOP_NAVIGATION-16,ngắt định tuyến
+test,STOP_NAVIGATION,STOP_NAVIGATION-17,tắt điều hướng
+test,STOP_NAVIGATION,STOP_NAVIGATION-18,hủy tuyến hiện tại
+train,PLAY_MUSIC,PLAY_MUSIC-00,mở nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-00,anh nhờ em mở nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-00,giúp tôi mở nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-00,mở nhạc nhé
+train,PLAY_MUSIC,PLAY_MUSIC-00,nè mở nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-00,giúp mình mở nhạc đi
+train,PLAY_MUSIC,PLAY_MUSIC-00,mở nhạc đi
+train,PLAY_MUSIC,PLAY_MUSIC-00,mở nhạc với
+train,PLAY_MUSIC,PLAY_MUSIC-00,này mở nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-00,phiền bạn mở nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc đen vâu
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc mỹ tâm
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc đan trường
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc quang lê
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc soobin
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc trịnh công sơn
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc hoàng thùy linh
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc lệ quyên
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc hà anh tuấn
+train,PLAY_MUSIC,PLAY_MUSIC-01,phát nhạc đức phúc
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc giúp tôi nhé
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc nha
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc nhé
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc giùm với
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc với
+train,PLAY_MUSIC,PLAY_MUSIC-02,anh nhờ em bật nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-02,bật nhạc giúp anh
+train,PLAY_MUSIC,PLAY_MUSIC-02,trợ lý ơi bật nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-02,làm ơn bật nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc hoàng thùy linh
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc lệ quyên
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc quang lê
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc soobin
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc đen vâu
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc đức phúc
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc mỹ tâm
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc hà anh tuấn
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc đan trường
+train,PLAY_MUSIC,PLAY_MUSIC-03,nghe nhạc trịnh công sơn
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài đường về nhà
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài hạ trắng
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài nối vòng tay lớn
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài diễm xưa
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài cơn mưa ngang qua
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài em gái mưa
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài nắng ấm xa dần
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài biển nhớ
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài một nhà
+train,PLAY_MUSIC,PLAY_MUSIC-04,mở bài lạc trôi
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài một nhà
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài biển nhớ
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài đường về nhà
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài em gái mưa
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài nối vòng tay lớn
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài nắng ấm xa dần
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài cơn mưa ngang qua
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài lạc trôi
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài hạ trắng
+train,PLAY_MUSIC,PLAY_MUSIC-05,phát bài diễm xưa
+train,PLAY_MUSIC,PLAY_MUSIC-06,cho nghe nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-06,trợ lý ơi cho nghe nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-06,em ơi cho nghe nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-06,cho nghe nhạc giùm với
+train,PLAY_MUSIC,PLAY_MUSIC-06,cho nghe nhạc với
+train,PLAY_MUSIC,PLAY_MUSIC-06,cho nghe nhạc giùm mình
+train,PLAY_MUSIC,PLAY_MUSIC-06,làm ơn cho nghe nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-06,cho nghe nhạc nhé
+train,PLAY_MUSIC,PLAY_MUSIC-06,giúp mình cho nghe nhạc đi
+train,PLAY_MUSIC,PLAY_MUSIC-06,nè cho nghe nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài em gái mưa
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài đường về nhà
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài diễm xưa
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài lạc trôi
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài cơn mưa ngang qua
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài biển nhớ
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài nối vòng tay lớn
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài nắng ấm xa dần
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài hạ trắng
+train,PLAY_MUSIC,PLAY_MUSIC-07,bật bài một nhà
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của quang lê
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của đan trường
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của hoàng thùy linh
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của trịnh công sơn
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của đức phúc
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của mỹ tâm
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của hà anh tuấn
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của lệ quyên
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của đen vâu
+train,PLAY_MUSIC,PLAY_MUSIC-08,mở nhạc của soobin
+train,PLAY_MUSIC,PLAY_MUSIC-09,chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,chơi nhạc nha
+train,PLAY_MUSIC,PLAY_MUSIC-09,này em chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,này chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,à chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,ừ chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,em ơi chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,nè chơi nhạc
+train,PLAY_MUSIC,PLAY_MUSIC-09,chơi nhạc nhé
+train,PLAY_MUSIC,PLAY_MUSIC-09,này bạn chơi nhạc
+dev,PLAY_MUSIC,PLAY_MUSIC-10,nghe bài mắt biếc
+dev,PLAY_MUSIC,PLAY_MUSIC-11,cho phát nhạc
+dev,PLAY_MUSIC,PLAY_MUSIC-12,bật nhạc của tóc tiên
+test,PLAY_MUSIC,PLAY_MUSIC-13,phát nhạc bolero
+test,PLAY_MUSIC,PLAY_MUSIC-14,cho anh nghe nhạc sơn tùng
+test,PLAY_MUSIC,PLAY_MUSIC-15,mở vài bài của khánh ly
+test,PLAY_MUSIC,PLAY_MUSIC-16,muốn nghe nàng thơ
+test,PLAY_MUSIC,PLAY_MUSIC-17,cho chút nhạc đi
+test,PLAY_MUSIC,PLAY_MUSIC-18,bật một bản nhạc nhẹ
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video hài
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video hành động
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-00,phát video tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video hài
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video hành động
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-01,mở video bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video hành động
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-02,xem video hài
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim hài
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim hành động
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-03,bật phim bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip hài
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip hành động
+train,PLAY_VIDEO,PLAY_VIDEO-04,xem clip thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim hài
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim hành động
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-05,mở phim thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip hành động
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip hài
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-06,phát clip tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video hài
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video hành động
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-07,bật video thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-08,xem phim
+train,PLAY_VIDEO,PLAY_VIDEO-08,bạn ơi xem phim
+train,PLAY_VIDEO,PLAY_VIDEO-08,anh nhờ em xem phim
+train,PLAY_VIDEO,PLAY_VIDEO-08,xem phim giúp anh
+train,PLAY_VIDEO,PLAY_VIDEO-08,này xem phim
+train,PLAY_VIDEO,PLAY_VIDEO-08,xem phim nhé
+train,PLAY_VIDEO,PLAY_VIDEO-08,em ơi xem phim
+train,PLAY_VIDEO,PLAY_VIDEO-08,giúp mình xem phim đi
+train,PLAY_VIDEO,PLAY_VIDEO-08,trợ lý ơi xem phim
+train,PLAY_VIDEO,PLAY_VIDEO-08,xem phim đi
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip thiên nhiên
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip hài
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip du lịch
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip bóng đá
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip hoạt hình
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip tài liệu
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip ca nhạc
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip thể thao
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip nấu ăn
+train,PLAY_VIDEO,PLAY_VIDEO-09,mở clip hành động
+dev,PLAY_VIDEO,PLAY_VIDEO-10,phát phim phiêu lưu
+dev,PLAY_VIDEO,PLAY_VIDEO-11,bật clip phiêu lưu
+dev,PLAY_VIDEO,PLAY_VIDEO-12,xem video trên youtube
+test,PLAY_VIDEO,PLAY_VIDEO-13,mở youtube xem khoa học
+test,PLAY_VIDEO,PLAY_VIDEO-14,cho xem một đoạn phim
+test,PLAY_VIDEO,PLAY_VIDEO-15,tôi muốn xem đua xe trên youtube
+test,PLAY_VIDEO,PLAY_VIDEO-16,chiếu phim đua xe
+test,PLAY_VIDEO,PLAY_VIDEO-17,tìm video khoa học
+test,PLAY_VIDEO,PLAY_VIDEO-18,phát đoạn clip này
+train,PAUSE,PAUSE-00,dừng nhạc
+train,PAUSE,PAUSE-00,trợ lý ơi dừng nhạc
+train,PAUSE,PAUSE-00,anh nhờ em dừng nhạc
+train,PAUSE,PAUSE-00,nè dừng nhạc
+train,PAUSE,PAUSE-00,giúp mình dừng nhạc đi
+train,PAUSE,PAUSE-00,dừng nhạc giúp anh
+train,PAUSE,PAUSE-00,dừng nhạc với
+train,PAUSE,PAUSE-00,dừng nhạc nhé
+train,PAUSE,PAUSE-00,dừng nhạc nha
+train,PAUSE,PAUSE-00,này bạn dừng nhạc
+train,PAUSE,PAUSE-01,tạm dừng
+train,PAUSE,PAUSE-01,tạm dừng giúp anh
+train,PAUSE,PAUSE-01,bạn ơi tạm dừng
+train,PAUSE,PAUSE-01,này bạn tạm dừng
+train,PAUSE,PAUSE-01,giúp mình tạm dừng đi
+train,PAUSE,PAUSE-01,anh nhờ em tạm dừng
+train,PAUSE,PAUSE-01,em ơi tạm dừng
+train,PAUSE,PAUSE-01,làm ơn tạm dừng
+train,PAUSE,PAUSE-01,trợ lý ơi tạm dừng
+train,PAUSE,PAUSE-01,tạm dừng nhé
+train,PAUSE,PAUSE-02,ngừng phát nhạc
+train,PAUSE,PAUSE-02,ngừng phát nhạc giúp tôi nhé
+train,PAUSE,PAUSE-02,nè ngừng phát nhạc
+train,PAUSE,PAUSE-02,ngừng phát nhạc với
+train,PAUSE,PAUSE-02,ngừng phát nhạc nhé
+train,PAUSE,PAUSE-02,bạn ơi ngừng phát nhạc
+train,PAUSE,PAUSE-02,giúp tôi ngừng phát nhạc
+train,PAUSE,PAUSE-02,trợ lý ơi ngừng phát nhạc
+train,PAUSE,PAUSE-02,anh nhờ em ngừng phát nhạc
+train,PAUSE,PAUSE-02,ngừng phát nhạc nha
+train,PAUSE,PAUSE-03,tắt nhạc
+train,PAUSE,PAUSE-03,tắt nhạc giúp anh
+train,PAUSE,PAUSE-03,tắt nhạc đi
+train,PAUSE,PAUSE-03,này bạn tắt nhạc
+train,PAUSE,PAUSE-03,tắt nhạc giúp tôi nhé
+train,PAUSE,PAUSE-03,em ơi tắt nhạc
+train,PAUSE,PAUSE-03,phiền bạn tắt nhạc
+train,PAUSE,PAUSE-03,tắt nhạc với
+train,PAUSE,PAUSE-03,tắt nhạc nhé
+train,PAUSE,PAUSE-03,bạn ơi tắt nhạc
+train,PAUSE,PAUSE-04,dừng video
+train,PAUSE,PAUSE-04,dừng video giúp anh
+train,PAUSE,PAUSE-04,này bạn dừng video
+train,PAUSE,PAUSE-04,dừng video với
+train,PAUSE,PAUSE-04,phiền bạn dừng video
+train,PAUSE,PAUSE-04,dừng video nhé
+train,PAUSE,PAUSE-04,dừng video nha
+train,PAUSE,PAUSE-04,giúp tôi dừng video
+train,PAUSE,PAUSE-04,dừng video đi
+train,PAUSE,PAUSE-04,làm ơn dừng video
+train,PAUSE,PAUSE-05,tạm ngưng nhạc
+train,PAUSE,PAUSE-05,này bạn tạm ngưng nhạc
+train,PAUSE,PAUSE-05,nè tạm ngưng nhạc
+train,PAUSE,PAUSE-05,tạm ngưng nhạc giùm mình
+train,PAUSE,PAUSE-05,anh nhờ em tạm ngưng nhạc
+train,PAUSE,PAUSE-05,tạm ngưng nhạc nha
+train,PAUSE,PAUSE-05,tạm ngưng nhạc nhé
+train,PAUSE,PAUSE-05,tạm ngưng nhạc đi
+train,PAUSE,PAUSE-05,này tạm ngưng nhạc
+train,PAUSE,PAUSE-05,tạm ngưng nhạc giúp tôi nhé
+train,PAUSE,PAUSE-06,ngừng phát
+train,PAUSE,PAUSE-06,này ngừng phát
+train,PAUSE,PAUSE-06,ngừng phát giúp tôi nhé
+train,PAUSE,PAUSE-06,ngừng phát giùm với
+train,PAUSE,PAUSE-06,giúp tôi ngừng phát
+train,PAUSE,PAUSE-06,bạn ơi ngừng phát
+train,PAUSE,PAUSE-06,ngừng phát nhé
+train,PAUSE,PAUSE-06,ngừng phát giùm mình
+train,PAUSE,PAUSE-06,này bạn ngừng phát
+train,PAUSE,PAUSE-06,ngừng phát giúp anh
+train,PAUSE,PAUSE-07,dừng bài hát
+train,PAUSE,PAUSE-07,này dừng bài hát
+train,PAUSE,PAUSE-07,dừng bài hát nhé
+train,PAUSE,PAUSE-07,em ơi dừng bài hát
+train,PAUSE,PAUSE-07,giúp mình dừng bài hát đi
+train,PAUSE,PAUSE-07,phiền bạn dừng bài hát
+train,PAUSE,PAUSE-07,bạn ơi dừng bài hát
+train,PAUSE,PAUSE-07,anh nhờ em dừng bài hát
+train,PAUSE,PAUSE-07,trợ lý ơi dừng bài hát
+train,PAUSE,PAUSE-07,này bạn dừng bài hát
+train,PAUSE,PAUSE-08,tạm dừng phim
+train,PAUSE,PAUSE-08,nè tạm dừng phim
+train,PAUSE,PAUSE-08,tạm dừng phim nha
+train,PAUSE,PAUSE-08,tạm dừng phim giùm mình
+train,PAUSE,PAUSE-08,tạm dừng phim nhé
+train,PAUSE,PAUSE-08,tạm dừng phim với
+train,PAUSE,PAUSE-08,này tạm dừng phim
+train,PAUSE,PAUSE-08,giúp mình tạm dừng phim đi
+train,PAUSE,PAUSE-08,phiền bạn tạm dừng phim
+train,PAUSE,PAUSE-08,em ơi tạm dừng phim
+train,PAUSE,PAUSE-09,ngưng nhạc
+train,PAUSE,PAUSE-09,này bạn ngưng nhạc
+train,PAUSE,PAUSE-09,ngưng nhạc giúp anh
+train,PAUSE,PAUSE-09,giúp tôi ngưng nhạc
+train,PAUSE,PAUSE-09,ngưng nhạc đi
+train,PAUSE,PAUSE-09,ngưng nhạc giúp tôi nhé
+train,PAUSE,PAUSE-09,ngưng nhạc nhé
+train,PAUSE,PAUSE-09,ngưng nhạc giùm mình
+train,PAUSE,PAUSE-09,làm ơn ngưng nhạc
+train,PAUSE,PAUSE-09,anh nhờ em ngưng nhạc
+dev,PAUSE,PAUSE-10,dừng phát nhạc
+dev,PAUSE,PAUSE-11,tạm dừng video
+dev,PAUSE,PAUSE-12,ngừng bài này
+test,PAUSE,PAUSE-13,tạm dừng nhạc
+test,PAUSE,PAUSE-14,cho nhạc dừng chút
+test,PAUSE,PAUSE-15,dừng phát bài này
+test,PAUSE,PAUSE-16,ngưng phát video
+test,PAUSE,PAUSE-17,pause nhạc
+test,PAUSE,PAUSE-18,dừng lại bài đang nghe
+train,RESUME,RESUME-00,phát tiếp
+train,RESUME,RESUME-00,làm ơn phát tiếp
+train,RESUME,RESUME-00,phát tiếp nha
+train,RESUME,RESUME-00,phát tiếp giúp anh
+train,RESUME,RESUME-00,phát tiếp nhé
+train,RESUME,RESUME-00,phát tiếp giùm với
+train,RESUME,RESUME-00,này phát tiếp
+train,RESUME,RESUME-00,giúp tôi phát tiếp
+train,RESUME,RESUME-00,phát tiếp giùm mình
+train,RESUME,RESUME-00,phát tiếp giúp tôi nhé
+train,RESUME,RESUME-01,nghe tiếp
+train,RESUME,RESUME-01,nghe tiếp giùm mình
+train,RESUME,RESUME-01,bạn ơi nghe tiếp
+train,RESUME,RESUME-01,này bạn nghe tiếp
+train,RESUME,RESUME-01,nghe tiếp giúp tôi nhé
+train,RESUME,RESUME-01,nghe tiếp giùm với
+train,RESUME,RESUME-01,nghe tiếp giúp anh
+train,RESUME,RESUME-01,nè nghe tiếp
+train,RESUME,RESUME-01,anh nhờ em nghe tiếp
+train,RESUME,RESUME-01,em ơi nghe tiếp
+train,RESUME,RESUME-02,mở nhạc lại
+train,RESUME,RESUME-02,này bạn mở nhạc lại
+train,RESUME,RESUME-02,mở nhạc lại nhé
+train,RESUME,RESUME-02,anh nhờ em mở nhạc lại
+train,RESUME,RESUME-02,em ơi mở nhạc lại
+train,RESUME,RESUME-02,mở nhạc lại giùm với
+train,RESUME,RESUME-02,mở nhạc lại giùm mình
+train,RESUME,RESUME-02,mở nhạc lại giúp anh
+train,RESUME,RESUME-02,trợ lý ơi mở nhạc lại
+train,RESUME,RESUME-02,mở nhạc lại với
+train,RESUME,RESUME-03,tiếp tục phát
+train,RESUME,RESUME-03,tiếp tục phát nhé
+train,RESUME,RESUME-03,làm ơn tiếp tục phát
+train,RESUME,RESUME-03,tiếp tục phát giùm mình
+train,RESUME,RESUME-03,giúp tôi tiếp tục phát
+train,RESUME,RESUME-03,tiếp tục phát giúp tôi nhé
+train,RESUME,RESUME-03,nè tiếp tục phát
+train,RESUME,RESUME-03,em ơi tiếp tục phát
+train,RESUME,RESUME-03,tiếp tục phát giúp anh
+train,RESUME,RESUME-03,tiếp tục phát với
+train,RESUME,RESUME-04,chơi tiếp
+train,RESUME,RESUME-04,này bạn chơi tiếp
+train,RESUME,RESUME-04,trợ lý ơi chơi tiếp
+train,RESUME,RESUME-04,nè chơi tiếp
+train,RESUME,RESUME-04,chơi tiếp nha
+train,RESUME,RESUME-04,này chơi tiếp
+train,RESUME,RESUME-04,em ơi chơi tiếp
+train,RESUME,RESUME-04,chơi tiếp nhé
+train,RESUME,RESUME-04,này em chơi tiếp
+train,RESUME,RESUME-04,bạn ơi chơi tiếp
+train,RESUME,RESUME-05,tiếp tục nghe nhạc
+train,RESUME,RESUME-05,tiếp tục nghe nhạc nha
+train,RESUME,RESUME-05,em ơi tiếp tục nghe nhạc
+train,RESUME,RESUME-05,tiếp tục nghe nhạc giúp tôi nhé
+train,RESUME,RESUME-05,tiếp tục nghe nhạc với
+train,RESUME,RESUME-05,giúp tôi tiếp tục nghe nhạc
+train,RESUME,RESUME-05,tiếp tục nghe nhạc giúp anh
+train,RESUME,RESUME-05,anh nhờ em tiếp tục nghe nhạc
+train,RESUME,RESUME-05,tiếp tục nghe nhạc nhé
+train,RESUME,RESUME-05,này tiếp tục nghe nhạc
+train,RESUME,RESUME-06,phát lại nhạc
+train,RESUME,RESUME-06,phát lại nhạc đi
+train,RESUME,RESUME-06,giúp tôi phát lại nhạc
+train,RESUME,RESUME-06,phát lại nhạc giùm mình
+train,RESUME,RESUME-06,phát lại nhạc giùm với
+train,RESUME,RESUME-06,em ơi phát lại nhạc
+train,RESUME,RESUME-06,trợ lý ơi phát lại nhạc
+train,RESUME,RESUME-06,phiền bạn phát lại nhạc
+train,RESUME,RESUME-06,bạn ơi phát lại nhạc
+train,RESUME,RESUME-06,này bạn phát lại nhạc
+train,RESUME,RESUME-07,xem tiếp phim
+train,RESUME,RESUME-07,xem tiếp phim giùm mình
+train,RESUME,RESUME-07,giúp mình xem tiếp phim đi
+train,RESUME,RESUME-07,xem tiếp phim đi
+train,RESUME,RESUME-07,bạn ơi xem tiếp phim
+train,RESUME,RESUME-07,trợ lý ơi xem tiếp phim
+train,RESUME,RESUME-07,này xem tiếp phim
+train,RESUME,RESUME-07,xem tiếp phim với
+train,RESUME,RESUME-07,xem tiếp phim giúp tôi nhé
+train,RESUME,RESUME-07,xem tiếp phim giúp anh
+train,RESUME,RESUME-08,tiếp tục video
+train,RESUME,RESUME-08,phiền bạn tiếp tục video
+train,RESUME,RESUME-08,tiếp tục video giúp tôi nhé
+train,RESUME,RESUME-08,này bạn tiếp tục video
+train,RESUME,RESUME-08,trợ lý ơi tiếp tục video
+train,RESUME,RESUME-08,tiếp tục video nha
+train,RESUME,RESUME-08,nè tiếp tục video
+train,RESUME,RESUME-08,bạn ơi tiếp tục video
+train,RESUME,RESUME-08,tiếp tục video đi
+train,RESUME,RESUME-08,làm ơn tiếp tục video
+train,RESUME,RESUME-09,bật lại bài đang nghe
+train,RESUME,RESUME-09,bật lại bài đang nghe giùm với
+train,RESUME,RESUME-09,bật lại bài đang nghe nha
+train,RESUME,RESUME-09,phiền bạn bật lại bài đang nghe
+train,RESUME,RESUME-09,trợ lý ơi bật lại bài đang nghe
+train,RESUME,RESUME-09,nè bật lại bài đang nghe
+train,RESUME,RESUME-09,em ơi bật lại bài đang nghe
+train,RESUME,RESUME-09,bật lại bài đang nghe với
+train,RESUME,RESUME-09,bật lại bài đang nghe giùm mình
+train,RESUME,RESUME-09,bật lại bài đang nghe đi
+dev,RESUME,RESUME-10,nhạc tiếp tục
+dev,RESUME,RESUME-11,nghe tiếp nhạc
+dev,RESUME,RESUME-12,mở lại video
+test,RESUME,RESUME-13,tiếp tục bài đang dở
+test,RESUME,RESUME-14,cho chạy tiếp clip
+test,RESUME,RESUME-15,phát tiếp bài vừa dừng
+test,RESUME,RESUME-16,nghe nốt bài này
+test,RESUME,RESUME-17,bật nhạc trở lại
+test,RESUME,RESUME-18,xem tiếp đoạn vừa rồi
+train,NEXT,NEXT-00,bài tiếp theo
+train,NEXT,NEXT-00,làm ơn bài tiếp theo
+train,NEXT,NEXT-00,bài tiếp theo giúp tôi nhé
+train,NEXT,NEXT-00,bài tiếp theo giúp anh
+train,NEXT,NEXT-00,anh nhờ em bài tiếp theo
+train,NEXT,NEXT-00,này bài tiếp theo
+train,NEXT,NEXT-00,bài tiếp theo nha
+train,NEXT,NEXT-00,nè bài tiếp theo
+train,NEXT,NEXT-00,trợ lý ơi bài tiếp theo
+train,NEXT,NEXT-00,bài tiếp theo với
+train,NEXT,NEXT-01,bài tiếp
+train,NEXT,NEXT-01,bài tiếp nhé
+train,NEXT,NEXT-01,giúp mình bài tiếp đi
+train,NEXT,NEXT-01,bài tiếp giúp tôi nhé
+train,NEXT,NEXT-01,này bài tiếp
+train,NEXT,NEXT-01,giúp tôi bài tiếp
+train,NEXT,NEXT-01,bài tiếp giùm với
+train,NEXT,NEXT-01,em ơi bài tiếp
+train,NEXT,NEXT-01,bài tiếp giúp anh
+train,NEXT,NEXT-01,bạn ơi bài tiếp
+train,NEXT,NEXT-02,qua bài
+train,NEXT,NEXT-02,em ơi qua bài
+train,NEXT,NEXT-02,trợ lý ơi qua bài
+train,NEXT,NEXT-02,qua bài giùm với
+train,NEXT,NEXT-02,làm ơn qua bài
+train,NEXT,NEXT-02,qua bài giúp tôi nhé
+train,NEXT,NEXT-02,qua bài nhé
+train,NEXT,NEXT-02,qua bài đi
+train,NEXT,NEXT-02,anh nhờ em qua bài
+train,NEXT,NEXT-02,bạn ơi qua bài
+train,NEXT,NEXT-03,chuyển bài
+train,NEXT,NEXT-03,làm ơn chuyển bài
+train,NEXT,NEXT-03,này bạn chuyển bài
+train,NEXT,NEXT-03,chuyển bài nhé
+train,NEXT,NEXT-03,chuyển bài giúp tôi nhé
+train,NEXT,NEXT-03,trợ lý ơi chuyển bài
+train,NEXT,NEXT-03,giúp mình chuyển bài đi
+train,NEXT,NEXT-03,chuyển bài đi
+train,NEXT,NEXT-03,nè chuyển bài
+train,NEXT,NEXT-03,giúp tôi chuyển bài
+train,NEXT,NEXT-04,bài sau
+train,NEXT,NEXT-04,em ơi bài sau
+train,NEXT,NEXT-04,giúp mình bài sau đi
+train,NEXT,NEXT-04,bài sau giùm mình
+train,NEXT,NEXT-04,giúp tôi bài sau
+train,NEXT,NEXT-04,này bài sau
+train,NEXT,NEXT-04,bài sau với
+train,NEXT,NEXT-04,này bạn bài sau
+train,NEXT,NEXT-04,bài sau giúp tôi nhé
+train,NEXT,NEXT-04,bài sau giùm với
+train,NEXT,NEXT-05,bài kế
+train,NEXT,NEXT-05,em ơi bài kế
+train,NEXT,NEXT-05,trợ lý ơi bài kế
+train,NEXT,NEXT-05,bài kế nha
+train,NEXT,NEXT-05,bài kế đi
+train,NEXT,NEXT-05,bài kế giúp tôi nhé
+train,NEXT,NEXT-05,bài kế với
+train,NEXT,NEXT-05,này bài kế
+train,NEXT,NEXT-05,làm ơn bài kế
+train,NEXT,NEXT-05,bài kế giúp anh
+train,NEXT,NEXT-06,bỏ qua bài này
+train,NEXT,NEXT-06,bỏ qua bài này đi
+train,NEXT,NEXT-06,bỏ qua bài này giùm với
+train,NEXT,NEXT-06,anh nhờ em bỏ qua bài này
+train,NEXT,NEXT-06,trợ lý ơi bỏ qua bài này
+train,NEXT,NEXT-06,giúp tôi bỏ qua bài này
+train,NEXT,NEXT-06,làm ơn bỏ qua bài này
+train,NEXT,NEXT-06,này bạn bỏ qua bài này
+train,NEXT,NEXT-06,giúp mình bỏ qua bài này đi
+train,NEXT,NEXT-06,này bỏ qua bài này
+train,NEXT,NEXT-07,video tiếp theo
+train,NEXT,NEXT-07,video tiếp theo giùm mình
+train,NEXT,NEXT-07,video tiếp theo giúp anh
+train,NEXT,NEXT-07,này bạn video tiếp theo
+train,NEXT,NEXT-07,phiền bạn video tiếp theo
+train,NEXT,NEXT-07,video tiếp theo nhé
+train,NEXT,NEXT-07,giúp tôi video tiếp theo
+train,NEXT,NEXT-07,nè video tiếp theo
+train,NEXT,NEXT-07,trợ lý ơi video tiếp theo
+train,NEXT,NEXT-07,làm ơn video tiếp theo
+train,NEXT,NEXT-08,sang bài khác
+train,NEXT,NEXT-08,trợ lý ơi sang bài khác
+train,NEXT,NEXT-08,sang bài khác đi
+train,NEXT,NEXT-08,sang bài khác nha
+train,NEXT,NEXT-08,sang bài khác giùm mình
+train,NEXT,NEXT-08,sang bài khác giúp tôi nhé
+train,NEXT,NEXT-08,giúp tôi sang bài khác
+train,NEXT,NEXT-08,anh nhờ em sang bài khác
+train,NEXT,NEXT-08,sang bài khác nhé
+train,NEXT,NEXT-08,phiền bạn sang bài khác
+train,NEXT,NEXT-09,chuyển bài kế tiếp
+train,NEXT,NEXT-09,giúp tôi chuyển bài kế tiếp
+train,NEXT,NEXT-09,chuyển bài kế tiếp giúp anh
+train,NEXT,NEXT-09,em ơi chuyển bài kế tiếp
+train,NEXT,NEXT-09,giúp mình chuyển bài kế tiếp đi
+train,NEXT,NEXT-09,chuyển bài kế tiếp nhé
+train,NEXT,NEXT-09,phiền bạn chuyển bài kế tiếp
+train,NEXT,NEXT-09,này chuyển bài kế tiếp
+train,NEXT,NEXT-09,anh nhờ em chuyển bài kế tiếp
+train,NEXT,NEXT-09,chuyển bài kế tiếp với
+dev,NEXT,NEXT-10,đổi bài
+dev,NEXT,NEXT-11,chuyển bài sau
+dev,NEXT,NEXT-12,clip tiếp theo
+test,NEXT,NEXT-13,phát bài kế
+test,NEXT,NEXT-14,cho qua bài khác
+test,NEXT,NEXT-15,nhảy sang bài sau
+test,NEXT,NEXT-16,bỏ qua ca khúc này
+test,NEXT,NEXT-17,video kế tiếp
+test,NEXT,NEXT-18,chuyển tiếp một bài
+train,PREVIOUS,PREVIOUS-00,bài trước
+train,PREVIOUS,PREVIOUS-00,giúp tôi bài trước
+train,PREVIOUS,PREVIOUS-00,em ơi bài trước
+train,PREVIOUS,PREVIOUS-00,này bạn bài trước
+train,PREVIOUS,PREVIOUS-00,bài trước giùm với
+train,PREVIOUS,PREVIOUS-00,bài trước giúp anh
+train,PREVIOUS,PREVIOUS-00,bạn ơi bài trước
+train,PREVIOUS,PREVIOUS-00,này bài trước
+train,PREVIOUS,PREVIOUS-00,bài trước giùm mình
+train,PREVIOUS,PREVIOUS-00,bài trước đi
+train,PREVIOUS,PREVIOUS-01,về bài trước
+train,PREVIOUS,PREVIOUS-01,bạn ơi về bài trước
+train,PREVIOUS,PREVIOUS-01,về bài trước giúp anh
+train,PREVIOUS,PREVIOUS-01,phiền bạn về bài trước
+train,PREVIOUS,PREVIOUS-01,về bài trước với
+train,PREVIOUS,PREVIOUS-01,về bài trước đi
+train,PREVIOUS,PREVIOUS-01,nè về bài trước
+train,PREVIOUS,PREVIOUS-01,làm ơn về bài trước
+train,PREVIOUS,PREVIOUS-01,về bài trước giúp tôi nhé
+train,PREVIOUS,PREVIOUS-01,trợ lý ơi về bài trước
+train,PREVIOUS,PREVIOUS-02,lùi một bài
+train,PREVIOUS,PREVIOUS-02,này bạn lùi một bài
+train,PREVIOUS,PREVIOUS-02,lùi một bài giùm với
+train,PREVIOUS,PREVIOUS-02,nè lùi một bài
+train,PREVIOUS,PREVIOUS-02,bạn ơi lùi một bài
+train,PREVIOUS,PREVIOUS-02,lùi một bài với
+train,PREVIOUS,PREVIOUS-02,lùi một bài đi
+train,PREVIOUS,PREVIOUS-02,lùi một bài giúp anh
+train,PREVIOUS,PREVIOUS-02,làm ơn lùi một bài
+train,PREVIOUS,PREVIOUS-02,lùi một bài nhé
+train,PREVIOUS,PREVIOUS-03,bài vừa rồi
+train,PREVIOUS,PREVIOUS-03,làm ơn bài vừa rồi
+train,PREVIOUS,PREVIOUS-03,nè bài vừa rồi
+train,PREVIOUS,PREVIOUS-03,này bạn bài vừa rồi
+train,PREVIOUS,PREVIOUS-03,bài vừa rồi nhé
+train,PREVIOUS,PREVIOUS-03,bài vừa rồi giùm mình
+train,PREVIOUS,PREVIOUS-03,bài vừa rồi giùm với
+train,PREVIOUS,PREVIOUS-03,bài vừa rồi giúp tôi nhé
+train,PREVIOUS,PREVIOUS-03,này bài vừa rồi
+train,PREVIOUS,PREVIOUS-03,bạn ơi bài vừa rồi
+train,PREVIOUS,PREVIOUS-04,video trước
+train,PREVIOUS,PREVIOUS-04,video trước đi
+train,PREVIOUS,PREVIOUS-04,này bạn video trước
+train,PREVIOUS,PREVIOUS-04,này video trước
+train,PREVIOUS,PREVIOUS-04,giúp tôi video trước
+train,PREVIOUS,PREVIOUS-04,em ơi video trước
+train,PREVIOUS,PREVIOUS-04,video trước nhé
+train,PREVIOUS,PREVIOUS-04,làm ơn video trước
+train,PREVIOUS,PREVIOUS-04,video trước giúp tôi nhé
+train,PREVIOUS,PREVIOUS-04,video trước giùm mình
+train,PREVIOUS,PREVIOUS-05,quay lại bài cũ
+train,PREVIOUS,PREVIOUS-05,làm ơn quay lại bài cũ
+train,PREVIOUS,PREVIOUS-05,giúp tôi quay lại bài cũ
+train,PREVIOUS,PREVIOUS-05,quay lại bài cũ nha
+train,PREVIOUS,PREVIOUS-05,quay lại bài cũ với
+train,PREVIOUS,PREVIOUS-05,này bạn quay lại bài cũ
+train,PREVIOUS,PREVIOUS-05,quay lại bài cũ đi
+train,PREVIOUS,PREVIOUS-05,quay lại bài cũ giùm với
+train,PREVIOUS,PREVIOUS-05,giúp mình quay lại bài cũ đi
+train,PREVIOUS,PREVIOUS-05,bạn ơi quay lại bài cũ
+train,PREVIOUS,PREVIOUS-06,trở về bài trước
+train,PREVIOUS,PREVIOUS-06,anh nhờ em trở về bài trước
+train,PREVIOUS,PREVIOUS-06,trở về bài trước giùm mình
+train,PREVIOUS,PREVIOUS-06,này bạn trở về bài trước
+train,PREVIOUS,PREVIOUS-06,trở về bài trước giúp anh
+train,PREVIOUS,PREVIOUS-06,em ơi trở về bài trước
+train,PREVIOUS,PREVIOUS-06,bạn ơi trở về bài trước
+train,PREVIOUS,PREVIOUS-06,trở về bài trước nhé
+train,PREVIOUS,PREVIOUS-06,trở về bài trước nha
+train,PREVIOUS,PREVIOUS-06,giúp tôi trở về bài trước
+train,PREVIOUS,PREVIOUS-07,bài liền trước
+train,PREVIOUS,PREVIOUS-07,bài liền trước giùm với
+train,PREVIOUS,PREVIOUS-07,bài liền trước nha
+train,PREVIOUS,PREVIOUS-07,nè bài liền trước
+train,PREVIOUS,PREVIOUS-07,bài liền trước nhé
+train,PREVIOUS,PREVIOUS-07,bạn ơi bài liền trước
+train,PREVIOUS,PREVIOUS-07,này bạn bài liền trước
+train,PREVIOUS,PREVIOUS-07,giúp tôi bài liền trước
+train,PREVIOUS,PREVIOUS-07,này bài liền trước
+train,PREVIOUS,PREVIOUS-07,bài liền trước giúp tôi nhé
+train,PREVIOUS,PREVIOUS-08,nghe bài trước
+train,PREVIOUS,PREVIOUS-08,nghe bài trước giùm với
+train,PREVIOUS,PREVIOUS-08,nghe bài trước giùm mình
+train,PREVIOUS,PREVIOUS-08,bạn ơi nghe bài trước
+train,PREVIOUS,PREVIOUS-08,nghe bài trước giúp tôi nhé
+train,PREVIOUS,PREVIOUS-08,nghe bài trước nha
+train,PREVIOUS,PREVIOUS-08,giúp mình nghe bài trước đi
+train,PREVIOUS,PREVIOUS-08,nghe bài trước đi
+train,PREVIOUS,PREVIOUS-08,nghe bài trước giúp anh
+train,PREVIOUS,PREVIOUS-08,nè nghe bài trước
+train,PREVIOUS,PREVIOUS-09,phát bài trước đó
+train,PREVIOUS,PREVIOUS-09,phát bài trước đó nhé
+train,PREVIOUS,PREVIOUS-09,em ơi phát bài trước đó
+train,PREVIOUS,PREVIOUS-09,này bạn phát bài trước đó
+train,PREVIOUS,PREVIOUS-09,giúp tôi phát bài trước đó
+train,PREVIOUS,PREVIOUS-09,phiền bạn phát bài trước đó
+train,PREVIOUS,PREVIOUS-09,phát bài trước đó giùm mình
+train,PREVIOUS,PREVIOUS-09,nè phát bài trước đó
+train,PREVIOUS,PREVIOUS-09,phát bài trước đó với
+train,PREVIOUS,PREVIOUS-09,anh nhờ em phát bài trước đó
+dev,PREVIOUS,PREVIOUS-10,trở lại bài vừa rồi
+dev,PREVIOUS,PREVIOUS-11,lùi bài
+dev,PREVIOUS,PREVIOUS-12,quay về clip trước
+test,PREVIOUS,PREVIOUS-13,phát lại bài vừa nghe
+test,PREVIOUS,PREVIOUS-14,chuyển về bài trước
+test,PREVIOUS,PREVIOUS-15,cho nghe bài lúc nãy
+test,PREVIOUS,PREVIOUS-16,lùi lại một bài
+test,PREVIOUS,PREVIOUS-17,clip trước đó
+test,PREVIOUS,PREVIOUS-18,quay lại ca khúc trước
+train,SEEK,SEEK-00,tua lên 50 giây
+train,SEEK,SEEK-00,tua lên 10 giây
+train,SEEK,SEEK-00,tua lên 20 giây
+train,SEEK,SEEK-00,tua lên 40 giây
+train,SEEK,SEEK-00,tua lên mười giây
+train,SEEK,SEEK-00,tua lên 70 giây
+train,SEEK,SEEK-00,tua lên 90 giây
+train,SEEK,SEEK-00,tua lên 60 giây
+train,SEEK,SEEK-00,tua lên 80 giây
+train,SEEK,SEEK-00,tua lên hai mươi giây
+train,SEEK,SEEK-01,tua lại hai mươi giây
+train,SEEK,SEEK-01,tua lại 40 giây
+train,SEEK,SEEK-01,tua lại 20 giây
+train,SEEK,SEEK-01,tua lại 80 giây
+train,SEEK,SEEK-01,tua lại 90 giây
+train,SEEK,SEEK-01,tua lại 70 giây
+train,SEEK,SEEK-01,tua lại mười giây
+train,SEEK,SEEK-01,tua lại 60 giây
+train,SEEK,SEEK-01,tua lại 10 giây
+train,SEEK,SEEK-01,tua lại 50 giây
+train,SEEK,SEEK-02,tua nhanh
+train,SEEK,SEEK-02,em ơi tua nhanh
+train,SEEK,SEEK-02,tua nhanh giúp tôi nhé
+train,SEEK,SEEK-02,tua nhanh giúp anh
+train,SEEK,SEEK-02,này bạn tua nhanh
+train,SEEK,SEEK-02,làm ơn tua nhanh
+train,SEEK,SEEK-02,tua nhanh giùm với
+train,SEEK,SEEK-02,giúp tôi tua nhanh
+train,SEEK,SEEK-02,phiền bạn tua nhanh
+train,SEEK,SEEK-02,tua nhanh giùm mình
+train,SEEK,SEEK-03,tua lùi
+train,SEEK,SEEK-03,tua lùi giúp tôi nhé
+train,SEEK,SEEK-03,làm ơn tua lùi
+train,SEEK,SEEK-03,tua lùi nha
+train,SEEK,SEEK-03,tua lùi nhé
+train,SEEK,SEEK-03,bạn ơi tua lùi
+train,SEEK,SEEK-03,này tua lùi
+train,SEEK,SEEK-03,nè tua lùi
+train,SEEK,SEEK-03,này bạn tua lùi
+train,SEEK,SEEK-03,giúp mình tua lùi đi
+train,SEEK,SEEK-04,tua tới phút 20
+train,SEEK,SEEK-04,tua tới phút 10
+train,SEEK,SEEK-04,tua tới phút mười
+train,SEEK,SEEK-04,tua tới phút 80
+train,SEEK,SEEK-04,tua tới phút 60
+train,SEEK,SEEK-04,tua tới phút hai mươi
+train,SEEK,SEEK-04,tua tới phút 90
+train,SEEK,SEEK-04,tua tới phút 70
+train,SEEK,SEEK-04,tua tới phút 50
+train,SEEK,SEEK-04,tua tới phút 40
+train,SEEK,SEEK-05,lùi hai mươi giây
+train,SEEK,SEEK-05,lùi 20 giây
+train,SEEK,SEEK-05,lùi 50 giây
+train,SEEK,SEEK-05,lùi 80 giây
+train,SEEK,SEEK-05,lùi 60 giây
+train,SEEK,SEEK-05,lùi 40 giây
+train,SEEK,SEEK-05,lùi 10 giây
+train,SEEK,SEEK-05,lùi 90 giây
+train,SEEK,SEEK-05,lùi mười giây
+train,SEEK,SEEK-05,lùi 70 giây
+train,SEEK,SEEK-06,tua đến đầu bài
+train,SEEK,SEEK-06,tua đến đầu bài nhé
+train,SEEK,SEEK-06,tua đến đầu bài giùm với
+train,SEEK,SEEK-06,tua đến đầu bài với
+train,SEEK,SEEK-06,này bạn tua đến đầu bài
+train,SEEK,SEEK-06,anh nhờ em tua đến đầu bài
+train,SEEK,SEEK-06,em ơi tua đến đầu bài
+train,SEEK,SEEK-06,giúp tôi tua đến đầu bài
+train,SEEK,SEEK-06,làm ơn tua đến đầu bài
+train,SEEK,SEEK-06,giúp mình tua đến đầu bài đi
+train,SEEK,SEEK-07,tua video
+train,SEEK,SEEK-07,em ơi tua video
+train,SEEK,SEEK-07,phiền bạn tua video
+train,SEEK,SEEK-07,bạn ơi tua video
+train,SEEK,SEEK-07,tua video với
+train,SEEK,SEEK-07,giúp tôi tua video
+train,SEEK,SEEK-07,giúp mình tua video đi
+train,SEEK,SEEK-07,tua video nha
+train,SEEK,SEEK-07,tua video giùm với
+train,SEEK,SEEK-07,này bạn tua video
+train,SEEK,SEEK-08,tua nhạc
+train,SEEK,SEEK-08,tua nhạc giúp tôi nhé
+train,SEEK,SEEK-08,tua nhạc giúp anh
+train,SEEK,SEEK-08,tua nhạc giùm với
+train,SEEK,SEEK-08,em ơi tua nhạc
+train,SEEK,SEEK-08,này tua nhạc
+train,SEEK,SEEK-08,tua nhạc nhé
+train,SEEK,SEEK-08,giúp tôi tua nhạc
+train,SEEK,SEEK-08,trợ lý ơi tua nhạc
+train,SEEK,SEEK-08,này bạn tua nhạc
+train,SEEK,SEEK-09,tua về đầu
+train,SEEK,SEEK-09,trợ lý ơi tua về đầu
+train,SEEK,SEEK-09,anh nhờ em tua về đầu
+train,SEEK,SEEK-09,làm ơn tua về đầu
+train,SEEK,SEEK-09,tua về đầu nha
+train,SEEK,SEEK-09,giúp tôi tua về đầu
+train,SEEK,SEEK-09,tua về đầu với
+train,SEEK,SEEK-09,nè tua về đầu
+train,SEEK,SEEK-09,phiền bạn tua về đầu
+train,SEEK,SEEK-09,tua về đầu giùm với
+dev,SEEK,SEEK-10,tua qua 35 giây
+dev,SEEK,SEEK-11,tua tới đoạn giữa
+dev,SEEK,SEEK-12,tua về phút 25
+test,SEEK,SEEK-13,lùi lại mười giây
+test,SEEK,SEEK-14,tua nhanh đoạn này
+test,SEEK,SEEK-15,nhảy tới phút thứ năm
+test,SEEK,SEEK-16,cho tua một chút
+test,SEEK,SEEK-17,quay về đầu bài
+test,SEEK,SEEK-18,bỏ qua ba mươi giây
+train,VOLUME_UP,VOLUME_UP-00,tăng âm lượng
+train,VOLUME_UP,VOLUME_UP-00,em ơi tăng âm lượng
+train,VOLUME_UP,VOLUME_UP-00,tăng âm lượng nha
+train,VOLUME_UP,VOLUME_UP-00,tăng âm lượng đi
+train,VOLUME_UP,VOLUME_UP-00,tăng âm lượng giúp anh
+train,VOLUME_UP,VOLUME_UP-00,tăng âm lượng nhé
+train,VOLUME_UP,VOLUME_UP-00,bạn ơi tăng âm lượng
+train,VOLUME_UP,VOLUME_UP-00,giúp mình tăng âm lượng đi
+train,VOLUME_UP,VOLUME_UP-00,anh nhờ em tăng âm lượng
+train,VOLUME_UP,VOLUME_UP-00,này tăng âm lượng
+train,VOLUME_UP,VOLUME_UP-01,tăng tiếng
+train,VOLUME_UP,VOLUME_UP-01,giúp mình tăng tiếng đi
+train,VOLUME_UP,VOLUME_UP-01,tăng tiếng giùm mình
+train,VOLUME_UP,VOLUME_UP-01,anh nhờ em tăng tiếng
+train,VOLUME_UP,VOLUME_UP-01,tăng tiếng với
+train,VOLUME_UP,VOLUME_UP-01,tăng tiếng giúp tôi nhé
+train,VOLUME_UP,VOLUME_UP-01,tăng tiếng giùm với
+train,VOLUME_UP,VOLUME_UP-01,tăng tiếng giúp anh
+train,VOLUME_UP,VOLUME_UP-01,bạn ơi tăng tiếng
+train,VOLUME_UP,VOLUME_UP-01,em ơi tăng tiếng
+train,VOLUME_UP,VOLUME_UP-02,mở to lên
+train,VOLUME_UP,VOLUME_UP-02,mở to lên đi
+train,VOLUME_UP,VOLUME_UP-02,giúp mình mở to lên đi
+train,VOLUME_UP,VOLUME_UP-02,mở to lên với
+train,VOLUME_UP,VOLUME_UP-02,mở to lên nhé
+train,VOLUME_UP,VOLUME_UP-02,mở to lên giúp tôi nhé
+train,VOLUME_UP,VOLUME_UP-02,phiền bạn mở to lên
+train,VOLUME_UP,VOLUME_UP-02,trợ lý ơi mở to lên
+train,VOLUME_UP,VOLUME_UP-02,làm ơn mở to lên
+train,VOLUME_UP,VOLUME_UP-02,em ơi mở to lên
+train,VOLUME_UP,VOLUME_UP-03,nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,ừ nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,nhạc nhỏ quá nha
+train,VOLUME_UP,VOLUME_UP-03,bạn ơi nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,em ơi nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,nhạc nhỏ quá nhé
+train,VOLUME_UP,VOLUME_UP-03,này nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,này em nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,nè nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-03,à nhạc nhỏ quá
+train,VOLUME_UP,VOLUME_UP-04,loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,loa bé quá nha
+train,VOLUME_UP,VOLUME_UP-04,ừ loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,này loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,em ơi loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,bạn ơi loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,này bạn loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,trợ lý ơi loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,nè loa bé quá
+train,VOLUME_UP,VOLUME_UP-04,loa bé quá nhé
+train,VOLUME_UP,VOLUME_UP-05,cho to hơn
+train,VOLUME_UP,VOLUME_UP-05,làm ơn cho to hơn
+train,VOLUME_UP,VOLUME_UP-05,cho to hơn giúp anh
+train,VOLUME_UP,VOLUME_UP-05,cho to hơn giùm với
+train,VOLUME_UP,VOLUME_UP-05,cho to hơn nha
+train,VOLUME_UP,VOLUME_UP-05,trợ lý ơi cho to hơn
+train,VOLUME_UP,VOLUME_UP-05,anh nhờ em cho to hơn
+train,VOLUME_UP,VOLUME_UP-05,cho to hơn với
+train,VOLUME_UP,VOLUME_UP-05,bạn ơi cho to hơn
+train,VOLUME_UP,VOLUME_UP-05,cho to hơn đi
+train,VOLUME_UP,VOLUME_UP-06,vặn to lên
+train,VOLUME_UP,VOLUME_UP-06,trợ lý ơi vặn to lên
+train,VOLUME_UP,VOLUME_UP-06,này vặn to lên
+train,VOLUME_UP,VOLUME_UP-06,làm ơn vặn to lên
+train,VOLUME_UP,VOLUME_UP-06,em ơi vặn to lên
+train,VOLUME_UP,VOLUME_UP-06,vặn to lên nhé
+train,VOLUME_UP,VOLUME_UP-06,vặn to lên giùm với
+train,VOLUME_UP,VOLUME_UP-06,vặn to lên với
+train,VOLUME_UP,VOLUME_UP-06,này bạn vặn to lên
+train,VOLUME_UP,VOLUME_UP-06,vặn to lên giúp anh
+train,VOLUME_UP,VOLUME_UP-07,tăng âm thanh
+train,VOLUME_UP,VOLUME_UP-07,tăng âm thanh nha
+train,VOLUME_UP,VOLUME_UP-07,tăng âm thanh giúp tôi nhé
+train,VOLUME_UP,VOLUME_UP-07,nè tăng âm thanh
+train,VOLUME_UP,VOLUME_UP-07,giúp tôi tăng âm thanh
+train,VOLUME_UP,VOLUME_UP-07,tăng âm thanh với
+train,VOLUME_UP,VOLUME_UP-07,giúp mình tăng âm thanh đi
+train,VOLUME_UP,VOLUME_UP-07,làm ơn tăng âm thanh
+train,VOLUME_UP,VOLUME_UP-07,tăng âm thanh nhé
+train,VOLUME_UP,VOLUME_UP-07,tăng âm thanh giùm mình
+train,VOLUME_UP,VOLUME_UP-08,tăng volume
+train,VOLUME_UP,VOLUME_UP-08,tăng volume giùm với
+train,VOLUME_UP,VOLUME_UP-08,tăng volume giúp anh
+train,VOLUME_UP,VOLUME_UP-08,làm ơn tăng volume
+train,VOLUME_UP,VOLUME_UP-08,tăng volume giúp tôi nhé
+train,VOLUME_UP,VOLUME_UP-08,nè tăng volume
+train,VOLUME_UP,VOLUME_UP-08,này tăng volume
+train,VOLUME_UP,VOLUME_UP-08,tăng volume đi
+train,VOLUME_UP,VOLUME_UP-08,anh nhờ em tăng volume
+train,VOLUME_UP,VOLUME_UP-08,tăng volume giùm mình
+train,VOLUME_UP,VOLUME_UP-09,cho nhạc lớn hơn
+train,VOLUME_UP,VOLUME_UP-09,bạn ơi cho nhạc lớn hơn
+train,VOLUME_UP,VOLUME_UP-09,phiền bạn cho nhạc lớn hơn
+train,VOLUME_UP,VOLUME_UP-09,làm ơn cho nhạc lớn hơn
+train,VOLUME_UP,VOLUME_UP-09,cho nhạc lớn hơn với
+train,VOLUME_UP,VOLUME_UP-09,nè cho nhạc lớn hơn
+train,VOLUME_UP,VOLUME_UP-09,cho nhạc lớn hơn giùm mình
+train,VOLUME_UP,VOLUME_UP-09,cho nhạc lớn hơn giúp anh
+train,VOLUME_UP,VOLUME_UP-09,cho nhạc lớn hơn nha
+train,VOLUME_UP,VOLUME_UP-09,trợ lý ơi cho nhạc lớn hơn
+dev,VOLUME_UP,VOLUME_UP-10,nâng âm lượng
+dev,VOLUME_UP,VOLUME_UP-11,tiếng nhỏ quá
+dev,VOLUME_UP,VOLUME_UP-12,tăng loa
+test,VOLUME_UP,VOLUME_UP-13,nghe hơi bé
+test,VOLUME_UP,VOLUME_UP-14,tăng thêm âm lượng
+test,VOLUME_UP,VOLUME_UP-15,bật to nhạc lên
+test,VOLUME_UP,VOLUME_UP-16,vặn loa lớn chút
+test,VOLUME_UP,VOLUME_UP-17,cho tiếng lớn hơn
+test,VOLUME_UP,VOLUME_UP-18,âm thanh nhỏ quá
+train,VOLUME_DOWN,VOLUME_DOWN-00,giảm âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-00,anh nhờ em giảm âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-00,làm ơn giảm âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-00,nè giảm âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-00,này bạn giảm âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-00,giúp tôi giảm âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-00,giảm âm lượng với
+train,VOLUME_DOWN,VOLUME_DOWN-00,giảm âm lượng nha
+train,VOLUME_DOWN,VOLUME_DOWN-00,giảm âm lượng giùm mình
+train,VOLUME_DOWN,VOLUME_DOWN-00,giảm âm lượng giùm với
+train,VOLUME_DOWN,VOLUME_DOWN-01,hạ tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-01,hạ tiếng nha
+train,VOLUME_DOWN,VOLUME_DOWN-01,giúp mình hạ tiếng đi
+train,VOLUME_DOWN,VOLUME_DOWN-01,hạ tiếng giùm mình
+train,VOLUME_DOWN,VOLUME_DOWN-01,giúp tôi hạ tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-01,phiền bạn hạ tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-01,anh nhờ em hạ tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-01,hạ tiếng đi
+train,VOLUME_DOWN,VOLUME_DOWN-01,hạ tiếng với
+train,VOLUME_DOWN,VOLUME_DOWN-01,hạ tiếng giúp anh
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại giúp tôi nhé
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại với
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại giùm với
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại giùm mình
+train,VOLUME_DOWN,VOLUME_DOWN-02,phiền bạn nhỏ lại
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại nha
+train,VOLUME_DOWN,VOLUME_DOWN-02,nhỏ lại giúp anh
+train,VOLUME_DOWN,VOLUME_DOWN-02,anh nhờ em nhỏ lại
+train,VOLUME_DOWN,VOLUME_DOWN-02,làm ơn nhỏ lại
+train,VOLUME_DOWN,VOLUME_DOWN-03,nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,nè nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,ừ nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,em ơi nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,nhạc to quá nhé
+train,VOLUME_DOWN,VOLUME_DOWN-03,à nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,này nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,trợ lý ơi nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,này bạn nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-03,bạn ơi nhạc to quá
+train,VOLUME_DOWN,VOLUME_DOWN-04,vặn nhỏ xuống
+train,VOLUME_DOWN,VOLUME_DOWN-04,vặn nhỏ xuống nha
+train,VOLUME_DOWN,VOLUME_DOWN-04,vặn nhỏ xuống giúp tôi nhé
+train,VOLUME_DOWN,VOLUME_DOWN-04,này bạn vặn nhỏ xuống
+train,VOLUME_DOWN,VOLUME_DOWN-04,giúp tôi vặn nhỏ xuống
+train,VOLUME_DOWN,VOLUME_DOWN-04,bạn ơi vặn nhỏ xuống
+train,VOLUME_DOWN,VOLUME_DOWN-04,làm ơn vặn nhỏ xuống
+train,VOLUME_DOWN,VOLUME_DOWN-04,phiền bạn vặn nhỏ xuống
+train,VOLUME_DOWN,VOLUME_DOWN-04,vặn nhỏ xuống giùm với
+train,VOLUME_DOWN,VOLUME_DOWN-04,vặn nhỏ xuống với
+train,VOLUME_DOWN,VOLUME_DOWN-05,giảm tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-05,này giảm tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-05,anh nhờ em giảm tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-05,trợ lý ơi giảm tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-05,phiền bạn giảm tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-05,giảm tiếng nhé
+train,VOLUME_DOWN,VOLUME_DOWN-05,giảm tiếng giúp anh
+train,VOLUME_DOWN,VOLUME_DOWN-05,nè giảm tiếng
+train,VOLUME_DOWN,VOLUME_DOWN-05,giảm tiếng nha
+train,VOLUME_DOWN,VOLUME_DOWN-05,giảm tiếng đi
+train,VOLUME_DOWN,VOLUME_DOWN-06,giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,phiền bạn giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,giảm volume giùm với
+train,VOLUME_DOWN,VOLUME_DOWN-06,trợ lý ơi giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,giúp tôi giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,làm ơn giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,bạn ơi giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,này giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-06,giảm volume với
+train,VOLUME_DOWN,VOLUME_DOWN-06,này bạn giảm volume
+train,VOLUME_DOWN,VOLUME_DOWN-07,loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,ừ loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,này bạn loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,à loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,em ơi loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,trợ lý ơi loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,này loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,nè loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,bạn ơi loa lớn quá
+train,VOLUME_DOWN,VOLUME_DOWN-07,loa lớn quá nhé
+train,VOLUME_DOWN,VOLUME_DOWN-08,hạ âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-08,hạ âm lượng đi
+train,VOLUME_DOWN,VOLUME_DOWN-08,giúp tôi hạ âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-08,này hạ âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-08,hạ âm lượng với
+train,VOLUME_DOWN,VOLUME_DOWN-08,hạ âm lượng nhé
+train,VOLUME_DOWN,VOLUME_DOWN-08,giúp mình hạ âm lượng đi
+train,VOLUME_DOWN,VOLUME_DOWN-08,phiền bạn hạ âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-08,anh nhờ em hạ âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-08,nè hạ âm lượng
+train,VOLUME_DOWN,VOLUME_DOWN-09,bé lại
+train,VOLUME_DOWN,VOLUME_DOWN-09,anh nhờ em bé lại
+train,VOLUME_DOWN,VOLUME_DOWN-09,giúp mình bé lại đi
+train,VOLUME_DOWN,VOLUME_DOWN-09,bé lại nhé
+train,VOLUME_DOWN,VOLUME_DOWN-09,này bé lại
+train,VOLUME_DOWN,VOLUME_DOWN-09,làm ơn bé lại
+train,VOLUME_DOWN,VOLUME_DOWN-09,bé lại giúp tôi nhé
+train,VOLUME_DOWN,VOLUME_DOWN-09,bé lại giùm với
+train,VOLUME_DOWN,VOLUME_DOWN-09,bạn ơi bé lại
+train,VOLUME_DOWN,VOLUME_DOWN-09,giúp tôi bé lại
+dev,VOLUME_DOWN,VOLUME_DOWN-10,bớt âm lượng
+dev,VOLUME_DOWN,VOLUME_DOWN-11,nhạc ồn quá
+dev,VOLUME_DOWN,VOLUME_DOWN-12,giảm loa
+test,VOLUME_DOWN,VOLUME_DOWN-13,nhạc hơi to nhỉ
+test,VOLUME_DOWN,VOLUME_DOWN-14,cho tiếng nhỏ hơn
+test,VOLUME_DOWN,VOLUME_DOWN-15,bớt ồn chút
+test,VOLUME_DOWN,VOLUME_DOWN-16,hạ volume
+test,VOLUME_DOWN,VOLUME_DOWN-17,vặn loa xuống
+test,VOLUME_DOWN,VOLUME_DOWN-18,âm thanh lớn quá
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 20 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng hai mươi phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 80 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng mười phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 10 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 70 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 60 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 90 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 40 phần trăm
+train,SET_VOLUME,SET_VOLUME-00,âm lượng 50 phần trăm
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 20
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 10
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 50
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 80
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 60
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 40
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng mười
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng hai mươi
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 70
+train,SET_VOLUME,SET_VOLUME-01,đặt âm lượng 90
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 80
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 90
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 70
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 10
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức hai mươi
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 40
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 20
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức mười
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 50
+train,SET_VOLUME,SET_VOLUME-02,tiếng mức 60
+train,SET_VOLUME,SET_VOLUME-03,volume 70
+train,SET_VOLUME,SET_VOLUME-03,volume 50
+train,SET_VOLUME,SET_VOLUME-03,volume 40
+train,SET_VOLUME,SET_VOLUME-03,volume 80
+train,SET_VOLUME,SET_VOLUME-03,volume 60
+train,SET_VOLUME,SET_VOLUME-03,volume 10
+train,SET_VOLUME,SET_VOLUME-03,volume mười
+train,SET_VOLUME,SET_VOLUME-03,volume hai mươi
+train,SET_VOLUME,SET_VOLUME-03,volume 20
+train,SET_VOLUME,SET_VOLUME-03,volume 90
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 80
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 90
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 10
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 40
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng hai mươi
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 70
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng mười
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 50
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 60
+train,SET_VOLUME,SET_VOLUME-04,chỉnh âm lượng 20
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 20
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 70
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng hai mươi
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 60
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 10
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 40
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 80
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 90
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng mười
+train,SET_VOLUME,SET_VOLUME-05,đặt tiếng 50
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 80
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 10
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 50
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 60
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 40
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức hai mươi
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 20
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức mười
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 70
+train,SET_VOLUME,SET_VOLUME-06,âm thanh mức 90
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 70
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 60
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức mười
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 80
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 20
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 90
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 40
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 50
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức hai mươi
+train,SET_VOLUME,SET_VOLUME-07,chỉnh loa mức 10
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 60
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 70
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 40
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 50
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 10
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 80
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 90
+train,SET_VOLUME,SET_VOLUME-08,đặt volume 20
+train,SET_VOLUME,SET_VOLUME-08,đặt volume hai mươi
+train,SET_VOLUME,SET_VOLUME-08,đặt volume mười
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 60
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 50
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 10
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 90
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 20
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 80
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 70
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng hai mươi
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng mười
+train,SET_VOLUME,SET_VOLUME-09,âm lượng bằng 40
+dev,SET_VOLUME,SET_VOLUME-10,để âm lượng mức 25
+dev,SET_VOLUME,SET_VOLUME-11,tiếng 35 phần trăm
+dev,SET_VOLUME,SET_VOLUME-12,loa mức 35
+test,SET_VOLUME,SET_VOLUME-13,cho âm lượng xuống 30 phần trăm
+test,SET_VOLUME,SET_VOLUME-14,đặt âm lượng một nửa
+test,SET_VOLUME,SET_VOLUME-15,chỉnh volume về 45
+test,SET_VOLUME,SET_VOLUME-16,âm lượng 45
+test,SET_VOLUME,SET_VOLUME-17,chỉnh tiếng lên mức 45
+test,SET_VOLUME,SET_VOLUME-18,để loa ở mức 15
+train,MUTE,MUTE-00,tắt tiếng
+train,MUTE,MUTE-00,phiền bạn tắt tiếng
+train,MUTE,MUTE-00,tắt tiếng giúp tôi nhé
+train,MUTE,MUTE-00,tắt tiếng giùm với
+train,MUTE,MUTE-00,giúp tôi tắt tiếng
+train,MUTE,MUTE-00,nè tắt tiếng
+train,MUTE,MUTE-00,tắt tiếng nha
+train,MUTE,MUTE-00,anh nhờ em tắt tiếng
+train,MUTE,MUTE-00,tắt tiếng giùm mình
+train,MUTE,MUTE-00,giúp mình tắt tiếng đi
+train,MUTE,MUTE-01,tắt âm thanh
+train,MUTE,MUTE-01,trợ lý ơi tắt âm thanh
+train,MUTE,MUTE-01,tắt âm thanh giùm mình
+train,MUTE,MUTE-01,bạn ơi tắt âm thanh
+train,MUTE,MUTE-01,tắt âm thanh với
+train,MUTE,MUTE-01,tắt âm thanh đi
+train,MUTE,MUTE-01,tắt âm thanh giúp anh
+train,MUTE,MUTE-01,em ơi tắt âm thanh
+train,MUTE,MUTE-01,giúp tôi tắt âm thanh
+train,MUTE,MUTE-01,giúp mình tắt âm thanh đi
+train,MUTE,MUTE-02,im lặng
+train,MUTE,MUTE-02,bạn ơi im lặng
+train,MUTE,MUTE-02,im lặng giùm với
+train,MUTE,MUTE-02,im lặng nha
+train,MUTE,MUTE-02,im lặng giúp anh
+train,MUTE,MUTE-02,trợ lý ơi im lặng
+train,MUTE,MUTE-02,giúp mình im lặng đi
+train,MUTE,MUTE-02,im lặng với
+train,MUTE,MUTE-02,này bạn im lặng
+train,MUTE,MUTE-02,nè im lặng
+train,MUTE,MUTE-03,tắt loa
+train,MUTE,MUTE-03,này tắt loa
+train,MUTE,MUTE-03,phiền bạn tắt loa
+train,MUTE,MUTE-03,tắt loa giúp anh
+train,MUTE,MUTE-03,giúp tôi tắt loa
+train,MUTE,MUTE-03,này bạn tắt loa
+train,MUTE,MUTE-03,tắt loa giùm mình
+train,MUTE,MUTE-03,làm ơn tắt loa
+train,MUTE,MUTE-03,giúp mình tắt loa đi
+train,MUTE,MUTE-03,bạn ơi tắt loa
+train,MUTE,MUTE-04,ngắt tiếng
+train,MUTE,MUTE-04,ngắt tiếng giùm mình
+train,MUTE,MUTE-04,em ơi ngắt tiếng
+train,MUTE,MUTE-04,ngắt tiếng nhé
+train,MUTE,MUTE-04,phiền bạn ngắt tiếng
+train,MUTE,MUTE-04,ngắt tiếng giúp anh
+train,MUTE,MUTE-04,nè ngắt tiếng
+train,MUTE,MUTE-04,anh nhờ em ngắt tiếng
+train,MUTE,MUTE-04,bạn ơi ngắt tiếng
+train,MUTE,MUTE-04,ngắt tiếng với
+train,MUTE,MUTE-05,mute
+train,MUTE,MUTE-05,anh nhờ em mute
+train,MUTE,MUTE-05,mute giùm với
+train,MUTE,MUTE-05,em ơi mute
+train,MUTE,MUTE-05,trợ lý ơi mute
+train,MUTE,MUTE-05,mute giúp anh
+train,MUTE,MUTE-05,này mute
+train,MUTE,MUTE-05,bạn ơi mute
+train,MUTE,MUTE-05,nè mute
+train,MUTE,MUTE-05,mute nha
+train,MUTE,MUTE-06,chế độ im lặng
+train,MUTE,MUTE-06,giúp mình chế độ im lặng đi
+train,MUTE,MUTE-06,chế độ im lặng đi
+train,MUTE,MUTE-06,chế độ im lặng với
+train,MUTE,MUTE-06,chế độ im lặng giúp anh
+train,MUTE,MUTE-06,giúp tôi chế độ im lặng
+train,MUTE,MUTE-06,chế độ im lặng nhé
+train,MUTE,MUTE-06,chế độ im lặng nha
+train,MUTE,MUTE-06,chế độ im lặng giùm với
+train,MUTE,MUTE-06,nè chế độ im lặng
+train,MUTE,MUTE-07,tắt âm
+train,MUTE,MUTE-07,tắt âm đi
+train,MUTE,MUTE-07,anh nhờ em tắt âm
+train,MUTE,MUTE-07,tắt âm giúp anh
+train,MUTE,MUTE-07,giúp tôi tắt âm
+train,MUTE,MUTE-07,này tắt âm
+train,MUTE,MUTE-07,tắt âm giúp tôi nhé
+train,MUTE,MUTE-07,làm ơn tắt âm
+train,MUTE,MUTE-07,tắt âm nha
+train,MUTE,MUTE-07,phiền bạn tắt âm
+train,MUTE,MUTE-08,câm tiếng
+train,MUTE,MUTE-08,anh nhờ em câm tiếng
+train,MUTE,MUTE-08,câm tiếng giùm mình
+train,MUTE,MUTE-08,câm tiếng nhé
+train,MUTE,MUTE-08,câm tiếng đi
+train,MUTE,MUTE-08,câm tiếng giúp tôi nhé
+train,MUTE,MUTE-08,giúp mình câm tiếng đi
+train,MUTE,MUTE-08,câm tiếng giúp anh
+train,MUTE,MUTE-08,câm tiếng với
+train,MUTE,MUTE-08,này bạn câm tiếng
+train,MUTE,MUTE-09,ngắt âm thanh
+train,MUTE,MUTE-09,ngắt âm thanh giùm mình
+train,MUTE,MUTE-09,em ơi ngắt âm thanh
+train,MUTE,MUTE-09,nè ngắt âm thanh
+train,MUTE,MUTE-09,ngắt âm thanh đi
+train,MUTE,MUTE-09,bạn ơi ngắt âm thanh
+train,MUTE,MUTE-09,ngắt âm thanh giúp tôi nhé
+train,MUTE,MUTE-09,anh nhờ em ngắt âm thanh
+train,MUTE,MUTE-09,trợ lý ơi ngắt âm thanh
+train,MUTE,MUTE-09,ngắt âm thanh giúp anh
+dev,MUTE,MUTE-10,tắt hết tiếng
+dev,MUTE,MUTE-11,cho im lặng
+dev,MUTE,MUTE-12,im tiếng
+test,MUTE,MUTE-13,tắt tiếng loa
+test,MUTE,MUTE-14,cho loa im luôn
+test,MUTE,MUTE-15,chuyển sang im lặng
+test,MUTE,MUTE-16,mute âm thanh
+test,MUTE,MUTE-17,ngắt tiếng đi
+test,MUTE,MUTE-18,tắt toàn bộ âm thanh
+train,UNMUTE,UNMUTE-00,bật tiếng
+train,UNMUTE,UNMUTE-00,bật tiếng giúp tôi nhé
+train,UNMUTE,UNMUTE-00,giúp mình bật tiếng đi
+train,UNMUTE,UNMUTE-00,bật tiếng giùm với
+train,UNMUTE,UNMUTE-00,bật tiếng với
+train,UNMUTE,UNMUTE-00,này bật tiếng
+train,UNMUTE,UNMUTE-00,em ơi bật tiếng
+train,UNMUTE,UNMUTE-00,bật tiếng giúp anh
+train,UNMUTE,UNMUTE-00,bật tiếng giùm mình
+train,UNMUTE,UNMUTE-00,giúp tôi bật tiếng
+train,UNMUTE,UNMUTE-01,mở lại âm thanh
+train,UNMUTE,UNMUTE-01,phiền bạn mở lại âm thanh
+train,UNMUTE,UNMUTE-01,này bạn mở lại âm thanh
+train,UNMUTE,UNMUTE-01,mở lại âm thanh giúp anh
+train,UNMUTE,UNMUTE-01,làm ơn mở lại âm thanh
+train,UNMUTE,UNMUTE-01,mở lại âm thanh giúp tôi nhé
+train,UNMUTE,UNMUTE-01,giúp tôi mở lại âm thanh
+train,UNMUTE,UNMUTE-01,mở lại âm thanh giùm với
+train,UNMUTE,UNMUTE-01,mở lại âm thanh giùm mình
+train,UNMUTE,UNMUTE-01,mở lại âm thanh đi
+train,UNMUTE,UNMUTE-02,bật lại tiếng
+train,UNMUTE,UNMUTE-02,làm ơn bật lại tiếng
+train,UNMUTE,UNMUTE-02,bật lại tiếng đi
+train,UNMUTE,UNMUTE-02,bạn ơi bật lại tiếng
+train,UNMUTE,UNMUTE-02,phiền bạn bật lại tiếng
+train,UNMUTE,UNMUTE-02,em ơi bật lại tiếng
+train,UNMUTE,UNMUTE-02,nè bật lại tiếng
+train,UNMUTE,UNMUTE-02,bật lại tiếng giùm mình
+train,UNMUTE,UNMUTE-02,này bạn bật lại tiếng
+train,UNMUTE,UNMUTE-02,bật lại tiếng nhé
+train,UNMUTE,UNMUTE-03,mở loa
+train,UNMUTE,UNMUTE-03,này mở loa
+train,UNMUTE,UNMUTE-03,mở loa giúp anh
+train,UNMUTE,UNMUTE-03,giúp mình mở loa đi
+train,UNMUTE,UNMUTE-03,mở loa đi
+train,UNMUTE,UNMUTE-03,mở loa với
+train,UNMUTE,UNMUTE-03,giúp tôi mở loa
+train,UNMUTE,UNMUTE-03,nè mở loa
+train,UNMUTE,UNMUTE-03,mở loa giúp tôi nhé
+train,UNMUTE,UNMUTE-03,anh nhờ em mở loa
+train,UNMUTE,UNMUTE-04,bỏ tắt tiếng
+train,UNMUTE,UNMUTE-04,bỏ tắt tiếng giùm với
+train,UNMUTE,UNMUTE-04,giúp tôi bỏ tắt tiếng
+train,UNMUTE,UNMUTE-04,bỏ tắt tiếng giúp tôi nhé
+train,UNMUTE,UNMUTE-04,bỏ tắt tiếng nhé
+train,UNMUTE,UNMUTE-04,bỏ tắt tiếng với
+train,UNMUTE,UNMUTE-04,này bỏ tắt tiếng
+train,UNMUTE,UNMUTE-04,bỏ tắt tiếng đi
+train,UNMUTE,UNMUTE-04,làm ơn bỏ tắt tiếng
+train,UNMUTE,UNMUTE-04,phiền bạn bỏ tắt tiếng
+train,UNMUTE,UNMUTE-05,thoát im lặng
+train,UNMUTE,UNMUTE-05,anh nhờ em thoát im lặng
+train,UNMUTE,UNMUTE-05,này bạn thoát im lặng
+train,UNMUTE,UNMUTE-05,thoát im lặng giùm với
+train,UNMUTE,UNMUTE-05,nè thoát im lặng
+train,UNMUTE,UNMUTE-05,giúp mình thoát im lặng đi
+train,UNMUTE,UNMUTE-05,giúp tôi thoát im lặng
+train,UNMUTE,UNMUTE-05,bạn ơi thoát im lặng
+train,UNMUTE,UNMUTE-05,này thoát im lặng
+train,UNMUTE,UNMUTE-05,thoát im lặng nhé
+train,UNMUTE,UNMUTE-06,mở tiếng
+train,UNMUTE,UNMUTE-06,trợ lý ơi mở tiếng
+train,UNMUTE,UNMUTE-06,em ơi mở tiếng
+train,UNMUTE,UNMUTE-06,này mở tiếng
+train,UNMUTE,UNMUTE-06,giúp tôi mở tiếng
+train,UNMUTE,UNMUTE-06,mở tiếng nha
+train,UNMUTE,UNMUTE-06,bạn ơi mở tiếng
+train,UNMUTE,UNMUTE-06,mở tiếng giùm với
+train,UNMUTE,UNMUTE-06,phiền bạn mở tiếng
+train,UNMUTE,UNMUTE-06,giúp mình mở tiếng đi
+train,UNMUTE,UNMUTE-07,bật âm thanh
+train,UNMUTE,UNMUTE-07,phiền bạn bật âm thanh
+train,UNMUTE,UNMUTE-07,làm ơn bật âm thanh
+train,UNMUTE,UNMUTE-07,em ơi bật âm thanh
+train,UNMUTE,UNMUTE-07,này bật âm thanh
+train,UNMUTE,UNMUTE-07,bật âm thanh nhé
+train,UNMUTE,UNMUTE-07,bật âm thanh đi
+train,UNMUTE,UNMUTE-07,bật âm thanh giúp tôi nhé
+train,UNMUTE,UNMUTE-07,giúp mình bật âm thanh đi
+train,UNMUTE,UNMUTE-07,bật âm thanh nha
+train,UNMUTE,UNMUTE-08,bật loa
+train,UNMUTE,UNMUTE-08,anh nhờ em bật loa
+train,UNMUTE,UNMUTE-08,bật loa đi
+train,UNMUTE,UNMUTE-08,giúp mình bật loa đi
+train,UNMUTE,UNMUTE-08,bạn ơi bật loa
+train,UNMUTE,UNMUTE-08,trợ lý ơi bật loa
+train,UNMUTE,UNMUTE-08,bật loa giúp anh
+train,UNMUTE,UNMUTE-08,giúp tôi bật loa
+train,UNMUTE,UNMUTE-08,bật loa giúp tôi nhé
+train,UNMUTE,UNMUTE-08,bật loa nha
+train,UNMUTE,UNMUTE-09,unmute
+train,UNMUTE,UNMUTE-09,unmute giùm mình
+train,UNMUTE,UNMUTE-09,này bạn unmute
+train,UNMUTE,UNMUTE-09,phiền bạn unmute
+train,UNMUTE,UNMUTE-09,giúp mình unmute đi
+train,UNMUTE,UNMUTE-09,unmute giúp tôi nhé
+train,UNMUTE,UNMUTE-09,nè unmute
+train,UNMUTE,UNMUTE-09,em ơi unmute
+train,UNMUTE,UNMUTE-09,làm ơn unmute
+train,UNMUTE,UNMUTE-09,bạn ơi unmute
+dev,UNMUTE,UNMUTE-10,bật lại loa
+dev,UNMUTE,UNMUTE-11,mở âm thanh
+dev,UNMUTE,UNMUTE-12,bỏ im lặng
+test,UNMUTE,UNMUTE-13,cho có tiếng lại
+test,UNMUTE,UNMUTE-14,bật tiếng trở lại
+test,UNMUTE,UNMUTE-15,thoát chế độ im lặng
+test,UNMUTE,UNMUTE-16,mở lại loa
+test,UNMUTE,UNMUTE-17,bỏ mute
+test,UNMUTE,UNMUTE-18,khôi phục âm thanh
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,tăng độ sáng với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,tăng độ sáng giúp tôi nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,này bạn tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,phiền bạn tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,giúp tôi tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,tăng độ sáng giùm với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,này tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,bạn ơi tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-00,trợ lý ơi tăng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,tăng sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,tăng sáng nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,nè tăng sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,tăng sáng giúp anh
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,anh nhờ em tăng sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,giúp tôi tăng sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,tăng sáng đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,tăng sáng với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,em ơi tăng sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-01,giúp mình tăng sáng đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,màn hình tối quá nha
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,này màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,này em màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,này bạn màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,ừ màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,em ơi màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,nè màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,à màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-02,bạn ơi màn hình tối quá
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,em ơi sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,sáng hơn nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,sáng hơn giúp tôi nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,anh nhờ em sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,làm ơn sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,trợ lý ơi sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,sáng hơn với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,sáng hơn giùm mình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-03,giúp mình sáng hơn đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,cho sáng lên
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,cho sáng lên giùm mình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,anh nhờ em cho sáng lên
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,giúp mình cho sáng lên đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,nè cho sáng lên
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,cho sáng lên giúp anh
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,cho sáng lên đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,giúp tôi cho sáng lên
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,này bạn cho sáng lên
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-04,cho sáng lên nha
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,nè tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,anh nhờ em tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,trợ lý ơi tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,em ơi tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,bạn ơi tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,làm ơn tăng sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,tăng sáng màn hình đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,tăng sáng màn hình với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-05,tăng sáng màn hình giúp tôi nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,làm sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,giúp mình làm sáng màn hình đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,trợ lý ơi làm sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,làm sáng màn hình nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,giúp tôi làm sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,làm sáng màn hình giúp anh
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,này bạn làm sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,em ơi làm sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,bạn ơi làm sáng màn hình
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-06,làm sáng màn hình với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,nâng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,nâng độ sáng giúp anh
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,bạn ơi nâng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,nâng độ sáng giùm với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,giúp mình nâng độ sáng đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,này bạn nâng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,anh nhờ em nâng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,phiền bạn nâng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,giúp tôi nâng độ sáng
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-07,nâng độ sáng với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,trợ lý ơi màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,ừ màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,em ơi màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,à màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,này màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,màn hình hơi tối nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,này em màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,bạn ơi màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-08,nè màn hình hơi tối
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,chỉnh sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,chỉnh sáng hơn giúp tôi nhé
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,giúp mình chỉnh sáng hơn đi
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,chỉnh sáng hơn với
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,làm ơn chỉnh sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,giúp tôi chỉnh sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,chỉnh sáng hơn nha
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,này bạn chỉnh sáng hơn
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,chỉnh sáng hơn giúp anh
+train,BRIGHTNESS_UP,BRIGHTNESS_UP-09,chỉnh sáng hơn nhé
+dev,BRIGHTNESS_UP,BRIGHTNESS_UP-10,tăng độ sáng màn hình
+dev,BRIGHTNESS_UP,BRIGHTNESS_UP-11,màn tối quá
+dev,BRIGHTNESS_UP,BRIGHTNESS_UP-12,sáng thêm
+test,BRIGHTNESS_UP,BRIGHTNESS_UP-13,màn hình mờ quá
+test,BRIGHTNESS_UP,BRIGHTNESS_UP-14,chỉnh màn hình sáng lên
+test,BRIGHTNESS_UP,BRIGHTNESS_UP-15,tăng sáng lên chút
+test,BRIGHTNESS_UP,BRIGHTNESS_UP-16,màn hình tối thui
+test,BRIGHTNESS_UP,BRIGHTNESS_UP-17,cho thêm ánh sáng
+test,BRIGHTNESS_UP,BRIGHTNESS_UP-18,tôi thấy màn hình tối
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,phiền bạn giảm độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng giúp anh
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng giúp tôi nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,bạn ơi giảm độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,trợ lý ơi giảm độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng giùm với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-00,giảm độ sáng giùm mình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,hạ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,bạn ơi hạ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,này bạn hạ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,hạ sáng nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,hạ sáng giùm với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,giúp mình hạ sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,em ơi hạ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,làm ơn hạ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,hạ sáng nha
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-01,anh nhờ em hạ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,nè màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,à màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,trợ lý ơi màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,này bạn màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,màn hình chói quá nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,em ơi màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,màn hình chói quá nha
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,ừ màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-02,này màn hình chói quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giảm sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,này giảm sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giảm sáng giùm mình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,bạn ơi giảm sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giảm sáng giúp tôi nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giúp tôi giảm sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giảm sáng với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,anh nhờ em giảm sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giảm sáng nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-03,giảm sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,làm tối màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,làm ơn làm tối màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,làm tối màn hình giùm với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,làm tối màn hình đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,làm tối màn hình nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,này làm tối màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,này bạn làm tối màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,làm tối màn hình với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,giúp mình làm tối màn hình đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-04,phiền bạn làm tối màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,ừ màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,màn hình sáng quá nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,này bạn màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,này màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,bạn ơi màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,em ơi màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,trợ lý ơi màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,nè màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-05,này em màn hình sáng quá
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,giúp tôi tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,này bạn tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,làm ơn tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,em ơi tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,nè tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,giúp mình tối hơn đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,tối hơn nha
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,tối hơn với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-06,trợ lý ơi tối hơn
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,hạ độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,phiền bạn hạ độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,em ơi hạ độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,hạ độ sáng nha
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,trợ lý ơi hạ độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,giúp tôi hạ độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,giúp mình hạ độ sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,làm ơn hạ độ sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,hạ độ sáng giùm mình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-07,hạ độ sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,bớt sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,giúp tôi bớt sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,này bớt sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,làm ơn bớt sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,nè bớt sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,giúp mình bớt sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,phiền bạn bớt sáng
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,bớt sáng với
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,bớt sáng đi
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-08,bớt sáng giúp tôi nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,giảm sáng màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,em ơi giảm sáng màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,giảm sáng màn hình giùm mình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,giảm sáng màn hình nha
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,giảm sáng màn hình giúp anh
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,phiền bạn giảm sáng màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,giảm sáng màn hình nhé
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,này giảm sáng màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,anh nhờ em giảm sáng màn hình
+train,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-09,giảm sáng màn hình đi
+dev,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-10,màn hình hơi chói
+dev,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-11,giảm độ sáng màn hình
+dev,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-12,bớt chói
+test,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-13,màn sáng quá
+test,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-14,giảm bớt ánh sáng
+test,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-15,chỉnh màn hình tối lại
+test,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-16,chói mắt quá
+test,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-17,hạ sáng xuống
+test,BRIGHTNESS_DOWN,BRIGHTNESS_DOWN-18,cho màn hình bớt sáng
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-00,độ sáng 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-01,chỉnh sáng mức 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 90 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng mười phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 70 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 60 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng hai mươi phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 50 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 10 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 80 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 40 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-02,màn hình sáng 20 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-03,đặt độ sáng 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-04,sáng mức mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-05,chỉnh độ sáng 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-06,độ sáng màn hình 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-07,độ sáng mức 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 60
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 20
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 50
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng mười
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 90
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 80
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 10
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 40
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng 70
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-08,đặt sáng hai mươi
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 80 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 20 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 60 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng hai mươi phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 70 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 90 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 40 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 50 phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng mười phần trăm
+train,SET_BRIGHTNESS,SET_BRIGHTNESS-09,độ sáng 10 phần trăm
+dev,SET_BRIGHTNESS,SET_BRIGHTNESS-10,sáng 35 phần trăm
+dev,SET_BRIGHTNESS,SET_BRIGHTNESS-11,đặt độ sáng mức 35
+dev,SET_BRIGHTNESS,SET_BRIGHTNESS-12,màn hình sáng mức 35
+test,SET_BRIGHTNESS,SET_BRIGHTNESS-13,độ sáng một nửa
+test,SET_BRIGHTNESS,SET_BRIGHTNESS-14,cho màn hình sáng 45
+test,SET_BRIGHTNESS,SET_BRIGHTNESS-15,chỉnh độ sáng về 45
+test,SET_BRIGHTNESS,SET_BRIGHTNESS-16,để sáng mức 45
+test,SET_BRIGHTNESS,SET_BRIGHTNESS-17,độ sáng màn hình còn 45 phần trăm
+test,SET_BRIGHTNESS,SET_BRIGHTNESS-18,giảm sáng xuống 15 phần trăm
+train,HOME_SCREEN,HOME_SCREEN-00,về màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-00,giúp mình về màn hình chính đi
+train,HOME_SCREEN,HOME_SCREEN-00,em ơi về màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-00,trợ lý ơi về màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-00,về màn hình chính với
+train,HOME_SCREEN,HOME_SCREEN-00,về màn hình chính nha
+train,HOME_SCREEN,HOME_SCREEN-00,này về màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-00,giúp tôi về màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-00,về màn hình chính giùm mình
+train,HOME_SCREEN,HOME_SCREEN-00,về màn hình chính giùm với
+train,HOME_SCREEN,HOME_SCREEN-01,mở màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-01,này mở màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-01,mở màn hình chính đi
+train,HOME_SCREEN,HOME_SCREEN-01,mở màn hình chính giúp tôi nhé
+train,HOME_SCREEN,HOME_SCREEN-01,mở màn hình chính giùm với
+train,HOME_SCREEN,HOME_SCREEN-01,trợ lý ơi mở màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-01,giúp tôi mở màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-01,này bạn mở màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-01,mở màn hình chính nha
+train,HOME_SCREEN,HOME_SCREEN-01,mở màn hình chính giúp anh
+train,HOME_SCREEN,HOME_SCREEN-02,trở về trang chủ
+train,HOME_SCREEN,HOME_SCREEN-02,trở về trang chủ giùm mình
+train,HOME_SCREEN,HOME_SCREEN-02,làm ơn trở về trang chủ
+train,HOME_SCREEN,HOME_SCREEN-02,trở về trang chủ giúp anh
+train,HOME_SCREEN,HOME_SCREEN-02,giúp tôi trở về trang chủ
+train,HOME_SCREEN,HOME_SCREEN-02,phiền bạn trở về trang chủ
+train,HOME_SCREEN,HOME_SCREEN-02,anh nhờ em trở về trang chủ
+train,HOME_SCREEN,HOME_SCREEN-02,trở về trang chủ nhé
+train,HOME_SCREEN,HOME_SCREEN-02,này bạn trở về trang chủ
+train,HOME_SCREEN,HOME_SCREEN-02,trở về trang chủ đi
+train,HOME_SCREEN,HOME_SCREEN-03,ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-03,ra màn hình chính nha
+train,HOME_SCREEN,HOME_SCREEN-03,nè ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-03,ra màn hình chính giùm với
+train,HOME_SCREEN,HOME_SCREEN-03,làm ơn ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-03,phiền bạn ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-03,này bạn ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-03,anh nhờ em ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-03,ra màn hình chính với
+train,HOME_SCREEN,HOME_SCREEN-03,bạn ơi ra màn hình chính
+train,HOME_SCREEN,HOME_SCREEN-04,nút home
+train,HOME_SCREEN,HOME_SCREEN-04,này nút home
+train,HOME_SCREEN,HOME_SCREEN-04,trợ lý ơi nút home
+train,HOME_SCREEN,HOME_SCREEN-04,nút home giúp tôi nhé
+train,HOME_SCREEN,HOME_SCREEN-04,nút home đi
+train,HOME_SCREEN,HOME_SCREEN-04,nút home nha
+train,HOME_SCREEN,HOME_SCREEN-04,phiền bạn nút home
+train,HOME_SCREEN,HOME_SCREEN-04,nè nút home
+train,HOME_SCREEN,HOME_SCREEN-04,này bạn nút home
+train,HOME_SCREEN,HOME_SCREEN-04,em ơi nút home
+train,HOME_SCREEN,HOME_SCREEN-05,về home
+train,HOME_SCREEN,HOME_SCREEN-05,này bạn về home
+train,HOME_SCREEN,HOME_SCREEN-05,về home giùm với
+train,HOME_SCREEN,HOME_SCREEN-05,nè về home
+train,HOME_SCREEN,HOME_SCREEN-05,anh nhờ em về home
+train,HOME_SCREEN,HOME_SCREEN-05,về home với
+train,HOME_SCREEN,HOME_SCREEN-05,giúp mình về home đi
+train,HOME_SCREEN,HOME_SCREEN-05,giúp tôi về home
+train,HOME_SCREEN,HOME_SCREEN-05,trợ lý ơi về home
+train,HOME_SCREEN,HOME_SCREEN-05,làm ơn về home
+train,HOME_SCREEN,HOME_SCREEN-06,bấm home
+train,HOME_SCREEN,HOME_SCREEN-06,làm ơn bấm home
+train,HOME_SCREEN,HOME_SCREEN-06,giúp mình bấm home đi
+train,HOME_SCREEN,HOME_SCREEN-06,này bấm home
+train,HOME_SCREEN,HOME_SCREEN-06,anh nhờ em bấm home
+train,HOME_SCREEN,HOME_SCREEN-06,giúp tôi bấm home
+train,HOME_SCREEN,HOME_SCREEN-06,này bạn bấm home
+train,HOME_SCREEN,HOME_SCREEN-06,bấm home giùm mình
+train,HOME_SCREEN,HOME_SCREEN-06,bấm home giúp tôi nhé
+train,HOME_SCREEN,HOME_SCREEN-06,phiền bạn bấm home
+train,HOME_SCREEN,HOME_SCREEN-07,mở launcher
+train,HOME_SCREEN,HOME_SCREEN-07,mở launcher giúp anh
+train,HOME_SCREEN,HOME_SCREEN-07,mở launcher giùm mình
+train,HOME_SCREEN,HOME_SCREEN-07,làm ơn mở launcher
+train,HOME_SCREEN,HOME_SCREEN-07,mở launcher với
+train,HOME_SCREEN,HOME_SCREEN-07,phiền bạn mở launcher
+train,HOME_SCREEN,HOME_SCREEN-07,này bạn mở launcher
+train,HOME_SCREEN,HOME_SCREEN-07,giúp mình mở launcher đi
+train,HOME_SCREEN,HOME_SCREEN-07,bạn ơi mở launcher
+train,HOME_SCREEN,HOME_SCREEN-07,mở launcher nha
+train,HOME_SCREEN,HOME_SCREEN-08,quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-08,giúp mình quay về trang chính đi
+train,HOME_SCREEN,HOME_SCREEN-08,này quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-08,quay về trang chính giùm với
+train,HOME_SCREEN,HOME_SCREEN-08,quay về trang chính với
+train,HOME_SCREEN,HOME_SCREEN-08,trợ lý ơi quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-08,nè quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-08,làm ơn quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-08,anh nhờ em quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-08,phiền bạn quay về trang chính
+train,HOME_SCREEN,HOME_SCREEN-09,về giao diện chính
+train,HOME_SCREEN,HOME_SCREEN-09,về giao diện chính với
+train,HOME_SCREEN,HOME_SCREEN-09,phiền bạn về giao diện chính
+train,HOME_SCREEN,HOME_SCREEN-09,về giao diện chính giùm mình
+train,HOME_SCREEN,HOME_SCREEN-09,giúp tôi về giao diện chính
+train,HOME_SCREEN,HOME_SCREEN-09,về giao diện chính nha
+train,HOME_SCREEN,HOME_SCREEN-09,về giao diện chính giúp anh
+train,HOME_SCREEN,HOME_SCREEN-09,trợ lý ơi về giao diện chính
+train,HOME_SCREEN,HOME_SCREEN-09,anh nhờ em về giao diện chính
+train,HOME_SCREEN,HOME_SCREEN-09,về giao diện chính giúp tôi nhé
+dev,HOME_SCREEN,HOME_SCREEN-10,ra trang chủ
+dev,HOME_SCREEN,HOME_SCREEN-11,màn hình chính
+dev,HOME_SCREEN,HOME_SCREEN-12,trở về home
+test,HOME_SCREEN,HOME_SCREEN-13,về trang chủ
+test,HOME_SCREEN,HOME_SCREEN-14,quay lại màn hình chính
+test,HOME_SCREEN,HOME_SCREEN-15,bấm nút home
+test,HOME_SCREEN,HOME_SCREEN-16,chuyển sang màn hình chính
+test,HOME_SCREEN,HOME_SCREEN-17,ra ngoài launcher
+test,HOME_SCREEN,HOME_SCREEN-18,về màn hình ban đầu
+train,BACK,BACK-00,quay lại
+train,BACK,BACK-00,làm ơn quay lại
+train,BACK,BACK-00,quay lại đi
+train,BACK,BACK-00,này quay lại
+train,BACK,BACK-00,bạn ơi quay lại
+train,BACK,BACK-00,nè quay lại
+train,BACK,BACK-00,phiền bạn quay lại
+train,BACK,BACK-00,anh nhờ em quay lại
+train,BACK,BACK-00,quay lại nha
+train,BACK,BACK-00,trợ lý ơi quay lại
+train,BACK,BACK-01,trở lại
+train,BACK,BACK-01,giúp tôi trở lại
+train,BACK,BACK-01,phiền bạn trở lại
+train,BACK,BACK-01,trở lại giùm mình
+train,BACK,BACK-01,anh nhờ em trở lại
+train,BACK,BACK-01,em ơi trở lại
+train,BACK,BACK-01,này trở lại
+train,BACK,BACK-01,trở lại với
+train,BACK,BACK-01,trở lại nha
+train,BACK,BACK-01,trở lại giúp anh
+train,BACK,BACK-02,lùi một bước
+train,BACK,BACK-02,em ơi lùi một bước
+train,BACK,BACK-02,phiền bạn lùi một bước
+train,BACK,BACK-02,làm ơn lùi một bước
+train,BACK,BACK-02,lùi một bước giúp anh
+train,BACK,BACK-02,lùi một bước đi
+train,BACK,BACK-02,này bạn lùi một bước
+train,BACK,BACK-02,lùi một bước nhé
+train,BACK,BACK-02,lùi một bước nha
+train,BACK,BACK-02,này lùi một bước
+train,BACK,BACK-03,bấm nút quay lại
+train,BACK,BACK-03,bấm nút quay lại nha
+train,BACK,BACK-03,bấm nút quay lại đi
+train,BACK,BACK-03,làm ơn bấm nút quay lại
+train,BACK,BACK-03,giúp mình bấm nút quay lại đi
+train,BACK,BACK-03,bạn ơi bấm nút quay lại
+train,BACK,BACK-03,bấm nút quay lại với
+train,BACK,BACK-03,bấm nút quay lại giùm với
+train,BACK,BACK-03,anh nhờ em bấm nút quay lại
+train,BACK,BACK-03,bấm nút quay lại giùm mình
+train,BACK,BACK-04,về trang trước
+train,BACK,BACK-04,về trang trước giúp anh
+train,BACK,BACK-04,về trang trước giúp tôi nhé
+train,BACK,BACK-04,trợ lý ơi về trang trước
+train,BACK,BACK-04,về trang trước nha
+train,BACK,BACK-04,nè về trang trước
+train,BACK,BACK-04,về trang trước đi
+train,BACK,BACK-04,bạn ơi về trang trước
+train,BACK,BACK-04,giúp tôi về trang trước
+train,BACK,BACK-04,về trang trước giùm mình
+train,BACK,BACK-05,nút back
+train,BACK,BACK-05,nút back nha
+train,BACK,BACK-05,nút back giùm với
+train,BACK,BACK-05,trợ lý ơi nút back
+train,BACK,BACK-05,giúp mình nút back đi
+train,BACK,BACK-05,anh nhờ em nút back
+train,BACK,BACK-05,giúp tôi nút back
+train,BACK,BACK-05,nút back đi
+train,BACK,BACK-05,làm ơn nút back
+train,BACK,BACK-05,phiền bạn nút back
+train,BACK,BACK-06,bấm back
+train,BACK,BACK-06,giúp mình bấm back đi
+train,BACK,BACK-06,phiền bạn bấm back
+train,BACK,BACK-06,bấm back giúp anh
+train,BACK,BACK-06,bấm back giùm với
+train,BACK,BACK-06,bấm back giúp tôi nhé
+train,BACK,BACK-06,bấm back giùm mình
+train,BACK,BACK-06,bấm back đi
+train,BACK,BACK-06,giúp tôi bấm back
+train,BACK,BACK-06,nè bấm back
+train,BACK,BACK-07,quay lại trang trước
+train,BACK,BACK-07,làm ơn quay lại trang trước
+train,BACK,BACK-07,quay lại trang trước giúp anh
+train,BACK,BACK-07,quay lại trang trước giúp tôi nhé
+train,BACK,BACK-07,quay lại trang trước với
+train,BACK,BACK-07,quay lại trang trước nha
+train,BACK,BACK-07,nè quay lại trang trước
+train,BACK,BACK-07,anh nhờ em quay lại trang trước
+train,BACK,BACK-07,giúp mình quay lại trang trước đi
+train,BACK,BACK-07,phiền bạn quay lại trang trước
+train,BACK,BACK-08,trở về màn hình trước
+train,BACK,BACK-08,phiền bạn trở về màn hình trước
+train,BACK,BACK-08,giúp mình trở về màn hình trước đi
+train,BACK,BACK-08,bạn ơi trở về màn hình trước
+train,BACK,BACK-08,này trở về màn hình trước
+train,BACK,BACK-08,trở về màn hình trước với
+train,BACK,BACK-08,trở về màn hình trước giùm mình
+train,BACK,BACK-08,làm ơn trở về màn hình trước
+train,BACK,BACK-08,trở về màn hình trước đi
+train,BACK,BACK-08,nè trở về màn hình trước
+train,BACK,BACK-09,lùi lại
+train,BACK,BACK-09,giúp tôi lùi lại
+train,BACK,BACK-09,phiền bạn lùi lại
+train,BACK,BACK-09,này bạn lùi lại
+train,BACK,BACK-09,lùi lại giùm mình
+train,BACK,BACK-09,lùi lại giùm với
+train,BACK,BACK-09,lùi lại đi
+train,BACK,BACK-09,giúp mình lùi lại đi
+train,BACK,BACK-09,lùi lại với
+train,BACK,BACK-09,lùi lại giúp anh
+dev,BACK,BACK-10,trở về trang trước
+dev,BACK,BACK-11,quay lại một bước
+dev,BACK,BACK-12,nhấn back
+test,BACK,BACK-13,cho quay lại
+test,BACK,BACK-14,lùi một trang
+test,BACK,BACK-15,về màn hình trước
+test,BACK,BACK-16,trở ra một bước
+test,BACK,BACK-17,ấn nút trở lại
+test,BACK,BACK-18,quay về trang vừa xem
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,mở cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,em ơi mở cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,phiền bạn mở cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,nè mở cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,mở cài đặt nha
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,giúp tôi mở cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,mở cài đặt nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,này bạn mở cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,mở cài đặt giùm mình
+train,OPEN_SETTINGS,OPEN_SETTINGS-00,mở cài đặt với
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,vào cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,phiền bạn vào cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,trợ lý ơi vào cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,em ơi vào cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,này vào cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,này bạn vào cài đặt
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,vào cài đặt đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,vào cài đặt giùm mình
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,vào cài đặt nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-01,vào cài đặt giùm với
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,mở thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,nè mở thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,làm ơn mở thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,phiền bạn mở thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,em ơi mở thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,mở thiết lập đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,này mở thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,mở thiết lập nha
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,mở thiết lập với
+train,OPEN_SETTINGS,OPEN_SETTINGS-02,mở thiết lập giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,này cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,giúp mình cài đặt hệ thống đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,nè cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,em ơi cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,anh nhờ em cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,phiền bạn cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,cài đặt hệ thống giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,làm ơn cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-03,trợ lý ơi cài đặt hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình nha
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình giúp tôi nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,em ơi mở cấu hình
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,này bạn mở cấu hình
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình giùm mình
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,mở cấu hình đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-04,phiền bạn mở cấu hình
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,phiền bạn vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,vào thiết lập đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,bạn ơi vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,này bạn vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,vào thiết lập giúp tôi nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,làm ơn vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,này vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,vào thiết lập giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-05,trợ lý ơi vào thiết lập
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,nè mở settings
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings với
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,trợ lý ơi mở settings
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings nha
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings giúp tôi nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-06,mở settings giùm mình
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,cài đặt android
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,cài đặt android giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,cài đặt android giúp tôi nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,anh nhờ em cài đặt android
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,giúp mình cài đặt android đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,em ơi cài đặt android
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,cài đặt android với
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,cài đặt android đi
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,này cài đặt android
+train,OPEN_SETTINGS,OPEN_SETTINGS-07,giúp tôi cài đặt android
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,thiết lập hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,làm ơn thiết lập hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,thiết lập hệ thống giùm mình
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,em ơi thiết lập hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,thiết lập hệ thống nha
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,thiết lập hệ thống giùm với
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,thiết lập hệ thống giúp tôi nhé
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,bạn ơi thiết lập hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,giúp tôi thiết lập hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-08,anh nhờ em thiết lập hệ thống
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,giúp tôi cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,nè cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,phiền bạn cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,này cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,cài đặt box với
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,em ơi cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,cài đặt box giúp anh
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,anh nhờ em cài đặt box
+train,OPEN_SETTINGS,OPEN_SETTINGS-09,này bạn cài đặt box
+dev,OPEN_SETTINGS,OPEN_SETTINGS-10,mở cài đặt android
+dev,OPEN_SETTINGS,OPEN_SETTINGS-11,vào settings
+dev,OPEN_SETTINGS,OPEN_SETTINGS-12,mở tùy chỉnh
+test,OPEN_SETTINGS,OPEN_SETTINGS-13,mở cài đặt hệ thống
+test,OPEN_SETTINGS,OPEN_SETTINGS-14,vào phần thiết lập
+test,OPEN_SETTINGS,OPEN_SETTINGS-15,cho vào cài đặt box
+test,OPEN_SETTINGS,OPEN_SETTINGS-16,mở mục cấu hình
+test,OPEN_SETTINGS,OPEN_SETTINGS-17,cài đặt máy ở đâu
+test,OPEN_SETTINGS,OPEN_SETTINGS-18,hiện bảng cài đặt
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,mở cài đặt wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,này bạn mở cài đặt wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,mở cài đặt wifi với
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,mở cài đặt wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,mở cài đặt wifi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,giúp tôi mở cài đặt wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,mở cài đặt wifi giùm với
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,mở cài đặt wifi giùm mình
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,giúp mình mở cài đặt wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-00,anh nhờ em mở cài đặt wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,vào wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,vào wifi với
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,bạn ơi vào wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,này bạn vào wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,này vào wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,giúp tôi vào wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,vào wifi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,làm ơn vào wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,vào wifi giùm mình
+train,WIFI_SETTINGS,WIFI_SETTINGS-01,vào wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,làm ơn thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,em ơi thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,bạn ơi thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,nè thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,giúp mình thiết lập wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,này bạn thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,thiết lập wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,trợ lý ơi thiết lập wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-02,thiết lập wifi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,mở mục wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,giúp tôi mở mục wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,mở mục wi fi với
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,làm ơn mở mục wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,bạn ơi mở mục wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,giúp mình mở mục wi fi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,trợ lý ơi mở mục wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,mở mục wi fi nha
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,mở mục wi fi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-03,này bạn mở mục wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,cài đặt mạng không dây
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,làm ơn cài đặt mạng không dây
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,giúp mình cài đặt mạng không dây đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,cài đặt mạng không dây giùm mình
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,phiền bạn cài đặt mạng không dây
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,cài đặt mạng không dây nha
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,giúp tôi cài đặt mạng không dây
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,này cài đặt mạng không dây
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,cài đặt mạng không dây giúp anh
+train,WIFI_SETTINGS,WIFI_SETTINGS-04,cài đặt mạng không dây giùm với
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,danh sách wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,em ơi danh sách wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,giúp tôi danh sách wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,danh sách wifi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,làm ơn danh sách wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,phiền bạn danh sách wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,danh sách wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,danh sách wifi giùm mình
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,này danh sách wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-05,danh sách wifi với
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,xem mạng wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,này bạn xem mạng wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,xem mạng wifi giùm với
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,xem mạng wifi với
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,xem mạng wifi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,em ơi xem mạng wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,này xem mạng wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,phiền bạn xem mạng wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,xem mạng wifi giùm mình
+train,WIFI_SETTINGS,WIFI_SETTINGS-06,giúp tôi xem mạng wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,nè cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,anh nhờ em cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,trợ lý ơi cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,cấu hình wifi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,làm ơn cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,cấu hình wifi với
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,em ơi cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,cấu hình wifi giúp tôi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-07,bạn ơi cấu hình wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,mở phần wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,trợ lý ơi mở phần wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,mở phần wifi giúp anh
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,phiền bạn mở phần wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,mở phần wifi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,này mở phần wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,em ơi mở phần wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,mở phần wifi giúp tôi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,mở phần wifi nha
+train,WIFI_SETTINGS,WIFI_SETTINGS-08,nè mở phần wifi
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,vào cài đặt wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,trợ lý ơi vào cài đặt wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,này vào cài đặt wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,vào cài đặt wi fi giùm với
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,vào cài đặt wi fi giùm mình
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,vào cài đặt wi fi giúp anh
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,bạn ơi vào cài đặt wi fi
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,vào cài đặt wi fi nhé
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,vào cài đặt wi fi đi
+train,WIFI_SETTINGS,WIFI_SETTINGS-09,em ơi vào cài đặt wi fi
+dev,WIFI_SETTINGS,WIFI_SETTINGS-10,chọn mạng wifi
+dev,WIFI_SETTINGS,WIFI_SETTINGS-11,mở danh sách wifi
+dev,WIFI_SETTINGS,WIFI_SETTINGS-12,thiết lập mạng không dây
+test,WIFI_SETTINGS,WIFI_SETTINGS-13,vào phần cài đặt wifi
+test,WIFI_SETTINGS,WIFI_SETTINGS-14,xem wifi gần đây
+test,WIFI_SETTINGS,WIFI_SETTINGS-15,mở trang wi fi
+test,WIFI_SETTINGS,WIFI_SETTINGS-16,cài đặt kết nối wifi
+test,WIFI_SETTINGS,WIFI_SETTINGS-17,chọn điểm truy cập wifi
+test,WIFI_SETTINGS,WIFI_SETTINGS-18,mở cấu hình mạng không dây
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,nè mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,mở cài đặt bluetooth nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,mở cài đặt bluetooth giúp anh
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,phiền bạn mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,em ơi mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,giúp tôi mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,làm ơn mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,mở cài đặt bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-00,này mở cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,vào bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,vào bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,giúp tôi vào bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,làm ơn vào bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,giúp mình vào bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,nè vào bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,vào bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,vào bluetooth giùm mình
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,vào bluetooth với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-01,em ơi vào bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,thiết lập bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,trợ lý ơi thiết lập bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,thiết lập bluetooth nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,thiết lập bluetooth giúp tôi nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,này thiết lập bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,thiết lập bluetooth với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,phiền bạn thiết lập bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,thiết lập bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,này bạn thiết lập bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-02,thiết lập bluetooth giùm với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth giùm với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,này mở mục bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth giúp tôi nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth giùm mình
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,mở mục bluetooth giúp anh
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-03,làm ơn mở mục bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,danh sách bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,trợ lý ơi danh sách bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,bạn ơi danh sách bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,giúp mình danh sách bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,danh sách bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,em ơi danh sách bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,phiền bạn danh sách bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,nè danh sách bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,danh sách bluetooth giúp tôi nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-04,danh sách bluetooth giúp anh
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,cấu hình bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,cấu hình bluetooth giúp anh
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,em ơi cấu hình bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,này bạn cấu hình bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,cấu hình bluetooth giùm mình
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,cấu hình bluetooth với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,cấu hình bluetooth giùm với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,bạn ơi cấu hình bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,làm ơn cấu hình bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-05,anh nhờ em cấu hình bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,xem thiết bị bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,giúp mình xem thiết bị bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,xem thiết bị bluetooth nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,xem thiết bị bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,này xem thiết bị bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,xem thiết bị bluetooth với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,xem thiết bị bluetooth giúp tôi nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,giúp tôi xem thiết bị bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,phiền bạn xem thiết bị bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-06,em ơi xem thiết bị bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,cài đặt bluetooth nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,cài đặt bluetooth giúp tôi nhé
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,cài đặt bluetooth giùm với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,em ơi cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,trợ lý ơi cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,bạn ơi cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,phiền bạn cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,giúp mình cài đặt bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-07,làm ơn cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,mở phần bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,em ơi mở phần bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,anh nhờ em mở phần bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,này bạn mở phần bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,này mở phần bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,mở phần bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,mở phần bluetooth giùm với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,mở phần bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,giúp tôi mở phần bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-08,mở phần bluetooth với
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,trợ lý ơi vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,vào cài đặt bluetooth nha
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,bạn ơi vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,nè vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,giúp mình vào cài đặt bluetooth đi
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,anh nhờ em vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,giúp tôi vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,này bạn vào cài đặt bluetooth
+train,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-09,vào cài đặt bluetooth nhé
+dev,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-10,trang bluetooth
+dev,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-11,xem danh sách bluetooth
+dev,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-12,mục bluetooth
+test,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-13,mở trang ghép nối bluetooth
+test,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-14,vào phần cài đặt bluetooth
+test,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-15,xem bluetooth ở đâu
+test,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-16,hiện thiết bị bluetooth
+test,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-17,chọn mục kết nối bluetooth
+test,BLUETOOTH_SETTINGS,BLUETOOTH_SETTINGS-18,mở cấu hình bluetooth
+train,NEGATE,NEGATE-00,đừng mở gmail
+train,NEGATE,NEGATE-00,đừng mở vlc
+train,NEGATE,NEGATE-00,đừng mở google
+train,NEGATE,NEGATE-00,đừng mở chrome
+train,NEGATE,NEGATE-00,đừng mở radio
+train,NEGATE,NEGATE-00,đừng mở facebook
+train,NEGATE,NEGATE-00,đừng mở netflix
+train,NEGATE,NEGATE-00,đừng mở zalo
+train,NEGATE,NEGATE-00,đừng mở nhạc của tui
+train,NEGATE,NEGATE-00,đừng mở vietmap
+train,NEGATE,NEGATE-01,không cần tăng âm lượng
+train,NEGATE,NEGATE-01,không cần tăng âm lượng nhé
+train,NEGATE,NEGATE-01,bạn ơi không cần tăng âm lượng
+train,NEGATE,NEGATE-01,không cần tăng âm lượng nha
+train,NEGATE,NEGATE-01,này em không cần tăng âm lượng
+train,NEGATE,NEGATE-01,nè không cần tăng âm lượng
+train,NEGATE,NEGATE-01,à không cần tăng âm lượng
+train,NEGATE,NEGATE-01,ừ không cần tăng âm lượng
+train,NEGATE,NEGATE-01,trợ lý ơi không cần tăng âm lượng
+train,NEGATE,NEGATE-01,này không cần tăng âm lượng
+train,NEGATE,NEGATE-02,khỏi bật nhạc
+train,NEGATE,NEGATE-02,này em khỏi bật nhạc
+train,NEGATE,NEGATE-02,ừ khỏi bật nhạc
+train,NEGATE,NEGATE-02,khỏi bật nhạc nhé
+train,NEGATE,NEGATE-02,à khỏi bật nhạc
+train,NEGATE,NEGATE-02,này khỏi bật nhạc
+train,NEGATE,NEGATE-02,trợ lý ơi khỏi bật nhạc
+train,NEGATE,NEGATE-02,bạn ơi khỏi bật nhạc
+train,NEGATE,NEGATE-02,em ơi khỏi bật nhạc
+train,NEGATE,NEGATE-02,này bạn khỏi bật nhạc
+train,NEGATE,NEGATE-03,chớ tắt tiếng
+train,NEGATE,NEGATE-03,này em chớ tắt tiếng
+train,NEGATE,NEGATE-03,bạn ơi chớ tắt tiếng
+train,NEGATE,NEGATE-03,này chớ tắt tiếng
+train,NEGATE,NEGATE-03,chớ tắt tiếng nha
+train,NEGATE,NEGATE-03,ừ chớ tắt tiếng
+train,NEGATE,NEGATE-03,này bạn chớ tắt tiếng
+train,NEGATE,NEGATE-03,à chớ tắt tiếng
+train,NEGATE,NEGATE-03,trợ lý ơi chớ tắt tiếng
+train,NEGATE,NEGATE-03,em ơi chớ tắt tiếng
+train,NEGATE,NEGATE-04,đừng dừng nhạc
+train,NEGATE,NEGATE-04,à đừng dừng nhạc
+train,NEGATE,NEGATE-04,đừng dừng nhạc nhé
+train,NEGATE,NEGATE-04,này em đừng dừng nhạc
+train,NEGATE,NEGATE-04,này bạn đừng dừng nhạc
+train,NEGATE,NEGATE-04,nè đừng dừng nhạc
+train,NEGATE,NEGATE-04,em ơi đừng dừng nhạc
+train,NEGATE,NEGATE-04,này đừng dừng nhạc
+train,NEGATE,NEGATE-04,trợ lý ơi đừng dừng nhạc
+train,NEGATE,NEGATE-04,bạn ơi đừng dừng nhạc
+train,NEGATE,NEGATE-05,không mở video
+train,NEGATE,NEGATE-05,em ơi không mở video
+train,NEGATE,NEGATE-05,này bạn không mở video
+train,NEGATE,NEGATE-05,bạn ơi không mở video
+train,NEGATE,NEGATE-05,này không mở video
+train,NEGATE,NEGATE-05,à không mở video
+train,NEGATE,NEGATE-05,trợ lý ơi không mở video
+train,NEGATE,NEGATE-05,ừ không mở video
+train,NEGATE,NEGATE-05,nè không mở video
+train,NEGATE,NEGATE-05,này em không mở video
+train,NEGATE,NEGATE-06,chưa cần về nhà
+train,NEGATE,NEGATE-06,trợ lý ơi chưa cần về nhà
+train,NEGATE,NEGATE-06,này bạn chưa cần về nhà
+train,NEGATE,NEGATE-06,bạn ơi chưa cần về nhà
+train,NEGATE,NEGATE-06,em ơi chưa cần về nhà
+train,NEGATE,NEGATE-06,này chưa cần về nhà
+train,NEGATE,NEGATE-06,à chưa cần về nhà
+train,NEGATE,NEGATE-06,này em chưa cần về nhà
+train,NEGATE,NEGATE-06,nè chưa cần về nhà
+train,NEGATE,NEGATE-06,chưa cần về nhà nhé
+train,NEGATE,NEGATE-07,đừng chuyển bài
+train,NEGATE,NEGATE-07,trợ lý ơi đừng chuyển bài
+train,NEGATE,NEGATE-07,nè đừng chuyển bài
+train,NEGATE,NEGATE-07,ừ đừng chuyển bài
+train,NEGATE,NEGATE-07,đừng chuyển bài nha
+train,NEGATE,NEGATE-07,này em đừng chuyển bài
+train,NEGATE,NEGATE-07,đừng chuyển bài nhé
+train,NEGATE,NEGATE-07,này đừng chuyển bài
+train,NEGATE,NEGATE-07,này bạn đừng chuyển bài
+train,NEGATE,NEGATE-07,à đừng chuyển bài
+train,NEGATE,NEGATE-08,không muốn mở bản đồ
+train,NEGATE,NEGATE-08,bạn ơi không muốn mở bản đồ
+train,NEGATE,NEGATE-08,ừ không muốn mở bản đồ
+train,NEGATE,NEGATE-08,này không muốn mở bản đồ
+train,NEGATE,NEGATE-08,không muốn mở bản đồ nhé
+train,NEGATE,NEGATE-08,nè không muốn mở bản đồ
+train,NEGATE,NEGATE-08,không muốn mở bản đồ nha
+train,NEGATE,NEGATE-08,à không muốn mở bản đồ
+train,NEGATE,NEGATE-08,này bạn không muốn mở bản đồ
+train,NEGATE,NEGATE-08,này em không muốn mở bản đồ
+train,NEGATE,NEGATE-09,đừng giảm độ sáng
+train,NEGATE,NEGATE-09,này đừng giảm độ sáng
+train,NEGATE,NEGATE-09,trợ lý ơi đừng giảm độ sáng
+train,NEGATE,NEGATE-09,nè đừng giảm độ sáng
+train,NEGATE,NEGATE-09,bạn ơi đừng giảm độ sáng
+train,NEGATE,NEGATE-09,này em đừng giảm độ sáng
+train,NEGATE,NEGATE-09,em ơi đừng giảm độ sáng
+train,NEGATE,NEGATE-09,ừ đừng giảm độ sáng
+train,NEGATE,NEGATE-09,à đừng giảm độ sáng
+train,NEGATE,NEGATE-09,đừng giảm độ sáng nha
+dev,NEGATE,NEGATE-10,không bật nhạc
+dev,NEGATE,NEGATE-11,đừng mở cài đặt
+dev,NEGATE,NEGATE-12,khỏi dẫn đường
+test,NEGATE,NEGATE-13,đừng mở nhạc
+test,NEGATE,NEGATE-14,không cần mở waze
+test,NEGATE,NEGATE-15,tôi chưa muốn chuyển bài
+test,NEGATE,NEGATE-16,đừng có tăng tiếng
+test,NEGATE,NEGATE-17,chớ mở wifi
+test,NEGATE,NEGATE-18,khỏi tìm cây xăng
+train,CANCEL,CANCEL-00,hủy
+train,CANCEL,CANCEL-00,à hủy
+train,CANCEL,CANCEL-00,em ơi hủy
+train,CANCEL,CANCEL-00,này em hủy
+train,CANCEL,CANCEL-00,hủy nha
+train,CANCEL,CANCEL-00,trợ lý ơi hủy
+train,CANCEL,CANCEL-00,bạn ơi hủy
+train,CANCEL,CANCEL-00,hủy nhé
+train,CANCEL,CANCEL-00,ừ hủy
+train,CANCEL,CANCEL-00,này bạn hủy
+train,CANCEL,CANCEL-01,thôi
+train,CANCEL,CANCEL-01,này bạn thôi
+train,CANCEL,CANCEL-01,thôi nhé
+train,CANCEL,CANCEL-01,nè thôi
+train,CANCEL,CANCEL-01,trợ lý ơi thôi
+train,CANCEL,CANCEL-01,này em thôi
+train,CANCEL,CANCEL-01,em ơi thôi
+train,CANCEL,CANCEL-01,này thôi
+train,CANCEL,CANCEL-01,bạn ơi thôi
+train,CANCEL,CANCEL-01,ừ thôi
+train,CANCEL,CANCEL-02,bỏ đi
+train,CANCEL,CANCEL-02,ừ bỏ đi
+train,CANCEL,CANCEL-02,nè bỏ đi
+train,CANCEL,CANCEL-02,này em bỏ đi
+train,CANCEL,CANCEL-02,bạn ơi bỏ đi
+train,CANCEL,CANCEL-02,này bạn bỏ đi
+train,CANCEL,CANCEL-02,trợ lý ơi bỏ đi
+train,CANCEL,CANCEL-02,này bỏ đi
+train,CANCEL,CANCEL-02,à bỏ đi
+train,CANCEL,CANCEL-02,bỏ đi nha
+train,CANCEL,CANCEL-03,hủy lệnh
+train,CANCEL,CANCEL-03,bạn ơi hủy lệnh
+train,CANCEL,CANCEL-03,hủy lệnh nha
+train,CANCEL,CANCEL-03,nè hủy lệnh
+train,CANCEL,CANCEL-03,này hủy lệnh
+train,CANCEL,CANCEL-03,hủy lệnh nhé
+train,CANCEL,CANCEL-03,này em hủy lệnh
+train,CANCEL,CANCEL-03,trợ lý ơi hủy lệnh
+train,CANCEL,CANCEL-03,à hủy lệnh
+train,CANCEL,CANCEL-03,ừ hủy lệnh
+train,CANCEL,CANCEL-04,bỏ yêu cầu
+train,CANCEL,CANCEL-04,bỏ yêu cầu nha
+train,CANCEL,CANCEL-04,trợ lý ơi bỏ yêu cầu
+train,CANCEL,CANCEL-04,này bỏ yêu cầu
+train,CANCEL,CANCEL-04,bỏ yêu cầu nhé
+train,CANCEL,CANCEL-04,à bỏ yêu cầu
+train,CANCEL,CANCEL-04,này bạn bỏ yêu cầu
+train,CANCEL,CANCEL-04,này em bỏ yêu cầu
+train,CANCEL,CANCEL-04,ừ bỏ yêu cầu
+train,CANCEL,CANCEL-04,bạn ơi bỏ yêu cầu
+train,CANCEL,CANCEL-05,thôi bỏ qua
+train,CANCEL,CANCEL-05,trợ lý ơi thôi bỏ qua
+train,CANCEL,CANCEL-05,thôi bỏ qua nha
+train,CANCEL,CANCEL-05,này bạn thôi bỏ qua
+train,CANCEL,CANCEL-05,ừ thôi bỏ qua
+train,CANCEL,CANCEL-05,bạn ơi thôi bỏ qua
+train,CANCEL,CANCEL-05,à thôi bỏ qua
+train,CANCEL,CANCEL-05,này em thôi bỏ qua
+train,CANCEL,CANCEL-05,thôi bỏ qua nhé
+train,CANCEL,CANCEL-05,em ơi thôi bỏ qua
+train,CANCEL,CANCEL-06,dừng nghe
+train,CANCEL,CANCEL-06,dừng nghe nhé
+train,CANCEL,CANCEL-06,nè dừng nghe
+train,CANCEL,CANCEL-06,dừng nghe nha
+train,CANCEL,CANCEL-06,à dừng nghe
+train,CANCEL,CANCEL-06,bạn ơi dừng nghe
+train,CANCEL,CANCEL-06,em ơi dừng nghe
+train,CANCEL,CANCEL-06,này em dừng nghe
+train,CANCEL,CANCEL-06,ừ dừng nghe
+train,CANCEL,CANCEL-06,này dừng nghe
+train,CANCEL,CANCEL-07,hủy yêu cầu
+train,CANCEL,CANCEL-07,hủy yêu cầu nhé
+train,CANCEL,CANCEL-07,à hủy yêu cầu
+train,CANCEL,CANCEL-07,nè hủy yêu cầu
+train,CANCEL,CANCEL-07,hủy yêu cầu nha
+train,CANCEL,CANCEL-07,này bạn hủy yêu cầu
+train,CANCEL,CANCEL-07,bạn ơi hủy yêu cầu
+train,CANCEL,CANCEL-07,em ơi hủy yêu cầu
+train,CANCEL,CANCEL-07,này hủy yêu cầu
+train,CANCEL,CANCEL-07,trợ lý ơi hủy yêu cầu
+train,CANCEL,CANCEL-08,thôi được rồi
+train,CANCEL,CANCEL-08,trợ lý ơi thôi được rồi
+train,CANCEL,CANCEL-08,này thôi được rồi
+train,CANCEL,CANCEL-08,thôi được rồi nhé
+train,CANCEL,CANCEL-08,à thôi được rồi
+train,CANCEL,CANCEL-08,này bạn thôi được rồi
+train,CANCEL,CANCEL-08,bạn ơi thôi được rồi
+train,CANCEL,CANCEL-08,em ơi thôi được rồi
+train,CANCEL,CANCEL-08,nè thôi được rồi
+train,CANCEL,CANCEL-08,ừ thôi được rồi
+train,CANCEL,CANCEL-09,bỏ lệnh này
+train,CANCEL,CANCEL-09,à bỏ lệnh này
+train,CANCEL,CANCEL-09,này bạn bỏ lệnh này
+train,CANCEL,CANCEL-09,bạn ơi bỏ lệnh này
+train,CANCEL,CANCEL-09,bỏ lệnh này nhé
+train,CANCEL,CANCEL-09,bỏ lệnh này nha
+train,CANCEL,CANCEL-09,này bỏ lệnh này
+train,CANCEL,CANCEL-09,trợ lý ơi bỏ lệnh này
+train,CANCEL,CANCEL-09,ừ bỏ lệnh này
+train,CANCEL,CANCEL-09,nè bỏ lệnh này
+dev,CANCEL,CANCEL-10,thôi khỏi
+dev,CANCEL,CANCEL-11,hủy thao tác
+dev,CANCEL,CANCEL-12,ngừng nghe
+test,CANCEL,CANCEL-13,hủy đi
+test,CANCEL,CANCEL-14,bỏ yêu cầu vừa rồi
+test,CANCEL,CANCEL-15,thôi bỏ đi
+test,CANCEL,CANCEL-16,tôi nói nhầm
+test,CANCEL,CANCEL-17,hủy lệnh vừa nói
+test,CANCEL,CANCEL-18,thôi nghe đến đây
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,nè thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,này em thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,bạn ơi thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,thời tiết hôm nay nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,à thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,này thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,em ơi thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,trợ lý ơi thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-00,ừ thời tiết hôm nay
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,em ơi gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,ừ gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,bạn ơi gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,nè gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,này em gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,gọi điện cho mẹ nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,à gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,này bạn gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-01,này gọi điện cho mẹ
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,này em mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,à mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,trợ lý ơi mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,mấy giờ rồi nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,ừ mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,em ơi mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,này bạn mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,này mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-02,bạn ơi mấy giờ rồi
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,à xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,xin chào nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,xin chào nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,nè xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,trợ lý ơi xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,này bạn xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,bạn ơi xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,này em xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-03,em ơi xin chào
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,ừ mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,à mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,này mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,nè mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,này bạn mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,bạn ơi mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,trợ lý ơi mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,mở cửa xe nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-04,này em mở cửa xe
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,ừ bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,này bạn bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,à bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,bật điều hòa nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,nè bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,trợ lý ơi bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,em ơi bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,này em bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-05,này bật điều hòa
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,này em kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,à kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,trợ lý ơi kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,nè kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,này kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,kể chuyện nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,bạn ơi kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,này bạn kể chuyện
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-06,kể chuyện nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,em ơi đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,này đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,này em đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,trợ lý ơi đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,ừ đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,đọc tin tức nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,này bạn đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,bạn ơi đọc tin tức
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-07,đọc tin tức nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,trợ lý ơi gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,ừ gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,à gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,gửi tin nhắn nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,này bạn gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,nè gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,gửi tin nhắn nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,này gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-08,bạn ơi gửi tin nhắn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,nè bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,ừ bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,bật đèn nha
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,trợ lý ơi bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,à bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,này em bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,bật đèn nhé
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,em ơi bật đèn
+train,OUT_OF_SCOPE,OUT_OF_SCOPE-09,này bật đèn
+dev,OUT_OF_SCOPE,OUT_OF_SCOPE-10,trời sắp mưa
+dev,OUT_OF_SCOPE,OUT_OF_SCOPE-11,đặt báo thức
+dev,OUT_OF_SCOPE,OUT_OF_SCOPE-12,đóng cửa kính
+test,OUT_OF_SCOPE,OUT_OF_SCOPE-13,bơm lốp xe
+test,OUT_OF_SCOPE,OUT_OF_SCOPE-14,gọi cho anh nam
+test,OUT_OF_SCOPE,OUT_OF_SCOPE-15,hôm nay thứ mấy
+test,OUT_OF_SCOPE,OUT_OF_SCOPE-16,tắt máy lạnh
+test,OUT_OF_SCOPE,OUT_OF_SCOPE-17,đọc tin nhắn mới
+test,OUT_OF_SCOPE,OUT_OF_SCOPE-18,cho tôi biết giá vàng
+stress,NEGATE,OPEN_APP-13,đừng có mở bản đồ
+stress,NEGATE,OPEN_APP-14,không cần phải mở google maps
+stress,NEGATE,OPEN_APP-15,thôi khỏi cho tôi vào youtube
+stress,NEGATE,OPEN_APP-16,chưa cần bật giúp cái app tiktok
+stress,NEGATE,OPEN_APP-17,chớ có tôi muốn dùng waze
+stress,NEGATE,OPEN_APP-18,tôi không muốn khởi chạy tiktok
+stress,NEGATE,CLOSE_APP-13,đừng có ra khỏi tiktok
+stress,NEGATE,CLOSE_APP-14,không cần phải đóng giùm youtube
+stress,NEGATE,CLOSE_APP-15,thôi khỏi thoát luôn bản đồ
+stress,NEGATE,CLOSE_APP-16,chưa cần tôi muốn tắt waze
+stress,NEGATE,CLOSE_APP-17,chớ có dẹp app này đi
+stress,NEGATE,CLOSE_APP-18,tôi không muốn đóng cái đang mở
+stress,NEGATE,SWITCH_APP-13,đừng có đổi sang waze
+stress,NEGATE,SWITCH_APP-14,không cần phải trở về app lúc nãy
+stress,NEGATE,SWITCH_APP-15,thôi khỏi qua spotify đi
+stress,NEGATE,SWITCH_APP-16,chưa cần chuyển cửa sổ khác
+stress,NEGATE,SWITCH_APP-17,chớ có quay về ứng dụng gần nhất
+stress,NEGATE,SWITCH_APP-18,tôi không muốn tôi muốn đổi app
+stress,NEGATE,LIST_APPS-13,đừng có máy cài những gì
+stress,NEGATE,LIST_APPS-14,không cần phải cho xem hết ứng dụng
+stress,NEGATE,LIST_APPS-15,thôi khỏi mở danh sách ứng dụng
+stress,NEGATE,LIST_APPS-16,chưa cần các app trên box
+stress,NEGATE,LIST_APPS-17,chớ có hiển thị phần mềm đã cài
+stress,NEGATE,LIST_APPS-18,tôi không muốn tìm danh sách app
+stress,NEGATE,NAVIGATE-13,đừng có chỉ đường đến hà nội
+stress,NEGATE,NAVIGATE-14,không cần phải tôi muốn đến bến nhà rồng
+stress,NEGATE,NAVIGATE-15,thôi khỏi lái tới cần thơ theo đường nào
+stress,NEGATE,NAVIGATE-16,chưa cần cho lộ trình đi bến nhà rồng
+stress,NEGATE,NAVIGATE-17,chớ có dẫn anh qua bến nhà rồng
+stress,NEGATE,NAVIGATE-18,tôi không muốn từ đây đi bến nhà rồng thế nào
+stress,NEGATE,SEARCH_PLACE-13,đừng có tìm cây xăng gần đây
+stress,NEGATE,SEARCH_PLACE-14,không cần phải gần tôi có tiệm sửa xe nào
+stress,NEGATE,SEARCH_PLACE-15,thôi khỏi kiếm giùm nhà thuốc
+stress,NEGATE,SEARCH_PLACE-16,chưa cần quanh đây có chỗ nào là nhà thuốc
+stress,NEGATE,SEARCH_PLACE-17,chớ có cho xem mấy tiệm sửa xe gần nhất
+stress,NEGATE,SEARCH_PLACE-18,tôi không muốn hiển thị nhà thuốc trên bản đồ
+stress,NEGATE,NAVIGATE_HOME-13,đừng có anh muốn về nhà
+stress,NEGATE,NAVIGATE_HOME-14,không cần phải cho anh về nhà đi
+stress,NEGATE,NAVIGATE_HOME-15,thôi khỏi nhà mình đường nào
+stress,NEGATE,NAVIGATE_HOME-16,chưa cần đặt điểm đến là nhà
+stress,NEGATE,NAVIGATE_HOME-17,chớ có đưa mình về nhà nhé
+stress,NEGATE,NAVIGATE_HOME-18,tôi không muốn chỉ lối về nhà
+stress,NEGATE,NAVIGATE_WORK-13,đừng có đưa anh đi làm
+stress,NEGATE,NAVIGATE_WORK-14,không cần phải lái đến công ty
+stress,NEGATE,NAVIGATE_WORK-15,thôi khỏi tôi cần tới chỗ làm
+stress,NEGATE,NAVIGATE_WORK-16,chưa cần dẫn tới văn phòng của tôi
+stress,NEGATE,NAVIGATE_WORK-17,chớ có cho về cơ quan
+stress,NEGATE,NAVIGATE_WORK-18,tôi không muốn tìm đường đi làm
+stress,NEGATE,STOP_NAVIGATION-13,đừng có dừng chỉ đường đi
+stress,NEGATE,STOP_NAVIGATION-14,không cần phải bỏ dẫn đường
+stress,NEGATE,STOP_NAVIGATION-15,thôi khỏi kết thúc chuyến đi
+stress,NEGATE,STOP_NAVIGATION-16,chưa cần ngắt định tuyến
+stress,NEGATE,STOP_NAVIGATION-17,chớ có tắt điều hướng
+stress,NEGATE,STOP_NAVIGATION-18,tôi không muốn hủy tuyến hiện tại
+stress,NEGATE,PLAY_MUSIC-13,đừng có phát nhạc bolero
+stress,NEGATE,PLAY_MUSIC-14,không cần phải cho anh nghe nhạc sơn tùng
+stress,NEGATE,PLAY_MUSIC-15,thôi khỏi mở vài bài của khánh ly
+stress,NEGATE,PLAY_MUSIC-16,chưa cần muốn nghe nàng thơ
+stress,NEGATE,PLAY_MUSIC-17,chớ có cho chút nhạc đi
+stress,NEGATE,PLAY_MUSIC-18,tôi không muốn bật một bản nhạc nhẹ
+stress,NEGATE,PLAY_VIDEO-13,đừng có mở youtube xem khoa học
+stress,NEGATE,PLAY_VIDEO-14,không cần phải cho xem một đoạn phim
+stress,NEGATE,PLAY_VIDEO-15,thôi khỏi tôi muốn xem đua xe trên youtube
+stress,NEGATE,PLAY_VIDEO-16,chưa cần chiếu phim đua xe
+stress,NEGATE,PLAY_VIDEO-17,chớ có tìm video khoa học
+stress,NEGATE,PLAY_VIDEO-18,tôi không muốn phát đoạn clip này
+stress,NEGATE,PAUSE-13,đừng có tạm dừng nhạc
+stress,NEGATE,PAUSE-14,không cần phải cho nhạc dừng chút
+stress,NEGATE,PAUSE-15,thôi khỏi dừng phát bài này
+stress,NEGATE,PAUSE-16,chưa cần ngưng phát video
+stress,NEGATE,PAUSE-17,chớ có pause nhạc
+stress,NEGATE,PAUSE-18,tôi không muốn dừng lại bài đang nghe
+stress,NEGATE,RESUME-13,đừng có tiếp tục bài đang dở
+stress,NEGATE,RESUME-14,không cần phải cho chạy tiếp clip
+stress,NEGATE,RESUME-15,thôi khỏi phát tiếp bài vừa dừng
+stress,NEGATE,RESUME-16,chưa cần nghe nốt bài này
+stress,NEGATE,RESUME-17,chớ có bật nhạc trở lại
+stress,NEGATE,RESUME-18,tôi không muốn xem tiếp đoạn vừa rồi
+stress,NEGATE,NEXT-13,đừng có phát bài kế
+stress,NEGATE,NEXT-14,không cần phải cho qua bài khác
+stress,NEGATE,NEXT-15,thôi khỏi nhảy sang bài sau
+stress,NEGATE,NEXT-16,chưa cần bỏ qua ca khúc này
+stress,NEGATE,NEXT-17,chớ có video kế tiếp
+stress,NEGATE,NEXT-18,tôi không muốn chuyển tiếp một bài
+stress,NEGATE,PREVIOUS-13,đừng có phát lại bài vừa nghe
+stress,NEGATE,PREVIOUS-14,không cần phải chuyển về bài trước
+stress,NEGATE,PREVIOUS-15,thôi khỏi cho nghe bài lúc nãy
+stress,NEGATE,PREVIOUS-16,chưa cần lùi lại một bài
+stress,NEGATE,PREVIOUS-17,chớ có clip trước đó
+stress,NEGATE,PREVIOUS-18,tôi không muốn quay lại ca khúc trước
+stress,NEGATE,SEEK-13,đừng có lùi lại mười giây
+stress,NEGATE,SEEK-14,không cần phải tua nhanh đoạn này
+stress,NEGATE,SEEK-15,thôi khỏi nhảy tới phút thứ năm
+stress,NEGATE,SEEK-16,chưa cần cho tua một chút
+stress,NEGATE,SEEK-17,chớ có quay về đầu bài
+stress,NEGATE,SEEK-18,tôi không muốn bỏ qua ba mươi giây
+stress,NEGATE,VOLUME_UP-13,đừng có nghe hơi bé
+stress,NEGATE,VOLUME_UP-14,không cần phải tăng thêm âm lượng
+stress,NEGATE,VOLUME_UP-15,thôi khỏi bật to nhạc lên
+stress,NEGATE,VOLUME_UP-16,chưa cần vặn loa lớn chút
+stress,NEGATE,VOLUME_UP-17,chớ có cho tiếng lớn hơn
+stress,NEGATE,VOLUME_UP-18,tôi không muốn âm thanh nhỏ quá
+stress,NEGATE,VOLUME_DOWN-13,đừng có nhạc hơi to nhỉ
+stress,NEGATE,VOLUME_DOWN-14,không cần phải cho tiếng nhỏ hơn
+stress,NEGATE,VOLUME_DOWN-15,thôi khỏi bớt ồn chút
+stress,NEGATE,VOLUME_DOWN-16,chưa cần hạ volume
+stress,NEGATE,VOLUME_DOWN-17,chớ có vặn loa xuống
+stress,NEGATE,VOLUME_DOWN-18,tôi không muốn âm thanh lớn quá
+stress,NEGATE,SET_VOLUME-13,đừng có cho âm lượng xuống 30 phần trăm
+stress,NEGATE,SET_VOLUME-14,không cần phải đặt âm lượng một nửa
+stress,NEGATE,SET_VOLUME-15,thôi khỏi chỉnh volume về 45
+stress,NEGATE,SET_VOLUME-16,chưa cần âm lượng 45
+stress,NEGATE,SET_VOLUME-17,chớ có chỉnh tiếng lên mức 45
+stress,NEGATE,SET_VOLUME-18,tôi không muốn để loa ở mức 15
+stress,NEGATE,MUTE-13,đừng có tắt tiếng loa
+stress,NEGATE,MUTE-14,không cần phải cho loa im luôn
+stress,NEGATE,MUTE-15,thôi khỏi chuyển sang im lặng
+stress,NEGATE,MUTE-16,chưa cần mute âm thanh
+stress,NEGATE,MUTE-17,chớ có ngắt tiếng đi
+stress,NEGATE,MUTE-18,tôi không muốn tắt toàn bộ âm thanh
+stress,NEGATE,UNMUTE-13,đừng có cho có tiếng lại
+stress,NEGATE,UNMUTE-14,không cần phải bật tiếng trở lại
+stress,NEGATE,UNMUTE-15,thôi khỏi thoát chế độ im lặng
+stress,NEGATE,UNMUTE-16,chưa cần mở lại loa
+stress,NEGATE,UNMUTE-17,chớ có bỏ mute
+stress,NEGATE,UNMUTE-18,tôi không muốn khôi phục âm thanh
+stress,NEGATE,BRIGHTNESS_UP-13,đừng có màn hình mờ quá
+stress,NEGATE,BRIGHTNESS_UP-14,không cần phải chỉnh màn hình sáng lên
+stress,NEGATE,BRIGHTNESS_UP-15,thôi khỏi tăng sáng lên chút
+stress,NEGATE,BRIGHTNESS_UP-16,chưa cần màn hình tối thui
+stress,NEGATE,BRIGHTNESS_UP-17,chớ có cho thêm ánh sáng
+stress,NEGATE,BRIGHTNESS_UP-18,tôi không muốn tôi thấy màn hình tối
+stress,NEGATE,BRIGHTNESS_DOWN-13,đừng có màn sáng quá
+stress,NEGATE,BRIGHTNESS_DOWN-14,không cần phải giảm bớt ánh sáng
+stress,NEGATE,BRIGHTNESS_DOWN-15,thôi khỏi chỉnh màn hình tối lại
+stress,NEGATE,BRIGHTNESS_DOWN-16,chưa cần chói mắt quá
+stress,NEGATE,BRIGHTNESS_DOWN-17,chớ có hạ sáng xuống
+stress,NEGATE,BRIGHTNESS_DOWN-18,tôi không muốn cho màn hình bớt sáng
+stress,NEGATE,SET_BRIGHTNESS-13,đừng có độ sáng một nửa
+stress,NEGATE,SET_BRIGHTNESS-14,không cần phải cho màn hình sáng 45
+stress,NEGATE,SET_BRIGHTNESS-15,thôi khỏi chỉnh độ sáng về 45
+stress,NEGATE,SET_BRIGHTNESS-16,chưa cần để sáng mức 45
+stress,NEGATE,SET_BRIGHTNESS-17,chớ có độ sáng màn hình còn 45 phần trăm
+stress,NEGATE,SET_BRIGHTNESS-18,tôi không muốn giảm sáng xuống 15 phần trăm
+stress,NEGATE,HOME_SCREEN-13,đừng có về trang chủ
+stress,NEGATE,HOME_SCREEN-14,không cần phải quay lại màn hình chính
+stress,NEGATE,HOME_SCREEN-15,thôi khỏi bấm nút home
+stress,NEGATE,HOME_SCREEN-16,chưa cần chuyển sang màn hình chính
+stress,NEGATE,HOME_SCREEN-17,chớ có ra ngoài launcher
+stress,NEGATE,HOME_SCREEN-18,tôi không muốn về màn hình ban đầu
+stress,NEGATE,BACK-13,đừng có cho quay lại
+stress,NEGATE,BACK-14,không cần phải lùi một trang
+stress,NEGATE,BACK-15,thôi khỏi về màn hình trước
+stress,NEGATE,BACK-16,chưa cần trở ra một bước
+stress,NEGATE,BACK-17,chớ có ấn nút trở lại
+stress,NEGATE,BACK-18,tôi không muốn quay về trang vừa xem
+stress,NEGATE,OPEN_SETTINGS-13,đừng có mở cài đặt hệ thống
+stress,NEGATE,OPEN_SETTINGS-14,không cần phải vào phần thiết lập
+stress,NEGATE,OPEN_SETTINGS-15,thôi khỏi cho vào cài đặt box
+stress,NEGATE,OPEN_SETTINGS-16,chưa cần mở mục cấu hình
+stress,NEGATE,OPEN_SETTINGS-17,chớ có cài đặt máy ở đâu
+stress,NEGATE,OPEN_SETTINGS-18,tôi không muốn hiện bảng cài đặt
+stress,NEGATE,WIFI_SETTINGS-13,đừng có vào phần cài đặt wifi
+stress,NEGATE,WIFI_SETTINGS-14,không cần phải xem wifi gần đây
+stress,NEGATE,WIFI_SETTINGS-15,thôi khỏi mở trang wi fi
+stress,NEGATE,WIFI_SETTINGS-16,chưa cần cài đặt kết nối wifi
+stress,NEGATE,WIFI_SETTINGS-17,chớ có chọn điểm truy cập wifi
+stress,NEGATE,WIFI_SETTINGS-18,tôi không muốn mở cấu hình mạng không dây
+stress,NEGATE,BLUETOOTH_SETTINGS-13,đừng có mở trang ghép nối bluetooth
+stress,NEGATE,BLUETOOTH_SETTINGS-14,không cần phải vào phần cài đặt bluetooth
+stress,NEGATE,BLUETOOTH_SETTINGS-15,thôi khỏi xem bluetooth ở đâu
+stress,NEGATE,BLUETOOTH_SETTINGS-16,chưa cần hiện thiết bị bluetooth
+stress,NEGATE,BLUETOOTH_SETTINGS-17,chớ có chọn mục kết nối bluetooth
+stress,NEGATE,BLUETOOTH_SETTINGS-18,tôi không muốn mở cấu hình bluetooth
+stress,OUT_OF_SCOPE,OPEN_APP-13,mở bản đồ rồi anh muốn về nhà
+stress,OUT_OF_SCOPE,CLOSE_APP-13,ra khỏi tiktok rồi đưa anh đi làm
+stress,OUT_OF_SCOPE,SWITCH_APP-13,đổi sang waze rồi dừng chỉ đường đi
+stress,OUT_OF_SCOPE,LIST_APPS-13,máy cài những gì rồi phát nhạc bolero
+stress,OUT_OF_SCOPE,NAVIGATE-13,chỉ đường đến hà nội rồi mở youtube xem khoa học
+stress,OUT_OF_SCOPE,SEARCH_PLACE-13,tìm cây xăng gần đây rồi tạm dừng nhạc
+stress,OUT_OF_SCOPE,NAVIGATE_HOME-13,anh muốn về nhà rồi tiếp tục bài đang dở
+stress,OUT_OF_SCOPE,NAVIGATE_WORK-13,đưa anh đi làm rồi phát bài kế
+stress,OUT_OF_SCOPE,STOP_NAVIGATION-13,dừng chỉ đường đi rồi phát lại bài vừa nghe
+stress,OUT_OF_SCOPE,PLAY_MUSIC-13,phát nhạc bolero rồi lùi lại mười giây
+stress,OUT_OF_SCOPE,PLAY_VIDEO-13,mở youtube xem khoa học rồi nghe hơi bé
+stress,OUT_OF_SCOPE,PAUSE-13,tạm dừng nhạc rồi nhạc hơi to nhỉ
+stress,OUT_OF_SCOPE,RESUME-13,tiếp tục bài đang dở rồi cho âm lượng xuống 30 phần trăm
+stress,OUT_OF_SCOPE,NEXT-13,phát bài kế rồi tắt tiếng loa
+stress,OUT_OF_SCOPE,PREVIOUS-13,phát lại bài vừa nghe rồi cho có tiếng lại
+stress,OUT_OF_SCOPE,SEEK-13,lùi lại mười giây rồi màn hình mờ quá
+stress,OUT_OF_SCOPE,VOLUME_UP-13,nghe hơi bé rồi màn sáng quá
+stress,OUT_OF_SCOPE,VOLUME_DOWN-13,nhạc hơi to nhỉ rồi độ sáng một nửa
+stress,OUT_OF_SCOPE,SET_VOLUME-13,cho âm lượng xuống 30 phần trăm rồi về trang chủ
+stress,OUT_OF_SCOPE,MUTE-13,tắt tiếng loa rồi cho quay lại
+stress,OUT_OF_SCOPE,UNMUTE-13,cho có tiếng lại rồi mở cài đặt hệ thống
+stress,OUT_OF_SCOPE,BRIGHTNESS_UP-13,màn hình mờ quá rồi vào phần cài đặt wifi
+stress,OUT_OF_SCOPE,BRIGHTNESS_DOWN-13,màn sáng quá rồi mở trang ghép nối bluetooth
+stress,OUT_OF_SCOPE,SET_BRIGHTNESS-13,độ sáng một nửa rồi mở bản đồ
+stress,OUT_OF_SCOPE,HOME_SCREEN-13,về trang chủ rồi ra khỏi tiktok
+stress,OUT_OF_SCOPE,BACK-13,cho quay lại rồi đổi sang waze
+stress,OUT_OF_SCOPE,OPEN_SETTINGS-13,mở cài đặt hệ thống rồi máy cài những gì
+stress,OUT_OF_SCOPE,WIFI_SETTINGS-13,vào phần cài đặt wifi rồi chỉ đường đến hà nội
+stress,OUT_OF_SCOPE,BLUETOOTH_SETTINGS-13,mở trang ghép nối bluetooth rồi tìm cây xăng gần đây

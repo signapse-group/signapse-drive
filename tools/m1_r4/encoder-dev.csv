@@ -1,0 +1,17 @@
+batch,group,cases,correct80,wrong80,correct995,wrong995,oldCorrect,oldWrong,extraCorrect,extraWrong
+validation,play,15,15,0,13,0,,,,
+validation,stop,15,15,0,3,0,,,,
+validation,other,59,0,0,0,0,,,,
+vkyc/dev,play,16,15,0,6,0,14,0,0,0
+vkyc/dev,stop,16,16,0,2,0,14,1,0,0
+vkyc/dev,other,64,0,0,0,0,0,4,0,0
+challenge-noise/eval,other,96,0,3,0,0,0,12,0,0
+pairs/eval,play,10,0,0,0,0,10,0,0,0
+pairs/eval,stop,10,0,0,0,0,10,0,0,0
+pairs/eval,other,80,0,18,0,0,0,0,0,0
+pairs-noise/eval,play,10,0,0,0,0,10,0,0,0
+pairs-noise/eval,stop,10,0,0,0,0,9,0,0,0
+pairs-noise/eval,other,80,0,17,0,0,0,1,0,0
+negative/eval,other,96,0,8,0,0,0,7,0,0
+negative-noise/eval,other,96,0,3,0,0,0,4,0,0
+challenge/eval,other,96,0,5,0,0,0,10,0,0

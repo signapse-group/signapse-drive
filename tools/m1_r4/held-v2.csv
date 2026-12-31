@@ -1,0 +1,14 @@
+batch,group,cases,words,baseErrors,trialErrors,before,after,gained,lost,baseMusicError,trialMusicError,newMusicError,correctSupportedBefore,otherSupportedBefore,correctSupportedAfter,otherSupportedAfter,encoder,candidateSha,sherpa
+vkyc/off1,other,64,128,36,30,44,47,3,0,0,0,0,0,0,0,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/off1,stop,32,64,14,2,21,30,9,0,0,0,0,18,0,24,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/off2,other,64,128,33,27,47,50,3,0,0,0,0,0,0,0,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/off2,stop,32,64,14,7,22,27,5,0,0,0,0,19,0,22,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen1,other,64,128,18,13,52,57,5,0,0,0,0,0,0,0,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen1,play,16,32,5,0,12,16,4,0,0,0,0,10,0,13,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen1,stop,16,32,13,6,7,12,5,0,0,0,0,7,0,9,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen2,other,64,128,27,18,45,53,8,0,0,0,0,0,0,0,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen2,play,16,32,4,3,13,14,1,0,0,0,0,11,0,12,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen2,stop,16,32,7,4,10,13,3,0,0,0,0,9,0,11,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen3,other,64,128,32,29,48,49,1,0,0,0,0,0,0,0,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen3,play,16,32,1,0,15,16,1,0,0,0,0,11,0,11,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8
+vkyc/unseen3,stop,16,32,10,3,8,13,5,0,0,0,0,5,0,10,0,r4-encoder.onnx,c4aca91ad4d14ffa630bdc3883ab709bd429d037ac1d46f697a617f35c6eb17a,1.13.8

@@ -1,0 +1,41 @@
+next/ok ACCEPT/NEXT/false/false count=0  playing track=1
+play/ok ACCEPT/PLAY_MUSIC/true/true count=1 PLAY playing track=1
+pause/ok ACCEPT/PAUSE/true/true count=1 PAUSE paused track=1
+duplicate/ok ACCEPT/NEXT/true/true count=1 NEXT playing track=2
+previous/ok ACCEPT/PREVIOUS/true/true count=1 PREVIOUS playing track=3
+song/ok ACCEPT/PLAY_MUSIC/true/true count=1 PLAY playing track=query-Lab test
+search/ok ACCEPT/SEARCH_MUSIC/true/false count=1 SEARCH paused track=1
+navigate/ok ACCEPT/NAVIGATE/true/false count=1 NAVIGATE navigation track=1
+place/ok ACCEPT/SEARCH_PLACE/true/false count=1 SEARCH search track=1
+navigate/offline ACCEPT/NAVIGATE/true/false count=1 NAVIGATE idle track=1
+next/noop ACCEPT/NEXT/true/false count=1 NEXT playing track=1
+play/deny ACCEPT/PLAY_MUSIC/true/false count=1 PLAY paused track=1
+cancel/ok ACCEPT/NEXT/false/false count=0  playing track=1
+missing/ok ACCEPT/NAVIGATE/false/false count=0  playing track=1
+confirm/ok CONFIRM/NEXT/false/false count=0  playing track=1
+wavCancel/ok ACCEPT/OPEN_APP/false/false count=0  idle track=1
+simulate/ok ACCEPT/OPEN_APP/false/false count=0  idle track=1
+wav0/ok ACCEPT/OPEN_APP/true/false count=1 OPEN open track=1
+wav1/ok REJECT/null/false/false count=0  playing track=1
+wav1 not accepted by R
+wav2/ok ACCEPT/NEXT/true/true count=1 NEXT playing track=2
+wav3/ok ACCEPT/PLAY_MUSIC/true/true count=1 PLAY playing track=1
+wav4/ok ACCEPT/NAVIGATE/true/false count=1 NAVIGATE navigation track=1
+wav5/ok REJECT/null/false/false count=0  paused track=1
+wav6/ok REJECT/null/false/false count=0  paused track=1
+Blocked without notification permission
+key ACCEPT/OPEN_APP/true wake=NONE maps=1/open music=0/playing
+joined ACCEPT/OPEN_APP/true wake=JOINED maps=1/open music=0/playing
+pause REJECT/null/false wake=SPLIT maps=0/idle music=0/playing
+Wake miss: pause
+longPause REJECT/null/false wake=SPLIT maps=0/idle music=0/playing
+Wake miss: longPause
+partial CONFIRM/null/false wake=JOINED maps=0/idle music=0/playing
+bare REJECT/null/false wake=JOINED maps=0/idle music=0/playing
+negative STOP wake=NONE maps=0/idle music=0/playing
+cancel STOP wake=NONE maps=0/idle music=0/playing
+stop STOP wake=NONE maps=0/idle music=0/playing
+sleep STOP wake=NONE maps=0/idle music=0/playing
+call STOP wake=NONE maps=0/idle music=0/playing
+mic STOP wake=NONE maps=0/idle music=0/playing
+tts STOP wake=NONE maps=0/idle music=0/playing

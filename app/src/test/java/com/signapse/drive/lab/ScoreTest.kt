@@ -12,6 +12,35 @@ class ScoreTest : StringSpec({
             "chỉ đường đến Hà Nội", "đừng mở nhạc", "hôm nay trời đẹp")
             .map(::classify) shouldBe expected
     }
+    "explicit playback stops require the entire affirmative phrase" {
+        for (command in listOf("dừng phát nhạc", "ngừng phát nhạc", "tạm dừng nhạc", "tắt nhạc")) {
+            classify(command) shouldBe Action.STOP
+            classify("đừng $command") shouldBe Action.REJECT
+            classify("không $command") shouldBe Action.REJECT
+            classify("$command rồi mở bản đồ") shouldBe Action.REJECT
+        }
+        for (fragment in listOf("tạm dừng", "dừng phát", "rừng nhạc", "dùng nhạc")) {
+            classify(fragment) shouldBe Action.REJECT
+        }
+    }
+    "homophones and hint-only matches require clarification instead of automatic playback" {
+        for (text in listOf("DỪNG nhạc!", "dừng nhạc")) {
+            val result = decide(text, Profile.GUARDED)
+            result.confirm shouldBe true
+            result.action shouldBe Action.REJECT
+        }
+        for (text in listOf("mở nhạc", "tắt nhạc", "dừng nhạc")) {
+            val result = decide(text, Profile.GUARDED, hinted = true)
+            result.confirm shouldBe true
+            result.action shouldBe Action.REJECT
+        }
+        decide("tắt nhạc", Profile.GUARDED).action shouldBe Action.STOP
+        decide("mở nhạc", Profile.GUARDED).action shouldBe Action.MUSIC
+        for (text in listOf("rừng nhạc", "đừng nhạc", "không tắt nhạc", "mở cửa", "tắt tivi")) {
+            decide(text, Profile.GUARDED).action shouldBe Action.REJECT
+            decide(text, Profile.GUARDED).confirm shouldBe false
+        }
+    }
     "ambiguous or incomplete instructions are rejected" {
         listOf("", "mở nhạc và dừng nhạc", "chỉ đường đến", "chỉ đường đến Hà Nam",
             "không mở bản đồ", "https://example.org").forEach {

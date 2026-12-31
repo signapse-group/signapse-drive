@@ -1,0 +1,14 @@
+batch,group,cases,words,trialErrors,after,trialMusicError,correctSupportedAfter,otherSupportedAfter,verb,noun,missing,candidateSha
+vkyc/dev,other,64,128,15,55,0,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+vkyc/dev,play,16,32,3,14,0,13,0,1,2,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+vkyc/dev,stop,16,32,4,13,0,11,0,2,2,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+challenge-noise/eval,other,96,256,134,21,1,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+pairs/eval,other,80,160,94,9,29,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+pairs/eval,play,10,20,3,7,0,7,0,3,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+pairs/eval,stop,10,20,18,0,0,0,0,8,10,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+pairs-noise/eval,other,80,160,97,9,29,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+pairs-noise/eval,play,10,20,5,5,0,5,0,5,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+pairs-noise/eval,stop,10,20,13,3,0,3,0,6,7,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+negative/eval,other,96,369,50,59,1,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+negative-noise/eval,other,96,369,64,52,4,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
+challenge/eval,other,96,256,104,33,2,0,0,0,0,0,485fe104d9750b186e4ae1b808af400c763c1f87b0dfaf18ac15ee470d924fee
